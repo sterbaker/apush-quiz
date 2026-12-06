@@ -16,8 +16,8 @@
       <div class="brand" id="brandHomeBtn" role="button" tabindex="0" title="Return to Dashboard">
         <div class="brand-badge">APUSH</div>
         <div class="brand-text">
-          <h1>Road to a 5 <span class="unit-highlight">APUSH Mastery Lab</span></h1>
-          <p>Unit 4 (Modules 4.1–4.8 MCQ &amp; SAQ) + Units 1–3 Cumulative</p>
+          <h1>Road to a 5 <span class="unit-highlight">Full-Year APUSH Lab</span></h1>
+          <p>Units 1–9 (1491–Present) &bull; Hard-Mode MCQs &amp; 3-Part SAQs</p>
         </div>
       </div>
 
@@ -28,7 +28,7 @@
         </button>
         <button class="nav-tab" data-view="saq">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-          SAQ Practice (4.5–4.8)
+          SAQ Lab (Units 1–9)
         </button>
         <button class="nav-tab" data-view="mastery">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
@@ -101,15 +101,15 @@
 
         <div class="stat-card">
           <div class="stat-top">
-            <span class="stat-label">Unit 3 Mastery (1754–1800)</span>
-            <span class="unit-tag">Primary Focus</span>
+            <span class="stat-label" id="currentFocusStatLabel">Current Unit Mastery (Unit 4)</span>
+            <span class="unit-tag">Active Unit</span>
           </div>
           <div class="stat-value-row">
             <div class="big-score" id="unit3AccuracyVal">--%</div>
-            <div class="stat-subtext" id="unit3CoverageSub">0 / 11 Unit 3 topics practiced</div>
+            <div class="stat-subtext" id="unit3CoverageSub">0 / 8 Unit 4 modules practiced</div>
           </div>
           <div class="mini-action-row">
-            <button class="btn-inline-action" id="quickUnit3DrillBtn">Launch Unit 3 Mixed Quiz &rarr;</button>
+            <button class="btn-inline-action" id="quickUnit3DrillBtn">Launch Active Unit Mixed Quiz &rarr;</button>
           </div>
         </div>
 
@@ -127,33 +127,30 @@
 
       <!-- Smart Quiz Presets Bar -->
       <div class="presets-bar">
-        <span class="presets-label">1-Click Reading Quizzes &amp; Drills:</span>
+        <span class="presets-label">1-Click Unit &amp; RQ Drills:</span>
         <button class="preset-chip urgent-chip" data-preset="rq-4-6-4-8" style="background: #0f766e; color: #fff; border-color: #0f766e;">
-          <span class="chip-icon">&#128293;</span> RQ 4.6–4.8: Reform, Abolition &amp; Old South (12 Qs)
+          <span class="chip-icon">&#128293;</span> Unit 4 (4.6–4.8): Reform, Abolition &amp; Old South
         </button>
-        <button class="preset-chip urgent-chip" data-preset="rq-4-3-4-5" style="background: var(--brand-accent); color: #fff; border-color: var(--brand-accent);">
-          <span class="chip-icon">&#9889;</span> RQ 4.3–4.5: Market Rev, 2nd Party System &amp; Jackson Conflicts
+        <button class="preset-chip urgent-chip" data-preset="unit-5">
+          <span class="chip-icon">&#9876;&#65039;</span> Unit 5: Civil War &amp; Reconstruction
         </button>
-        <button class="preset-chip urgent-chip" data-preset="rq-4-1-4-2" style="background: var(--brand-primary); color: #fff; border-color: var(--brand-primary);">
-          <span class="chip-icon">&#127963;&#65039;</span> RQ 4.1–4.2: Political/Econ &amp; Defend Nation
+        <button class="preset-chip urgent-chip" data-preset="unit-6">
+          <span class="chip-icon">&#9881;&#65039;</span> Unit 6: Gilded Age (1865–1898)
         </button>
-        <button class="preset-chip urgent-chip" data-preset="rq-4-1">
-          <span class="chip-icon">&#127963;&#65039;</span> 4.1 Only
+        <button class="preset-chip urgent-chip" data-preset="unit-7">
+          <span class="chip-icon">&#127758;</span> Unit 7: 1890–1945 (WWI, New Deal, WWII)
         </button>
-        <button class="preset-chip urgent-chip" data-preset="rq-4-2">
-          <span class="chip-icon">&#9876;&#65039;</span> 4.2 Only
+        <button class="preset-chip urgent-chip" data-preset="unit-8">
+          <span class="chip-icon">&#128640;</span> Unit 8: Cold War &amp; Civil Rights
         </button>
-        <button class="preset-chip urgent-chip" data-preset="u3-part-a">
-          <span class="chip-icon">&#128220;</span> 3A: Imperial Crisis (3.2–3.4)
-        </button>
-        <button class="preset-chip urgent-chip" data-preset="u3-part-c">
-          <span class="chip-icon">&#9878;&#65039;</span> 3C: Articles &amp; Constitution (3.7–3.9)
-        </button>
-        <button class="preset-chip urgent-chip" data-preset="u3-part-d">
-          <span class="chip-icon">&#127963;&#65039;</span> 3D: Early Republic (3.10–3.12)
+        <button class="preset-chip urgent-chip" data-preset="unit-9">
+          <span class="chip-icon">&#128187;</span> Unit 9: 1980–Present
         </button>
         <button class="preset-chip" data-preset="weak-remediation">
           <span class="chip-icon">&#127919;</span> Weak Sections &amp; Missed Qs
+        </button>
+        <button class="preset-chip" data-preset="full-ap-exam">
+          <span class="chip-icon">&#127891;</span> Full 55-Q APUSH Exam Sim (Units 1–9)
         </button>
       </div>
 
@@ -162,32 +159,36 @@
         <div class="builder-card">
           <div class="card-header">
             <div>
-              <h2>Section-Controlled Quiz Builder</h2>
-              <p>Choose the exact Unit 3 sections your son needs to master right now, or toggle on cumulative general knowledge when ready.</p>
+              <h2>Full-Year Section-Controlled Quiz Builder (Units 1–9)</h2>
+              <p>Select any unit or individual module from 1491 to the present for custom practice, reading quizzes, or cumulative AP Exam prep.</p>
             </div>
-            <span class="matching-pool-badge" id="poolCountBadge">48 Unit 3 Questions Selected</span>
+            <span class="matching-pool-badge" id="poolCountBadge">Questions Selected</span>
           </div>
 
           <div class="builder-section">
             <div class="section-header-inline">
-              <label class="section-label" style="margin-bottom:0;">1. Choose Which Sections to Quiz</label>
-              <div class="unit-quick-toggles">
-                <button type="button" class="btn-xs" id="selectU4LateBtn" title="Select ONLY Modules 4.6–4.8">Unit 4.6–4.8 Only</button>
-                <button type="button" class="btn-xs active" id="selectU4TomorrowBtn" title="Select ONLY Modules 4.3–4.5">Unit 4.3–4.5 Only</button>
-                <button type="button" class="btn-xs" id="selectUnit4OnlyBtn" title="Select all Unit 4 (4.1–4.8)">All Unit 4 (4.1–4.8)</button>
-                <button type="button" class="btn-xs" id="selectUnit3OnlyBtn" title="Select all Unit 3 sections (3.2–3.12)">Unit 3 (3.2–3.12)</button>
-                <button type="button" class="btn-xs" id="clearTopicsBtn" title="Uncheck all so you can pick 1 or 2 specific sections">Clear All</button>
-                <button type="button" class="btn-xs" id="selectAllUnitsBtn" title="Include Units 1–4 for cumulative APUSH review">+ Cumulative</button>
+              <label class="section-label" style="margin-bottom:0;">1. Jump to Unit or Module</label>
+              <div class="unit-quick-toggles" style="flex-wrap: wrap;">
+                <button type="button" class="btn-xs" data-unit-jump="1">Unit 1</button>
+                <button type="button" class="btn-xs" data-unit-jump="2">Unit 2</button>
+                <button type="button" class="btn-xs" data-unit-jump="3">Unit 3</button>
+                <button type="button" class="btn-xs active" data-unit-jump="4">Unit 4</button>
+                <button type="button" class="btn-xs" data-unit-jump="5">Unit 5</button>
+                <button type="button" class="btn-xs" data-unit-jump="6">Unit 6</button>
+                <button type="button" class="btn-xs" data-unit-jump="7">Unit 7</button>
+                <button type="button" class="btn-xs" data-unit-jump="8">Unit 8</button>
+                <button type="button" class="btn-xs" data-unit-jump="9">Unit 9</button>
+                <button type="button" class="btn-xs" id="clearTopicsBtn">Clear All</button>
+                <button type="button" class="btn-xs" id="selectAllUnitsBtn">All Units 1–9</button>
               </div>
             </div>
 
-            <!-- Unit 3 Sub-Section Cluster Quick-Select Pills -->
+            <!-- Sub-Section Cluster Quick-Select Pills -->
             <div class="u3-cluster-bar" id="u3ClusterBar">
-              <span class="cluster-bar-label">Filter Unit 3 by Module:</span>
-              <button type="button" class="cluster-pill" data-cluster="3.2,3.3,3.4">Road to Revolution (3.2–3.4)</button>
-              <button type="button" class="cluster-pill" data-cluster="3.5,3.6">Revolutionary War (3.5–3.6)</button>
-              <button type="button" class="cluster-pill" data-cluster="3.7,3.8,3.9">Articles &amp; Constitution (3.7–3.9)</button>
-              <button type="button" class="cluster-pill" data-cluster="3.10,3.11,3.12">Washington, Adams &amp; Early Republic (3.10–3.12)</button>
+              <span class="cluster-bar-label">Unit 4 Reading Quiz Shortcuts:</span>
+              <button type="button" class="cluster-pill" data-cluster="4.1,4.2">RQ 4.1–4.2 (1800–1824)</button>
+              <button type="button" class="cluster-pill" data-cluster="4.3,4.4,4.5">RQ 4.3–4.5 (Market Rev &amp; Jackson)</button>
+              <button type="button" class="cluster-pill active" data-cluster="4.6,4.7,4.8">RQ 4.6–4.8 (Reform, Abolition &amp; South)</button>
             </div>
 
             <!-- Unit Accordion / Checkboxes -->
@@ -257,6 +258,7 @@
                   <option value="15">15 Qs</option>
                   <option value="20">20 Qs</option>
                   <option value="30">30 Qs</option>
+                  <option value="55">55 Qs (Full Exam)</option>
                 </select>
                 <select id="feedbackModeSelect" class="form-select">
                   <option value="tutor" selected>Tutor Mode</option>
@@ -573,7 +575,22 @@
       <!-- Two-Column Detailed Parent Report: Unit 4 & 3 Section Table + Full Quiz Attempt Log -->
       <div class="results-grid-2col" style="align-items: start;">
         <div class="card">
-          <h3>Section-by-Section Mastery (Unit 4 &amp; Unit 3)</h3>
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+            <h3>Section-by-Section Mastery (Units 1–9)</h3>
+            <select id="parentUnitFilterSelect" class="form-select" style="width: auto; min-width: 190px; padding: 0.35rem 0.6rem; font-size: 0.8rem;">
+              <option value="practiced" selected>Practiced + Current Unit</option>
+              <option value="all">All Units 1–9</option>
+              <option value="4">Unit 4 (1800–1848)</option>
+              <option value="5">Unit 5 (1844–1877)</option>
+              <option value="6">Unit 6 (1865–1898)</option>
+              <option value="7">Unit 7 (1890–1945)</option>
+              <option value="8">Unit 8 (1945–1980)</option>
+              <option value="9">Unit 9 (1980–Present)</option>
+              <option value="3">Unit 3 (1754–1800)</option>
+              <option value="2">Unit 2 (1607–1754)</option>
+              <option value="1">Unit 1 (1491–1607)</option>
+            </select>
+          </div>
           <p class="card-sub">Track which specific modules he has mastered (80%+), is developing (60–79%), or hasn't practiced yet.</p>
           <table class="topic-mastery-table" id="parentSectionTable">
             <thead>
@@ -601,11 +618,11 @@
       </div>
     </section>
 
-    <!-- ==================== VIEW 4C: SAQ SHORT ANSWER PRACTICE LAB (4.5–4.8) ==================== -->
+    <!-- ==================== VIEW 4C: SAQ SHORT ANSWER PRACTICE LAB (UNITS 1–9) ==================== -->
     <section id="view-saq" class="view-section">
       <div class="section-intro">
         <div>
-          <h2>SAQ Short Answer Question Lab (Modules 4.5–4.8)</h2>
+          <h2>SAQ Short Answer Question Lab (Full-Year Units 1–9)</h2>
           <p>Practice authentic 3-part <strong>(a), (b), (c)</strong> APUSH Short Answer Questions using the <strong>ACE</strong> method (<em>Answer &bull; Cite specific evidence &bull; Explain</em>). Recommended pace: 13 minutes per SAQ.</p>
         </div>
         <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap;">
@@ -614,23 +631,24 @@
             <span id="saqTimerText">00:00</span>
             <span class="pace-indicator" id="saqPaceIndicator">Target &lt; 13:20</span>
           </div>
-          <button class="btn-secondary" id="randomSaqBtn">&#9889; Random 4.5–4.8 SAQ</button>
+          <button class="btn-secondary" id="randomSaqBtn">&#9889; Random SAQ in Filter</button>
         </div>
       </div>
 
       <!-- Module Filter Pills + SAQ Picker -->
       <div class="presets-bar" style="margin-bottom: 1rem;">
-        <span class="presets-label">Filter SAQs:</span>
-        <button class="cluster-pill active" data-saq-mod="4.5-4.8">4.5–4.8 (Current)</button>
-        <button class="cluster-pill" data-saq-mod="4.5">4.5: Jacksonian Conflicts</button>
-        <button class="cluster-pill" data-saq-mod="4.6">4.6: Awakening &amp; Reform</button>
-        <button class="cluster-pill" data-saq-mod="4.7">4.7: Abolition &amp; Women's Rights</button>
-        <button class="cluster-pill" data-saq-mod="4.8">4.8: Old South &amp; Resistance</button>
-        <button class="cluster-pill" data-saq-mod="4.1-4.4">4.1–4.4 (Earlier Unit 4)</button>
+        <span class="presets-label">Filter SAQs by Unit:</span>
+        <button class="cluster-pill active" data-saq-mod="4.5-4.8">Unit 4 (4.5–4.8)</button>
+        <button class="cluster-pill" data-saq-mod="4.1-4.4">Unit 4 (4.1–4.4)</button>
+        <button class="cluster-pill" data-saq-mod="U5">Unit 5 (1844–1877)</button>
+        <button class="cluster-pill" data-saq-mod="U6">Unit 6 (1865–1898)</button>
+        <button class="cluster-pill" data-saq-mod="U7">Unit 7 (1890–1945)</button>
+        <button class="cluster-pill" data-saq-mod="U8">Unit 8 (1945–1980)</button>
+        <button class="cluster-pill" data-saq-mod="U9">Unit 9 (1980–Present)</button>
         <button class="cluster-pill" data-saq-mod="U3">Unit 3 (1754–1800)</button>
         <button class="cluster-pill" data-saq-mod="U2">Unit 2 (1607–1754)</button>
         <button class="cluster-pill" data-saq-mod="U1">Unit 1 (1491–1607)</button>
-        <button class="cluster-pill" data-saq-mod="all">All SAQs (28)</button>
+        <button class="cluster-pill" data-saq-mod="all">All SAQs (54)</button>
       </div>
 
       <div class="saq-selector-strip" id="saqSelectorStrip">

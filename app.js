@@ -90,7 +90,7 @@
   document.addEventListener("DOMContentLoaded", () => {
     initTheme();
     initNavigation();
-    renderUnitsFilterUI([4], ["4.3", "4.4", "4.5"]); // Default to Modules 4.3–4.5 selected
+    renderUnitsFilterUI([4], ["4.6", "4.7", "4.8"]); // Default to Modules 4.6–4.8 selected
     initBuilderControls();
     initQuizControls();
     initResultsControls();
@@ -182,10 +182,18 @@
     if (!container) return;
     container.innerHTML = "";
 
-    // Put Unit 4 FIRST (current RQ 4.1-4.2 focus), then Unit 3, and Units 1 & 2 inside a collapsible general-knowledge drawer
-    const unit4 = bank.units.find((u) => u.id === 4);
-    const unit3 = bank.units.find((u) => u.id === 3);
-    const earlierUnits = bank.units.filter((u) => u.id !== 3 && u.id !== 4);
+    // Determine primary expanded unit(s) vs collapsible other units across Units 1–9
+    const activeUnitIdSet = new Set(defaultSelectedUnitIds && defaultSelectedUnitIds.length ? defaultSelectedUnitIds : [4]);
+    if (explicitTopicsList && explicitTopicsList.length > 0) {
+      explicitTopicsList.forEach((tid) => {
+        const uNum = parseInt(tid.split(".")[0], 10);
+        if (!isNaN(uNum)) activeUnitIdSet.add(uNum);
+      });
+    }
+
+    const sortedUnits = [...bank.units].sort((a, b) => a.id - b.id);
+    const primaryUnits = sortedUnits.filter((u) => activeUnitIdSet.has(u.id));
+    const otherUnits = sortedUnits.filter((u) => !activeUnitIdSet.has(u.id));
 
     function buildUnitBox(unit, isPrimary) {
       const box = document.createElement("div");
@@ -240,26 +248,17 @@
       return box;
     }
 
-    if (unit4) {
-      container.appendChild(buildUnitBox(unit4, true));
-    }
+    primaryUnits.forEach((u) => {
+      container.appendChild(buildUnitBox(u, true));
+    });
 
-    if (unit3) {
-      container.appendChild(buildUnitBox(unit3, false));
-    }
-
-    // Optional collapsible section for General / Cumulative Knowledge (Units 1 & 2)
-    if (earlierUnits.length > 0) {
-      const hasEarlierSelected =
-        defaultSelectedUnitIds.some((id) => id === 1 || id === 2) ||
-        (explicitTopicsList && explicitTopicsList.some((t) => t.startsWith("1.") || t.startsWith("2.")));
-      if (hasEarlierSelected) showCumulativeDrawer = true;
-
+    // Collapsible section for all other APUSH units (Units 1–9)
+    if (otherUnits.length > 0) {
       const toggleDivider = document.createElement("div");
       toggleDivider.className = "general-knowledge-divider";
       toggleDivider.innerHTML = `
-        <span><strong>General / Cumulative Knowledge (Units 1–2: 1491–1754)</strong> — Keep collapsed to focus 100% on Unit 3, or expand when ready</span>
-        <span>${showCumulativeDrawer ? "Hide Units 1–2 &#9650;" : "Show Units 1–2 &#9660;"}</span>
+        <span><strong>Other APUSH Units (${otherUnits.map((u) => "U" + u.id).join(", ")})</strong> — Click to expand or combine sections across units</span>
+        <span>${showCumulativeDrawer ? "Hide Other Units &#9650;" : "Show Other Units &#9660;"}</span>
       `;
 
       const drawerWrap = document.createElement("div");
@@ -267,7 +266,7 @@
       drawerWrap.style.flexDirection = "column";
       drawerWrap.style.gap = "0.75rem";
 
-      earlierUnits.forEach((u) => {
+      otherUnits.forEach((u) => {
         drawerWrap.appendChild(buildUnitBox(u, false));
       });
 
@@ -275,8 +274,8 @@
         showCumulativeDrawer = !showCumulativeDrawer;
         drawerWrap.style.display = showCumulativeDrawer ? "flex" : "none";
         toggleDivider.querySelector("span:last-child").innerHTML = showCumulativeDrawer
-          ? "Hide Units 1–2 &#9650;"
-          : "Show Units 1–2 &#9660;";
+          ? "Hide Other Units &#9650;"
+          : "Show Other Units &#9660;";
       });
 
       container.appendChild(toggleDivider);
@@ -347,7 +346,7 @@
   }
 
   function clearClusterHighlight() {
-    document.querySelectorAll(".cluster-pill").forEach((p) => p.classList.remove("active"));
+    document.querySelectorAll("#u3ClusterBar .cluster-pill").forEach((p) => p.classList.remove("active"));
   }
 
   function initBuilderControls() {
@@ -365,61 +364,33 @@
       });
     });
 
-    // Unit 4.6-4.8 / Unit 4.3-4.5 / Unit 4 All / Unit 3 / Clear All / Cumulative Quick Toggles
-    const btnU4Late = document.getElementById("selectU4LateBtn");
-    const btnU4Tomorrow = document.getElementById("selectU4TomorrowBtn");
-    const btnUnit4Only = document.getElementById("selectUnit4OnlyBtn");
-    const btnUnit3Only = document.getElementById("selectUnit3OnlyBtn");
+    // Unit 1–9 Jump Buttons / Clear All / All Units 1–9 Quick Toggles
+    const unitJumpBtns = Array.from(document.querySelectorAll("[data-unit-jump]"));
     const btnClearTopics = document.getElementById("clearTopicsBtn");
     const btnAllUnits = document.getElementById("selectAllUnitsBtn");
 
     function setQuickToggleActive(activeBtn) {
-      [btnU4Late, btnU4Tomorrow, btnUnit4Only, btnUnit3Only, btnClearTopics, btnAllUnits].forEach((b) => {
+      [...unitJumpBtns, btnClearTopics, btnAllUnits].forEach((b) => {
         if (b) b.classList.toggle("active", b === activeBtn);
       });
     }
 
-    if (btnU4Late) {
-      btnU4Late.addEventListener("click", () => {
-        setQuickToggleActive(btnU4Late);
+    unitJumpBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const uNum = parseInt(btn.getAttribute("data-unit-jump") || "4", 10);
+        setQuickToggleActive(btn);
         clearClusterHighlight();
         showCumulativeDrawer = false;
-        renderUnitsFilterUI([4], ["4.6", "4.7", "4.8"]);
+        renderUnitsFilterUI([uNum]);
       });
-    }
-
-    if (btnU4Tomorrow) {
-      btnU4Tomorrow.addEventListener("click", () => {
-        setQuickToggleActive(btnU4Tomorrow);
-        clearClusterHighlight();
-        showCumulativeDrawer = false;
-        renderUnitsFilterUI([4], ["4.3", "4.4", "4.5"]);
-      });
-    }
-
-    if (btnUnit4Only) {
-      btnUnit4Only.addEventListener("click", () => {
-        setQuickToggleActive(btnUnit4Only);
-        clearClusterHighlight();
-        showCumulativeDrawer = false;
-        renderUnitsFilterUI([4]);
-      });
-    }
-
-    if (btnUnit3Only) {
-      btnUnit3Only.addEventListener("click", () => {
-        setQuickToggleActive(btnUnit3Only);
-        clearClusterHighlight();
-        showCumulativeDrawer = false;
-        renderUnitsFilterUI([3]);
-      });
-    }
+    });
 
     if (btnClearTopics) {
       btnClearTopics.addEventListener("click", () => {
         setQuickToggleActive(btnClearTopics);
         clearClusterHighlight();
-        renderUnitsFilterUI([], []);
+        showCumulativeDrawer = true;
+        renderUnitsFilterUI([4], []);
       });
     }
 
@@ -427,22 +398,23 @@
       btnAllUnits.addEventListener("click", () => {
         setQuickToggleActive(btnAllUnits);
         clearClusterHighlight();
-        showCumulativeDrawer = true;
-        renderUnitsFilterUI([1, 2, 3, 4]);
+        showCumulativeDrawer = false;
+        const allIds = getFullBank().units.map((u) => u.id);
+        renderUnitsFilterUI(allIds);
       });
     }
 
-    // Unit 3 Module Cluster Pills (3.2-3.4, 3.5-3.6, 3.7-3.9, 3.10-3.12)
-    document.querySelectorAll(".cluster-pill").forEach((pill) => {
+    // Module Cluster Pills (only within #u3ClusterBar, not SAQ filter pills!)
+    document.querySelectorAll("#u3ClusterBar .cluster-pill").forEach((pill) => {
       pill.addEventListener("click", () => {
         const topicsList = (pill.getAttribute("data-cluster") || "").split(",").filter(Boolean);
-        document.querySelectorAll(".cluster-pill").forEach((p) => p.classList.remove("active"));
+        document.querySelectorAll("#u3ClusterBar .cluster-pill").forEach((p) => p.classList.remove("active"));
         pill.classList.add("active");
-        btnUnit4Only?.classList.remove("active");
-        btnUnit3Only?.classList.remove("active");
-        btnClearTopics?.classList.remove("active");
-        btnAllUnits?.classList.remove("active");
-        renderUnitsFilterUI([3], topicsList);
+        const uNum = topicsList.length > 0 ? parseInt(topicsList[0].split(".")[0], 10) : 4;
+        const matchingJumpBtn = unitJumpBtns.find((b) => parseInt(b.getAttribute("data-unit-jump"), 10) === uNum);
+        setQuickToggleActive(matchingJumpBtn || null);
+        showCumulativeDrawer = false;
+        renderUnitsFilterUI([uNum], topicsList);
       });
     });
 
@@ -476,7 +448,10 @@
     // Hero inline action buttons
     const quickU3Btn = document.getElementById("quickUnit3DrillBtn");
     if (quickU3Btn) {
-      quickU3Btn.addEventListener("click", () => launchPresetQuiz("unit3-adaptive"));
+      quickU3Btn.addEventListener("click", () => {
+        const config = readBuilderConfig();
+        generateAndStartQuiz(config);
+      });
     }
 
     const quickWeakBtn = document.getElementById("quickWeakDrillBtn");
@@ -577,6 +552,38 @@
     const u3Topics = bank.units.find((u) => u.id === 3)?.topics.map((t) => t.id) || [];
     const u4Topics = bank.units.find((u) => u.id === 4)?.topics.map((t) => t.id) || ["4.1", "4.2"];
     const allTopics = bank.units.flatMap((u) => u.topics.map((t) => t.id));
+
+    if (presetName && presetName.startsWith("unit-")) {
+      const uNum = parseInt(presetName.split("-")[1], 10);
+      const unitObj = bank.units.find((u) => u.id === uNum);
+      if (unitObj) {
+        generateAndStartQuiz({
+          label: `${unitObj.code}: ${unitObj.title} Practice`,
+          strategy: "smart",
+          topics: unitObj.topics.map((t) => t.id),
+          format: "all",
+          count: 12,
+          feedbackMode: "tutor",
+          timerEnabled: true,
+          shuffleOptions: true
+        });
+        return;
+      }
+    }
+
+    if (presetName === "full-ap-exam") {
+      generateAndStartQuiz({
+        label: "Full 55-Question APUSH Exam Simulation (Units 1–9)",
+        strategy: "smart",
+        topics: allTopics,
+        format: "all",
+        count: 55,
+        feedbackMode: "exam",
+        timerEnabled: true,
+        shuffleOptions: true
+      });
+      return;
+    }
 
     if (presetName === "rq-4-6-4-8") {
       generateAndStartQuiz({
@@ -1523,13 +1530,16 @@
       else projBadge.textContent = `Projected AP Score: ${getProjectedApScoreInfo(overallPct).score}`;
     }
 
-    // Unit 3 specific mastery
-    const u3 = bank.units.find((u) => u.id === 3);
+    // Current Active Unit mastery (Unit 4 or whichever unit is selected)
+    const selectedTopicsNow = getSelectedTopicsFromUI();
+    const activeUnitNum =
+      selectedTopicsNow.length > 0 ? parseInt(selectedTopicsNow[0].split(".")[0], 10) || 4 : 4;
+    const activeUnitObj = bank.units.find((u) => u.id === activeUnitNum) || bank.units.find((u) => u.id === 4);
     let u3Attempts = 0;
     let u3Correct = 0;
     let u3PracticedTopics = 0;
-    if (u3) {
-      u3.topics.forEach((t) => {
+    if (activeUnitObj) {
+      activeUnitObj.topics.forEach((t) => {
         const st = userStats.topicStats[t.id];
         if (st && st.attempts > 0) {
           u3Attempts += st.attempts;
@@ -1539,8 +1549,10 @@
       });
     }
     const u3Pct = u3Attempts > 0 ? Math.round((u3Correct / u3Attempts) * 100) : null;
+    const statLbl = document.getElementById("currentFocusStatLabel");
+    if (statLbl && activeUnitObj) statLbl.textContent = `${activeUnitObj.code} Mastery (${activeUnitObj.title.split("(")[0].trim()})`;
     document.getElementById("unit3AccuracyVal").textContent = u3Pct !== null ? `${u3Pct}%` : "--%";
-    document.getElementById("unit3CoverageSub").textContent = `${u3PracticedTopics} / ${u3 ? u3.topics.length : 11} Unit 3 sub-topics practiced`;
+    document.getElementById("unit3CoverageSub").textContent = `${u3PracticedTopics} / ${activeUnitObj ? activeUnitObj.topics.length : 8} ${activeUnitObj ? activeUnitObj.code : "Unit"} sections practiced`;
 
     // Identify weakest practiced topic (or suggest diagnostic)
     const allTopicsFlat = bank.units.flatMap((u) => u.topics);
@@ -2052,6 +2064,10 @@ Return ONLY valid JSON matching this structure:
       renderParentTrackerView();
     });
 
+    document.getElementById("parentUnitFilterSelect")?.addEventListener("change", () => {
+      renderParentTrackerView();
+    });
+
     refreshBtn?.addEventListener("click", () => {
       fetchAllStudentsFromFirestore();
     });
@@ -2273,9 +2289,8 @@ Return ONLY valid JSON matching this structure:
 
   function renderParentTrackerView() {
     const bank = getFullBank();
-    const u4 = bank.units.find((u) => u.id === 4);
-    const u3 = bank.units.find((u) => u.id === 3);
-    const trackedTopics = [...(u4 ? u4.topics : []), ...(u3 ? u3.topics : [])];
+    const allUnitsSorted = [...bank.units].sort((a, b) => a.id - b.id);
+    const allTopicsAllUnits = allUnitsSorted.flatMap((u) => u.topics);
 
     // Determine which stats object we are inspecting (Cloud Student vs Local Device)
     let activeProfileName = "This Device (Local Browser)";
@@ -2290,6 +2305,19 @@ Return ONLY valid JSON matching this structure:
       lastUpdatedIso = cloudDoc.updatedAt || targetStats.lastActiveIso;
       isCloudProfile = true;
     }
+
+    const parentUnitFilter = document.getElementById("parentUnitFilterSelect")?.value || "practiced";
+    let tableTopics = allTopicsAllUnits;
+    if (parentUnitFilter === "practiced") {
+      tableTopics = allTopicsAllUnits.filter((t) => {
+        const st = (targetStats.topicStats || {})[t.id];
+        return (st && st.attempts > 0) || t.id.startsWith("4.");
+      });
+    } else if (parentUnitFilter !== "all") {
+      const unitObj = bank.units.find((u) => String(u.id) === parentUnitFilter);
+      tableTopics = unitObj ? unitObj.topics : allTopicsAllUnits;
+    }
+    const trackedTopics = allTopicsAllUnits;
 
     // Update Sync Banner
     const syncBadge = document.getElementById("parentSyncBadge");
@@ -2364,7 +2392,7 @@ Return ONLY valid JSON matching this structure:
 
     const u3Acc = u3Att > 0 ? Math.round((u3Corr / u3Att) * 100) : null;
     document.getElementById("parentU3AccVal").textContent = u3Acc !== null ? `${u3Acc}%` : "--%";
-    document.getElementById("parentU3SectionsSub").textContent = `${u3PracticedCount} of ${trackedTopics.length} Unit 4 & 3 sections practiced`;
+    document.getElementById("parentU3SectionsSub").textContent = `${u3PracticedCount} of ${trackedTopics.length} total APUSH sections practiced`;
     document.getElementById("parentU3ProgressFill").style.width = `${u3Acc || 0}%`;
     document.getElementById("parentU3ProjectedPill").textContent =
       u3Acc !== null ? `Projected AP Score: ${getProjectedApScoreInfo(u3Acc).score}` : "Needs Diagnostic";
@@ -2378,10 +2406,10 @@ Return ONLY valid JSON matching this structure:
         ? "All practiced sections are at 75% accuracy or higher!"
         : "No sections flagged yet — have him take a quiz to identify weak areas.";
 
-    // Populate Unit 4 & Unit 3 Section-by-Section Table
+    // Populate Units 1–9 Section-by-Section Table
     const tbody = document.getElementById("parentSectionTableBody");
     if (tbody) {
-      tbody.innerHTML = trackedTopics
+      tbody.innerHTML = tableTopics
         .map((t) => {
           const st = (targetStats.topicStats || {})[t.id] || { attempts: 0, correct: 0 };
           const pct = st.attempts > 0 ? Math.round((st.correct / st.attempts) * 100) : null;

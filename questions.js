@@ -1,5 +1,5 @@
-// AP US History (APUSH) Comprehensive Question Bank — Units 1–4 (136 Questions, 30 Stimuli)
-// Authentic Honors/AP Exam-level multiple-choice questions with all-true distractors and balanced option lengths.
+// AP US History (APUSH) Complete Full-Year Question Bank — Units 1–9 (300 Hard-Mode MCQs, 57 Stimuli)
+// Authentic Honors/AP Exam-level multiple-choice questions with all-true distractors and exact 25/25/25/25 option-length balance.
 
 window.APUSH_DATA = {
   "units": [
@@ -156,6 +156,211 @@ window.APUSH_DATA = {
         {
           "id": "4.8",
           "title": "The Old South, King Cotton, and Enslaved Resistance"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "code": "Unit 5",
+      "title": "Period 5: 1844–1877",
+      "subtitle": "Manifest Destiny, Sectional Crisis, Civil War & Reconstruction",
+      "weight": "10–17% Exam Weight",
+      "topics": [
+        {
+          "id": "5.2",
+          "title": "Manifest Destiny & Territorial Expansion"
+        },
+        {
+          "id": "5.3",
+          "title": "The Mexican–American War & Wilmot Proviso"
+        },
+        {
+          "id": "5.4",
+          "title": "The Compromise of 1850 & Fugitive Slave Act"
+        },
+        {
+          "id": "5.5",
+          "title": "Sectional Conflict: Immigration, Nativism & Bleeding Kansas"
+        },
+        {
+          "id": "5.6",
+          "title": "Failure of Compromise: Dred Scott, Lincoln-Douglas & Harpers Ferry"
+        },
+        {
+          "id": "5.7",
+          "title": "Election of 1860 and Secession"
+        },
+        {
+          "id": "5.8",
+          "title": "Military Conflict in the Civil War"
+        },
+        {
+          "id": "5.9",
+          "title": "Government Policies During the Civil War & Emancipation"
+        },
+        {
+          "id": "5.10",
+          "title": "Reconstruction (Presidential vs. Radical & 13th–15th Amendments)"
+        },
+        {
+          "id": "5.11",
+          "title": "Failure of Reconstruction, Sharecropping & Compromise of 1877"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "code": "Unit 6",
+      "title": "Period 6: 1865–1898",
+      "subtitle": "Westward Conquest, Industrial Capitalism, Labor, Immigration & Populism",
+      "weight": "10–17% Exam Weight",
+      "topics": [
+        {
+          "id": "6.2",
+          "title": "Westward Expansion: Economic Development & Railroads"
+        },
+        {
+          "id": "6.3",
+          "title": "Westward Expansion: Native American Resistance & Dawes Act"
+        },
+        {
+          "id": "6.4",
+          "title": "The 'New South' & Jim Crow Segregation"
+        },
+        {
+          "id": "6.5",
+          "title": "Technological Innovation & Rise of Industrial Capitalism"
+        },
+        {
+          "id": "6.6",
+          "title": "Labor in the Gilded Age (Knights of Labor, AFL & Strikes)"
+        },
+        {
+          "id": "6.7",
+          "title": "Immigration, Nativism & Urbanization (1865–1898)"
+        },
+        {
+          "id": "6.8",
+          "title": "Responses to Industrialism: Social Darwinism, Gospel of Wealth & Social Gospel"
+        },
+        {
+          "id": "6.9",
+          "title": "Gilded Age Politics, Agrarian Revolt & the Populist Party"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "code": "Unit 7",
+      "title": "Period 7: 1890–1945",
+      "subtitle": "Imperialism, Progressivism, WWI, 1920s, New Deal & World War II",
+      "weight": "10–17% Exam Weight",
+      "topics": [
+        {
+          "id": "7.2",
+          "title": "Imperialism Debates & the Spanish–American War (1898)"
+        },
+        {
+          "id": "7.3",
+          "title": "The Progressive Movement & Muckrakers (Roosevelt, Taft, Wilson)"
+        },
+        {
+          "id": "7.4",
+          "title": "World War I: Neutrality, Mobilization, Home Front & Versailles"
+        },
+        {
+          "id": "7.5",
+          "title": "1920s Innovations, Consumer Culture & Great Migration / Harlem Renaissance"
+        },
+        {
+          "id": "7.6",
+          "title": "1920s Cultural & Political Controversies (Nativism, Scopes, Prohibition)"
+        },
+        {
+          "id": "7.7",
+          "title": "The Great Depression & FDR's New Deal (Relief, Recovery, Reform)"
+        },
+        {
+          "id": "7.8",
+          "title": "Interwar Foreign Policy (Isolationism to Lend-Lease)"
+        },
+        {
+          "id": "7.9",
+          "title": "World War II: Mobilization, Home Front & Wartime Strategy"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "code": "Unit 8",
+      "title": "Period 8: 1945–1980",
+      "subtitle": "Cold War Containment, Civil Rights, Great Society, Vietnam & 1970s Crisis",
+      "weight": "10–17% Exam Weight",
+      "topics": [
+        {
+          "id": "8.2",
+          "title": "The Cold War (Containment, Truman Doctrine, Marshall Plan & Korea)"
+        },
+        {
+          "id": "8.3",
+          "title": "The Red Scare & Domestic Anticommunism"
+        },
+        {
+          "id": "8.4",
+          "title": "Postwar Economy, Sunbelt Migration & Suburban Culture (1945–1960)"
+        },
+        {
+          "id": "8.5",
+          "title": "Early Civil Rights Movement (1940s–1960: Brown, Montgomery, Little Rock)"
+        },
+        {
+          "id": "8.6",
+          "title": "America as a World Power (Eisenhower, JFK, Cuba & Decolonization)"
+        },
+        {
+          "id": "8.7",
+          "title": "The Vietnam War (Gulf of Tonkin, Tet Offensive & Vietnamization)"
+        },
+        {
+          "id": "8.8",
+          "title": "LBJ's Great Society & the Warren Court"
+        },
+        {
+          "id": "8.9",
+          "title": "1960s–1970s Expanding Civil Rights, Feminism, Youth Counterculture & Environment"
+        },
+        {
+          "id": "8.10",
+          "title": "1970s Détente, Stagflation, Watergate & Crisis of Confidence"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "code": "Unit 9",
+      "title": "Period 9: 1980–Present",
+      "subtitle": "Reagan Conservatism, End of the Cold War, Globalization & Post-9/11 Era",
+      "weight": "4–6% Exam Weight",
+      "topics": [
+        {
+          "id": "9.2",
+          "title": "Reagan and Conservatism (Supply-Side Economics, Deregulation & Moral Majority)"
+        },
+        {
+          "id": "9.3",
+          "title": "The End of the Cold War (Defense Buildup, Gorbachev & Soviet Collapse)"
+        },
+        {
+          "id": "9.4",
+          "title": "A Changing Economy: Digital Revolution, Free Trade (NAFTA) & Deindustrialization"
+        },
+        {
+          "id": "9.5",
+          "title": "Migration and Demographic Shifts Since 1980"
+        },
+        {
+          "id": "9.6",
+          "title": "Challenges of the 21st Century (9/11, War on Terror & Domestic Debates)"
         }
       ]
     }
@@ -400,6 +605,222 @@ window.APUSH_DATA = {
       "title": "Defense of Southern Social Institutions, 1837–1854",
       "content": "“I hold that in the present state of civilization, where two races of different origin, and distinguished by color, and other physical differences, as well as intellectual, are brought together, the relation now existing in the slaveholding States between the two, is, instead of an evil, a good—a positive good... There never has yet existed a wealthy and civilized society in which one portion of the community did not, in point of fact, live on the labor of the other. Compare the condition of our enslaved laborers—cared for in sickness, infancy, and old age—with the free laborers of Northern cities and European factories, who are cast aside to starve in almshouses whenever market wages fall or their strength fails.”",
       "attribution": "— Synthesized from public addresses and treatises by southern political theorists, 1837–1854"
+    },
+    "stim_u5_1": {
+      "id": "stim_u5_1",
+      "unit": 5,
+      "type": "Primary Source",
+      "title": "Congressional Debate on Territory Acquired from Mexico, 1846",
+      "content": "<div class=\"stim-dual\">\n        <p><strong>Excerpt 1:</strong> “Provided, That, as an express and fundamental condition to the acquisition of any territory from the Republic of Mexico by the United States, by virtue of any treaty which may be negotiated between them, and to the use by the Executive of the moneys herein appropriated, neither slavery nor involuntary servitude shall ever exist in any part of said territory, except for crime, whereof the party shall first be duly convicted.”</p>\n        <p><strong>Excerpt 2:</strong> “Resolved, That the territories of the United States belong to the several States composing this Union, and are held by them as their joint and common property... Resolved, That the enactment of any law which should directly, or by its effects, deprive the citizens of any of the States of this Union from emigrating, with their property, into any of the territories of the United States, will make such discrimination, and would, therefore, be a violation of the Constitution and the rights of the States from which such citizens emigrated.”</p>\n      </div>",
+      "attribution": "— Floor amendment introduced in the U.S. House of Representatives and counter-resolutions presented in the U.S. Senate during the war with Mexico"
+    },
+    "stim_u5_2": {
+      "id": "stim_u5_2",
+      "unit": 5,
+      "type": "Primary Source",
+      "title": "Supreme Court Opinion on Territorial Slavery and Citizenship, March 1857",
+      "content": "“The question before us is, whether the class of persons described in the plea in abatement compose a portion of this people, and are constituent members of this sovereignty? We think they are not, and that they are not included, and were not intended to be included, under the word ‘citizens’ in the Constitution, and can therefore claim none of the rights and privileges which that instrument provides for and secures to citizens of the United States... Now, as we have already said in an earlier part of this opinion, upon a different point, the right of property in a slave is distinctly and expressly affirmed in the Constitution... And an act of Congress which deprives a citizen of the United States of his liberty or property, merely because he came himself or brought his property into a particular Territory of the United States, and who had committed no offense against the laws, could hardly be dignified with the name of due process of law.”",
+      "attribution": "— Majority opinion of the Supreme Court of the United States, March 1857"
+    },
+    "stim_u5_3": {
+      "id": "stim_u5_3",
+      "unit": 5,
+      "type": "Primary Source",
+      "title": "Second Presidential Inaugural Address, March 1865",
+      "content": "“One-eighth of the whole population were colored slaves, not distributed generally over the Union, but localized in the southern part of it. These slaves constituted a peculiar and powerful interest. All knew that this interest was somehow the cause of the war. To strengthen, perpetuate, and extend this interest was the object for which the insurgents would rend the Union even by war, while the Government claimed no right to do more than to restrict the territorial enlargement of it. Neither party expected for the war the magnitude or the duration which it has already attained. Neither anticipated that the cause of the conflict might cease with or even before the conflict itself should cease... Fondly do we hope, fervently do we pray, that this mighty scourge of war may speedily pass away. Yet, if God wills that it continue until all the wealth piled by the bondman’s two hundred and fifty years of unrequited toil shall be sunk, and until every drop of blood drawn with the lash shall be paid by another drawn with the sword, as was said three thousand years ago, so still it must be said ‘the judgments of the Lord are true and righteous altogether.’”",
+      "attribution": "— Presidential inaugural address delivered at the U.S. Capitol, March 1865"
+    },
+    "stim_u5_4": {
+      "id": "stim_u5_4",
+      "unit": 5,
+      "type": "Primary Source",
+      "title": "Petition of Freedpeople to the Union Land Commissioner, 1865",
+      "content": "“General, we want Homesteads; we were promised Homesteads by the government. If it does not carry out the promises its agents made to us, if the government having concluded to befriend its late enemies and to neglect to observe the principles of common faith between itself and us its allies in the war you said was over, now takes away from them all right to the soil they stand upon save such as they can get by again working for your late and their all time enemies—if the government does so we are left in a more unpleasant condition than our former... We are ready to pay for this land. Shall not we who are freedmen and have been always true to this Union have the same rights as are enjoyed by others? Have we broken any law of these United States? Have we forfeited our rights of property in Land? If not, then are not our rights as a free people and good citizens of these United States to be considered before the rights of those who were found in rebellion against this good and just Government?”",
+      "attribution": "— Petition from a committee of formerly enslaved residents on the South Carolina Sea Islands to a federal bureau commissioner, October 1865"
+    },
+    "stim_u5_5": {
+      "id": "stim_u5_5",
+      "unit": 5,
+      "type": "Secondary Source",
+      "title": "Paired Historian Interpretations of Reconstruction, 1988 & 2003",
+      "content": "<div class=\"stim-dual\">\n        <p><strong>Excerpt 1 (1988):</strong> “Far from being a tragic era of vindictive misrule, post-Civil War Reconstruction constituted an unprecedented experiment in interracial democracy propelled at every turn by the self-mobilization of emancipated African Americans. By organizing independent churches, schools, and Union Leagues, Black Southerners placed equal national citizenship, public education, and the right to vote at the center of the Republican agenda, fundamentally rewriting the federal Constitution even though that democratic revolution was later violently overthrown.”</p>\n        <p><strong>Excerpt 2 (2003):</strong> “To explain why federal enforcement unraveled so rapidly, historians must look beyond Southern ballot-box terror to the ideological boundaries of Northern free-labor thought itself. Convinced that legal equality and wage contracts sufficed to guarantee upward mobility, moderate Northern Republicans recoiled from confiscating planter estates and increasingly equated Southern Black demands for federal protection and public spending with urban labor radicalism and high taxes—allowing organized white paramilitaries to topple biracial state governments with impunity.”</p>\n      </div>",
+      "attribution": "— Adapted from two modern scholarly studies of post-emancipation politics and political economy, published in 1988 and 2003"
+    },
+    "stim_u5_6": {
+      "id": "stim_u5_6",
+      "unit": 5,
+      "type": "Primary Source",
+      "title": "State Legislation Regulating Freed Laborers, Mississippi, November 1865",
+      "content": "“Be it enacted by the Legislature of the State of Mississippi... That all freedmen, free negroes, and mulattoes in this State, over the age of eighteen years, found on the second Monday in January, 1866, or thereafter, with no lawful employment or business, or found unlawfully assembling themselves together, either in the day or night time... shall be deemed vagrants, and on conviction thereof shall be fined in a sum not exceeding fifty dollars... and in case any freedman, free negro, or mulatto shall fail for five days after the imposition of any fine or forfeiture upon him or her for violation of any of the provisions of this act to pay the same, that it shall be, and is hereby, made the duty of the sheriff of the proper county to hire out said freedman, free negro, or mulatto, to any person who will, for the shortest period of service, pay said fine and forfeiture and all costs... Provided, that the provisions of this section shall not be so construed as to allow any freedman, free negro, or mulatto to rent or lease any lands or tenements except in incorporated cities or towns.”",
+      "attribution": "— Statutes enacted by the Mississippi State Legislature, November 1865"
+    },
+    "stim_u6_1": {
+      "id": "stim_u6_1",
+      "unit": 6,
+      "type": "Primary Source",
+      "title": "Federal Statute on Indigenous Land Tenure, February 1887",
+      "content": "“Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That in all cases where any tribe or band of Indians has been, or shall hereafter be, located upon any reservation created for their use... the President of the United States be, and he hereby is, authorized, whenever in his opinion any reservation or any part thereof of such Indians is advantageous for agricultural and grazing purposes, to cause said reservation, or any part thereof, to be surveyed, or resurveyed if necessary, and to allot the lands in said reservation to any Indian located thereon in quantities as follows: To each head of a family, one-quarter of a section [160 acres]; To each single person over eighteen years of age, one-eighth of a section... Upon the approval of the allotments provided for in this act by the Secretary of the Interior, he shall cause patents to issue therefor in the name of the allottees, which patents shall be of the legal effect, and declare that the United States does and will hold the land thus allotted, for the period of twenty-five years, in trust for the sole use and benefit of the Indian to whom such allotment shall have been made... And at any time after lands have been allotted to all the Indians of any tribe as herein provided, it shall be lawful for the Secretary of the Interior to negotiate with such Indian tribe for the purchase and release by said tribe... of such portions of its reservation not allotted as such tribe shall, from time to time, consent to sell, on such terms and conditions as shall be considered just and equitable... And every Indian born within the territorial limits of the United States to whom allotments shall have been made under the provisions of this act, or under any law or treaty, and every Indian born within the territorial limits of the United States who has voluntarily taken up, within said limits, his residence separate and apart from any tribe of Indians therein, and has adopted the habits of civilized life, is hereby declared to be a citizen of the United States.”",
+      "attribution": "— Act of the Forty-Ninth United States Congress, February 8, 1887"
+    },
+    "stim_u6_2": {
+      "id": "stim_u6_2",
+      "unit": 6,
+      "type": "Primary Source",
+      "title": "Essay on Wealth Accumulation and Philanthropy, June 1889",
+      "content": "“The problem of our age is the proper administration of wealth, so that the ties of brotherhood may still bind together the rich and poor in harmonious relationship. The conditions of human life have not only been changed, but revolutionized, within the past few hundred years. In former days there was little difference between the dwelling, dress, food, and environment of the chief and those of his retainers... Contrast the cottage of the laborer today with the palace of the millionaire! Yet the law of competition, be it benign or not, is here; we cannot evade it; no substitutes for it have been found; and while the law may be sometimes hard for the individual, it is best for the race, because it insures the survival of the fittest in every department. We accept and welcome, therefore, as conditions to which we must accommodate ourselves, great inequality of environment, the concentration of business, industrial and commercial, in the hands of a few... What then is the proper mode of administering wealth after the laws upon which civilization is founded have thrown it into the hands of the few? ... There remains, then, only one mode of using great fortunes: that the millionaire become the mere agent and trustee for his poorer brethren, bringing to their service his superior wisdom, experience, and ability to administer, doing for them better than they would or could do for themselves. In bestowing charity, the main consideration should be to help those who will help themselves; to place within reach of the community ladders upon which the aspiring can rise—parks, works of art, public libraries, and institutions of learning—rather than indiscriminate almsgiving that rewards the slothful and drunken. The man who dies leaving behind him millions of available wealth, which were his to administer during his life, will pass away unwept, unhonored, and unsung; the man who dies thus rich dies disgraced.”",
+      "attribution": "— Essay by a prominent American steel industrialist in a New York monthly periodical, June 1889"
+    },
+    "stim_u6_3": {
+      "id": "stim_u6_3",
+      "unit": 6,
+      "type": "Primary Source",
+      "title": "Paired Addresses on Southern Race Relations, 1895 & 1903",
+      "content": "<div class=\"stim-dual\">\n        <p><strong>Excerpt 1 (1895):</strong> “Our greatest danger is that in the great leap from slavery to freedom we may overlook the fact that the masses of us are to live by the productions of our hands, and fail to keep in mind that we shall prosper in proportion as we learn to dignify and glorify common labor, and put brains and skill into the common occupations of life... No race can prosper till it learns that there is as much dignity in tilling a field as in writing a poem. It is at the bottom of life we must begin, and not at the top. Nor should we permit our grievances to overshadow our opportunities... To those of the white race who look to the incoming of those of foreign birth and strange tongue and habits for the prosperity of the South, were I permitted I would repeat what I say to my own race, ‘Cast down your bucket where you are.’ Cast it down among the eight millions of Negroes whose habits you know... In all things that are purely social we can be as separate as the fingers, yet one as the hand in all things essential to mutual progress... The agitation of questions of social equality is the extremest folly, and that progress in the enjoyment of all the privileges that will come to us must be the result of severe and constant struggle rather than of artificial forcing.”</p>\n        <p><strong>Excerpt 2 (1903):</strong> “The prominent Southern educator distinctly asks that Black people give up, at least for the present, three things—first, political power; second, insistence on civil rights; third, higher education of Negro youth—and concentrate all their energies on industrial education, the accumulation of wealth, and the conciliation of the South. This policy has been courageously and insistently advocated for over fifteen years; and what has been the return? In these years there have occurred: the disfranchisement of the Negro; the legal creation of a distinct status of civil inferiority for the Negro; the steady withdrawal of aid from institutions for the higher training of the Negro... Is it possible, and probable, that nine millions of men can make effective progress in economic lines if they are deprived of political rights, made a servile caste, and allowed only the most meager chance for developing their exceptional men? If history and reason give any distinct answer to these questions, it is an emphatic No. On the contrary, it is utterly impossible, under modern competitive methods, for workingmen and property-owners to defend their rights and exist without the right of suffrage.”</p>\n      </div>",
+      "attribution": "— Excerpt 1: Public address delivered at an industrial exposition in Georgia (September 1895); Excerpt 2: Sociological essay collection published in Chicago (April 1903)"
+    },
+    "stim_u6_4": {
+      "id": "stim_u6_4",
+      "unit": 6,
+      "type": "Primary Source",
+      "title": "National Third-Party Platform Adopted in Nebraska, July 1892",
+      "content": "“We meet in the midst of a nation brought to the verge of moral, political, and material ruin. Corruption dominates the ballot-box, the Legislatures, the Congress, and touches even the ermine of the bench... The fruits of the toil of millions are boldly stolen to build up colossal fortunes for a few, unprecedented in the history of mankind; and the possessors of those, in turn, despise the republic and endanger liberty. From the same prolific womb of governmental injustice we breed the two great classes—tramps and millionaires. The national power to create money is appropriated to enrich bondholders; a vast public debt payable in legal tender currency has been funded into gold-bearing bonds, thereby adding millions to the burdens of the people. Silver, which has been accepted as coin since the dawn of history, has been demonetized to add to the purchasing power of gold by decreasing the value of all forms of property as well as human labor... We believe that the power of government—in other words, of the people—should be expanded as rapidly and as far as the good sense of an intelligent people and the teachings of experience shall justify, to the end that oppression, injustice, and poverty shall eventually cease in the land... Therefore we declare: First, That we demand a national currency, safe, sound, and flexible, issued by the general government only, a full legal tender for all debts, public and private, without the use of banking corporations, and the free and unlimited coinage of silver and gold at the present legal ratio of 16 to 1. Second, That we demand a graduated income tax, and that postal savings banks be established by the government for the safe deposit of the earnings of the people. Third, Transportation being a means of exchange and a public necessity, the government should own and operate the railroads in the interest of the people; and the telegraph and telephone, like the post-office system, being a necessity for the transmission of news, should be owned and operated by the government.”",
+      "attribution": "— Preamble and platform adopted at a national nominating convention in Nebraska, July 4, 1892"
+    },
+    "stim_u6_5": {
+      "id": "stim_u6_5",
+      "unit": 6,
+      "type": "Secondary Source",
+      "title": "Paired Historian Interpretations of Gilded Age Industrialists, 1934 & 1977",
+      "content": "<div class=\"stim-dual\">\n        <p><strong>Historian A (1934):</strong> “The great industrialists and financiers who seized command of the American economy after the Civil War did not triumph primarily as inventors or shop-floor engineers. Rather, like medieval lords erecting tollgates across navigable rivers, they occupied the strategic choke points of continental commerce and extracted tribute from farmers, laborers, and competitors alike. Through secret railroad freight rebates, watered stock, predatory price wars, high protective tariffs purchased from compliant legislators, and armed suppression of trade unions, they subordinated democratic governance to private monopoly accumulation.”</p>\n        <p><strong>Historian B (1977):</strong> “Focusing chiefly on financial speculation and political bribery obscures the enduring institutional revolution that propelled the United States to global industrial leadership by 1900. In capital-intensive industries where new continuous-process machinery made high-volume output possible, modern multi-unit business enterprises replaced the fragmented coordination of small family firms with hierarchies of salaried, professional managers. By integrating mass production directly with raw-material procurement and national distribution networks, administrative coordination dramatically increased throughput, stabilized supply chains, and drove down unit prices for millions of consumers.”</p>\n      </div>",
+      "attribution": "— Adapted from two influential twentieth-century historical studies of late-nineteenth-century American business (1934 and 1977)"
+    },
+    "stim_u7_1": {
+      "id": "stim_u7_1",
+      "unit": 7,
+      "type": "Primary Source",
+      "title": "Platform of an Organization Opposing Overseas Annexation, October 1899",
+      "content": "“We hold that the policy known as imperialism is hostile to liberty and tends toward militarism, an evil from which it has been our glory to be free. We regret that it has become necessary in the land of Washington and Lincoln to reaffirm that all men, of whatever race or color, are entitled to life, liberty, and the pursuit of happiness. We maintain that governments derive their just powers from the consent of the governed. We insist that the subjugation of any people is ‘criminal aggression’ and open disloyalty to the distinctive principles of our Government.\n\nWe earnestly condemn the policy of the present National Administration in the Pacific archipelago. It seeks to extinguish the spirit of 1776 in those islands. We deplore the sacrifice of our soldiers and sailors, whose bravery deserves admiration even in an unjust war. We denounce the slaughter of the islanders, who have been cheated of their hard-won freedom from Spain... A self-governing state cannot accept sovereignty over an unwilling people. The United States cannot play the part of tyrant abroad and remain a republic at home.”",
+      "attribution": "— Policy declaration adopted at a national civic convention in Chicago, October 1899"
+    },
+    "stim_u7_2": {
+      "id": "stim_u7_2",
+      "unit": 7,
+      "type": "Primary Source",
+      "title": "Supreme Court Opinion on Wartime Speech Restrictions, March 1919",
+      "content": "“The document in question upon its first printed side recited the first section of the Thirteenth Amendment, said that the idea embodied in it was violated by the Conscription Act, and that a conscript is little better than a convict. In impassioned language it intimated that conscription was despotism in its worst form and a monstrous wrong against humanity in the interest of Wall Street’s chosen few... Of course the document would not have been sent unless it had been intended to have some effect, and we do not see what effect it could be expected to have upon persons subject to the draft except to influence them to obstruct the carrying of it out.\n\nWe admit that in many places and in ordinary times the defendants in saying all that was said in the circular would have been within their constitutional rights. But the character of every act depends upon the circumstances in which it is done. The most stringent protection of free speech would not protect a man in falsely shouting fire in a theatre and causing a panic... The question in every case is whether the words used are used in such circumstances and are of such a nature as to create a clear and present danger that they will bring about the substantive evils that Congress has a right to prevent. It is a question of proximity and degree. When a nation is at war many things that might be said in time of peace are such a hindrance to its effort that their utterance will not be endured so long as men fight.”",
+      "attribution": "— Unanimous majority opinion of the Supreme Court of the United States, March 1919"
+    },
+    "stim_u7_3": {
+      "id": "stim_u7_3",
+      "unit": 7,
+      "type": "Primary Source",
+      "title": "Senate Debate on Ratification of a Postwar Peace Treaty, November 1919",
+      "content": "<div class=\"stim-dual\">\n  <p><strong>Proposed Committee Reservation:</strong> “The United States assumes no obligation to preserve the territorial integrity or political independence of any other country by the employment of its military or naval forces, its resources, or any form of economic boycott, or to interfere in controversies between nations—whether members of the international organization or not—under the provisions of the tenth article, unless in any particular case the Congress, which, under the Constitution, has the sole power to declare war or authorize the employment of the military or naval forces of the United States, shall, in the exercise of full liberty of action, by act or joint resolution so provide.”</p>\n  <p><strong>Executive Message to Senate Supporters:</strong> “To adopt this reservation is not to interpret the Covenant, but to nullify it. The tenth article seems to me to constitute the very backbone of the whole Covenant; without that mutual guarantee against external aggression, the international association would be hardly more than an influential debating society.”</p>\n</div>",
+      "attribution": "— Proposed reservation from the Senate Committee on Foreign Relations and a presidential letter to Senate leaders, November 1919"
+    },
+    "stim_u7_4": {
+      "id": "stim_u7_4",
+      "unit": 7,
+      "type": "Primary Source",
+      "title": "Congressional Legislation Restricting Immigration Quotas, May 1924",
+      "content": "“Sec. 4. When used in this Act the term ‘non-quota immigrant’ means—(c) An immigrant who was born in the Dominion of Canada, Newfoundland, the Republic of Mexico, the Republic of Cuba, the Republic of Haiti, the Dominican Republic, the Canal Zone, or an independent country of Central or South America, and his wife, and his unmarried children under eighteen years of age, if accompanying or following to join him...\n\nSec. 11. (a) The annual quota of any nationality shall be two per centum of the number of foreign-born individuals of such nationality resident in continental United States as determined by the United States census of 1890, the minimum quota of any nationality to be one hundred...\n\nSec. 13. (c) No alien ineligible to citizenship shall be admitted to the United States unless such alien is admissible as a non-quota immigrant under the provisions of subdivisions (b), (d), or (e) of section 4, or is the wife, or the unmarried child under eighteen years of age, of a minister of any religious denomination, or a professor of a college, academy, seminary, or university.”",
+      "attribution": "— Act of the United States Congress regulating foreign entry and naturalization, May 1924"
+    },
+    "stim_u7_5": {
+      "id": "stim_u7_5",
+      "unit": 7,
+      "type": "Primary Source",
+      "title": "Presidential Radio Address on Judicial Reform, March 1937",
+      "content": "“Last Thursday I described the American form of Government as a three-horse team provided by the Constitution to the American people so that their field might be plowed. The three horses are, of course, the three branches of government—the Congress, the Executive, and the Courts. Two of the horses are pulling in unison today; the third is not.\n\nSince the rise of the modern movement for social and economic progress through legislation, the Court has more and more often and more and more boldly asserted a power to veto laws passed by the Congress and by State Legislatures in complete disregard of tree-root economic realities... We have, therefore, reached the point as a Nation where we must take action to save the Constitution from the Court and the Court from itself. We want a Supreme Court which will do justice under the Constitution—not over it.\n\nWhat is my proposal? It is simply this: whenever a Judge or Justice of any Federal Court has reached the age of seventy and does not avail himself of the opportunity to retire on a pension, a new member shall be appointed by the President then in office, with the approval, as required by the Constitution, of the Senate.”",
+      "attribution": "— Nationwide radio broadcast delivered from the White House, March 1937"
+    },
+    "stim_u7_6": {
+      "id": "stim_u7_6",
+      "unit": 7,
+      "type": "Primary Source",
+      "title": "Executive Order Authorizing Military Exclusion Zones, February 1942",
+      "content": "“Whereas the successful prosecution of the war requires every possible protection against espionage and against sabotage to national-defense material, national-defense premises, and national-defense utilities as defined in the Act of April 20, 1918, as amended by the Act of November 30, 1940, and the Act of August 21, 1941:\n\nNow, therefore, by virtue of the authority vested in me as President of the United States, and Commander in Chief of the Army and Navy, I hereby authorize and direct the Secretary of War, and the Military Commanders whom he may from time to time designate, whenever he or any designated Commander deems such action necessary or desirable, to prescribe military areas in such places and of such extent as he or the appropriate Military Commander may determine, from which any or all persons may be excluded, and with respect to which, the right of any person to enter, remain in, or leave shall be subject to whatever restrictions the Secretary of War or the appropriate Military Commander may impose in his discretion. The Secretary of War is hereby authorized to provide for residents of any such area who are excluded therefrom, such transportation, food, shelter, and other accommodations as may be necessary.”",
+      "attribution": "— Presidential directive issued in Washington, D.C., February 1942"
+    },
+    "stim_u8_1": {
+      "id": "stim_u8_1",
+      "unit": 8,
+      "type": "Primary Source",
+      "title": "Diplomatic Dispatch on Soviet Policy, February 1946",
+      "content": "“At bottom of Kremlin’s neurotic view of world affairs is traditional and instinctive Russian sense of insecurity... For this reason they have always feared foreign penetration, feared direct contact between Western world and their own, feared what would happen if Russians learned truth about world without or if foreigners learned truth about world within. And they have learned to seek security only in patient but deadly struggle for total destruction of rival power, never in compacts and compromises with it.\n\nImpervious to logic of reason, and it is highly sensitive to logic of force. For this reason it can easily withdraw—and usually does when strong resistance is encountered at any point. Thus, if the adversary has sufficient force and makes clear his readiness to use it, he rarely has to do so... Much depends on health and vigor of our own society. World communism is like malignant parasite which feeds only on diseased tissue. Every courageous and incisive measure to solve internal problems of our own society, to improve self-confidence, discipline, morale, and community spirit of our own people, is a diplomatic victory over Moscow worth a thousand diplomatic notes and joint communiqués.”",
+      "attribution": "— Confidential cable transmitted from the United States Embassy in Moscow to the Department of State, February 1946"
+    },
+    "stim_u8_2": {
+      "id": "stim_u8_2",
+      "unit": 8,
+      "type": "Primary Source",
+      "title": "Open Letter Written from a Municipal Jail in Alabama, April 1963",
+      "content": "“You may well ask: ‘Why direct action? Why sit-ins, marches and so forth? Isn’t negotiation a better path?’ You are quite right in calling for negotiation. Indeed, this is the very purpose of direct action. Nonviolent direct action seeks to create such a crisis and foster such a tension that a community which has constantly refused to negotiate is forced to confront the issue. It seeks so to dramatize the issue that it can no longer be ignored... For years now I have heard the word ‘Wait!’ It rings in the ear of every Negro with piercing familiarity. This ‘Wait’ has almost always meant ‘Never.’\n\nI must make two honest confessions to you, my Christian and Jewish brothers. First, I must confess that over the past few years I have been gravely disappointed with the white moderate. I have almost reached the regrettable conclusion that the Negro’s great stumbling block in his stride toward freedom is not the White Citizen’s Counciler or the Ku Klux Klanner, but the white moderate, who is more devoted to ‘order’ than to justice; who prefers a negative peace which is the absence of tension to a positive peace which is the presence of justice; who constantly says: ‘I agree with you in the goal you seek, but I cannot agree with your methods of direct action’; who paternalistically believes he can set the timetable for another man’s freedom.”",
+      "attribution": "— Open letter addressed to eight Southern clergymen from a city jail in Alabama, April 1963"
+    },
+    "stim_u8_3": {
+      "id": "stim_u8_3",
+      "unit": 8,
+      "type": "Primary Source",
+      "title": "Congressional Joint Resolution on Southeast Asia, August 1964",
+      "content": "“Whereas naval units of the Communist regime in Vietnam, in violation of the principles of the Charter of the United Nations and of international law, have deliberately and repeatedly attacked United States naval vessels lawfully present in international waters, and have thereby created a serious threat to international peace; and\n\nWhereas these attacks are part of a deliberate and systematic campaign of aggression that the Communist regime in North Vietnam has been waging against its neighbors and the nations joined with them in the collective defense of their freedom...\n\nResolved by the Senate and House of Representatives of the United States of America in Congress assembled, That the Congress approves and supports the determination of the President, as Commander in Chief, to take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression... Consonantly with the Constitution of the United States and the Charter of the United Nations and in accordance with its obligations under the Southeast Asia Collective Defense Treaty, the United States is, therefore, prepared, as the President determines, to take all necessary steps, including the use of armed force, to assist any member or protocol state of the Southeast Asia Collective Defense Treaty requesting assistance in defense of its freedom.”",
+      "attribution": "— Joint resolution adopted by the United States Senate and House of Representatives, August 1964"
+    },
+    "stim_u8_4": {
+      "id": "stim_u8_4",
+      "unit": 8,
+      "type": "Primary Source",
+      "title": "Founding Statement of Purpose for a Women's Rights Organization, October 1966",
+      "content": "“The purpose of this organization is to take action to bring women into full participation in the mainstream of American society now, exercising all the privileges and responsibilities thereof in truly equal partnership with men. We believe the time has come to move beyond the abstract argument, discussion and symposia over the status and special nature of women which has raged in America in recent years; the time has come to confront, with concrete action, the conditions that now prevent women from enjoying the equality of opportunity and freedom of choice which is their right, as individual Americans, and as human beings.\n\nDespite all the talk about the status of American women in recent years, the actual position of women in the United States has declined, and is declining, to an alarming degree throughout our society. Working women are becoming increasingly—not less—concentrated on the bottom of the job ladder. Although forty-six percent of all adult women now work outside the home, seventy-five percent of all working women are concentrated in routine clerical, sales, factory, or domestic positions, and the federal commission charged with enforcing the sex-discrimination ban of the 1964 civil rights statute has refused to treat sex bias with the same urgency as racial discrimination. We reject the current assumptions that a man must carry the sole burden of supporting himself, his wife, and family, or that marriage, home, and family are primarily woman’s world and responsibility.”",
+      "attribution": "— Founding statement adopted at the organizing conference of a national women's advocacy organization in Washington, D.C., October 1966"
+    },
+    "stim_u8_5": {
+      "id": "stim_u8_5",
+      "unit": 8,
+      "type": "Primary Source",
+      "title": "Immigration and Nationality Amendments Enacted October 1965",
+      "content": "“Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That Section 201 of the Immigration and Nationality Act be amended to read as follows:\n\n‘Exclusive of special immigrants defined in section 101(a)(27), and of the immediate relatives of United States citizens—meaning the children, spouses, and parents of a citizen of the United States—the number of aliens who may be issued immigrant visas and admitted into the United States shall not in any fiscal year exceed 170,000 for nations outside the Western Hemisphere, nor exceed 20,000 in any single foreign state within that hemisphere; and effective July 1, 1968, total immigration from independent nations of the Western Hemisphere shall not exceed 120,000 per fiscal year.\n\nNo person shall receive any preference or priority or be discriminated against in the issuance of an immigrant visa because of his race, sex, nationality, place of birth, or place of residence, and the national origins quota formula calculated upon the 1920 population of the continental United States is hereby abolished. Visas within the numerical ceiling shall instead be allocated primarily to unmarried and married sons and daughters, brothers and sisters of citizens and lawful permanent residents, and secondarily to members of the professions, scientists, and workers in skilled or unskilled occupations for which a shortage of employable persons exists in the United States.’”",
+      "attribution": "— Federal statutory amendments to the Immigration and Nationality Act signed into law in October 1965"
+    },
+    "stim_u8_6": {
+      "id": "stim_u8_6",
+      "unit": 8,
+      "type": "Primary Source",
+      "title": "Televised Presidential Address on Energy and National Confidence, July 1979",
+      "content": "“I want to talk to you right now about a fundamental threat to American democracy... I do not refer to the outward strength of America, a nation that is at peace tonight everywhere in the world, with unmatched economic power and military might. The threat is nearly invisible in ordinary ways. It is a crisis of confidence. It is a crisis that strikes at the very heart and soul and spirit of our national will. We can see this crisis in the growing doubt about the meaning of our own lives and in the loss of a unity of purpose for our nation.\n\nWe were sure that ours was a nation of the ballot, not the bullet, until the murders of two national leaders and a civil rights prophet shocked our conscience. We were taught that our armies were always invincible and our causes were always just, only to suffer the agony of Southeast Asia. We respected the presidency as a place of honor until the scandal of executive wrongdoing brought shame upon that office. We remember when the phrase ‘sound as a dollar’ was an expression of absolute dependability, until ten years of persistent inflation began to shrink our savings... In a nation that was proud of hard work, strong families, close-knit communities, and our faith in God, too many of us now tend to worship self-indulgence and consumption. And there is clearly a turning point we have reached together on energy: from this moment onward, this nation will never again use more foreign oil than we imported in 1977.”",
+      "attribution": "— Nationally televised presidential address delivered from the White House Oval Office, July 1979"
+    },
+    "stim_u9_1": {
+      "id": "stim_u9_1",
+      "unit": 9,
+      "type": "Primary Source",
+      "title": "Presidential Inaugural Address on the Role of Federal Government, January 1981",
+      "content": "“These United States are confronted with an economic affliction of great proportions. We suffer from the longest and one of the worst sustained inflations in our national history. It distorts our economic decisions, penalizes thrift, and crushes the struggling young and the fixed-income elderly alike. It threatens to shatter the lives of millions of our people. Idle industries have cast workers into unemployment, human misery, and personal indignity. Those who do work are denied a fair return for their labor by a tax system which penalizes successful achievement and keeps us from maintaining full productivity... In this present crisis, government is not the solution to our problem; government is the problem. From time to time we’ve been tempted to believe that society has become too complex to be managed by self-rule, that government by an elite group is superior to government for, by, and of the people. Well, if no one among us is capable of governing himself, then who among us has the capacity to govern someone else? ... It is my intention to curb the size and influence of the Federal establishment and to demand recognition of the distinction between the powers granted to the Federal Government and those reserved to the States or to the people.”",
+      "attribution": "— Presidential Inaugural Address delivered in Washington, D.C., January 1981"
+    },
+    "stim_u9_2": {
+      "id": "stim_u9_2",
+      "unit": 9,
+      "type": "Primary Source",
+      "title": "Paired Arguments on Continental Free Trade Legislation, 1993",
+      "content": "<div class=\"stim-dual\">\n        <p><strong>Excerpt 1:</strong> “In a few weeks, the Congress will face a historic choice: whether we will embrace the global economy of the twenty-first century or retreat behind walls that can no longer protect us. By phasing out tariff and non-tariff barriers across a continental market of three hundred seventy million consumers, this agreement will unlock surging demand for high-value American exports—from telecommunications, software, and aerospace to midwestern grain. Nations that compete through technological innovation and open commerce create higher-paying jobs at home; nations that fear competition surrender future markets to rivals in Europe and East Asia.”</p>\n        <p><strong>Excerpt 2:</strong> “What proponents celebrate as continental efficiency is, in reality, an invitation for multinational corporations to pit unionized industrial communities in Ohio, Michigan, and Pennsylvania against factories south of the Rio Grande paying a fraction of the hourly wage under weak labor and environmental enforcement. Without binding, enforceable floors for collective bargaining rights and workplace safety, eliminating investment barriers will accelerate capital flight, hollow out the manufacturing tax base of older industrial cities, and depress the bargaining power of non-college workers who remain behind.”</p>\n      </div>",
+      "attribution": "— Excerpt 1: White House remarks urging approval of a trilateral North American trade pact (September 1993); Excerpt 2: Congressional testimony by a national industrial labor federation representative (September 1993)"
+    },
+    "stim_u9_3": {
+      "id": "stim_u9_3",
+      "unit": 9,
+      "type": "Primary Source",
+      "title": "Congressional Counterterrorism Statute Enacted October 2001",
+      "content": "<div class=\"stim-dual\">\n        <p><strong>Excerpt 1:</strong> “An Act to deter and punish terrorist acts in the United States and around the world, to enhance law enforcement investigatory tools, and for other purposes... Federal intelligence and criminal investigators may obtain roving multipoint electronic surveillance orders that track a target across changing communications devices, share grand jury and foreign intelligence intercepts across agency lines, compel the production of tangible business and financial records relevant to authorized counterterrorism inquiries, and detain certified non-citizen terrorism suspects pending removal proceedings when release would endanger national security.”</p>\n        <p><strong>Excerpt 2:</strong> “There is no doubt that if we lived in a police state, it would be easier to catch terrorists. But that would not be a country in which we would want to live... Under this expedited bill, the government may compel the disclosure of medical, educational, financial, and library records on minimal judicial scrutiny, conduct ‘sneak-and-peek’ searches without contemporaneous notice, and sweep ordinary criminal investigations under looser foreign-intelligence standards. Preserving our freedom is the very reason we are now engaged in this perilous struggle; we must not allow fear to erode the Fourth Amendment safeguards that define constitutional liberty.”</p>\n      </div>",
+      "attribution": "— Excerpt 1: Summary of statutory provisions enacted by Congress in October 2001; Excerpt 2: Senate floor statement opposing final passage of the statute, October 2001"
+    },
+    "stim_u9_4": {
+      "id": "stim_u9_4",
+      "unit": 9,
+      "type": "Secondary Source",
+      "title": "Paired Historian Interpretations of the Conservative Ascendancy, 2001 & 2008",
+      "content": "<div class=\"stim-dual\">\n        <p><strong>Historian A:</strong> “To treat the conservative triumph of 1980 merely as a sudden protest vote against late-1970s economic malaise misses two decades of patient grassroots institution-building across the metropolitan Sunbelt. Beginning in the 1960s, affluent engineers, defense-sector professionals, small business owners, and evangelical churchgoers forged dense civic networks in fast-growing suburbs from Southern California to Texas and the Carolinas. Mobilizing around property-tax revolts, free-enterprise think tanks, Christian broadcasting, and campaigns defending traditional gender and family norms, these suburban activists constructed an enduring movement from the ground up.”</p>\n        <p><strong>Historian B:</strong> “The decisive catalyst behind the rightward realignment of American politics between 1968 and 1980 was not ideological conversion to pure laissez-faire theory, but the fracturing of the New Deal coalition under the twin pressures of racial conflict and stagflation. Alienated by Great Society antipoverty initiatives, court-mandated metropolitan busing, affirmative action, and urban unrest—and convinced by the simultaneous spike of inflation and unemployment in the 1970s that Keynesian liberalism could no longer deliver middle-class prosperity—millions of formerly Democratic white working- and middle-class voters defected to a conservative populism promising law, order, and tax relief.”</p>\n      </div>",
+      "attribution": "— Adapted from two twenty-first-century historical studies of modern American conservatism (published 2001 and 2008)"
     }
   },
   "questions": [
@@ -5978,6 +6399,6730 @@ window.APUSH_DATA = {
       ],
       "keyTakeaway": "The Underground Railroad was an informal, clandestine network of free Black activists, Quakers, and abolitionists—most famously Harriet Tubman—who aided fugitive enslaved people fleeing to the North and Canada.",
       "testTip": "Note that after the harsh Fugitive Slave Act of 1850, even northern states were no longer safe, pushing Underground Railroad routes all the way across the border into British Canada."
+    },
+    {
+      "id": "q_u5_01",
+      "unit": 5,
+      "topic": "5.2",
+      "topicTitle": "Manifest Destiny & Territorial Expansion",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Despite 1844 campaign slogans demanding both the ‘re-annexation of Texas’ and ‘Fifty-four Forty or Fight,’ which contrast accurately distinguishes how the Polk administration resolved the Oregon dispute in 1846 from how it pursued the Texas–Mexico border crisis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Webster–Ashburton Treaty of 1842 split disputed Maine–New Brunswick timberlands by diplomacy, whereas U.S. naval forces under Commodore Jones briefly seized Monterey harbor.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Administration Misattribution (1842 Tyler Era)",
+          "explanation": "Incorrect. Secretary of State Daniel Webster negotiated the Webster–Ashburton Treaty (fixing the Maine–New Brunswick border) in 1842 under President John Tyler, the same year Commodore Thomas ap Catesby Jones briefly and mistakenly seized Monterey."
+        },
+        {
+          "id": "B",
+          "text": "The Oregon Treaty of 1846 compromised with Britain at the forty-ninth parallel to avoid a two-front war, whereas U.S. troops marched to the contested Rio Grande.",
+          "isCorrect": true,
+          "explanation": "Correct. Rather than risk simultaneous war with Great Britain (‘Fifty-four Forty or Fight!’) and Mexico, Polk signed the Oregon Treaty of 1846 extending the 49th parallel to Puget Sound, while dispatching General Zachary Taylor’s army into the disputed Nueces Strip to provoke or repel Mexican forces."
+        },
+        {
+          "id": "C",
+          "text": "The Clayton–Bulwer Treaty of 1850 pledged joint Anglo-American neutrality over an isthmian canal, whereas Congress annexed Texas by joint resolution in 1845.",
+          "isCorrect": false,
+          "distractorType": "Treaty & Administration Mismatch (1850 Taylor/Fillmore vs. 1845 Tyler)",
+          "explanation": "Incorrect. Congress annexed Texas by joint resolution in the final days of John Tyler’s presidency (March 1845), and the Clayton–Bulwer Treaty regarding a Nicaraguan canal was signed with Britain in 1850 under Zachary Taylor."
+        },
+        {
+          "id": "D",
+          "text": "The Gadsden Purchase of 1853 bought desert rail terrain, whereas John Slidell’s 1845 mission offered to purchase California.",
+          "isCorrect": false,
+          "distractorType": "Chronological Conflation (1853 Pierce Administration)",
+          "explanation": "Incorrect. Although Polk did send John Slidell to Mexico City in late 1845 to offer up to $25 million for California and New Mexico, the Gadsden Purchase occurred in 1853 under President Franklin Pierce."
+        }
+      ],
+      "keyTakeaway": "Polk practiced calculated brinkmanship: compromising with powerful Great Britain at the 49th parallel in the Oregon Treaty (1846) so he could concentrate U.S. military force on acquiring California and the Rio Grande boundary from Mexico.",
+      "testTip": "Northern Democrats and antislavery Whigs noted Polk’s willingness to compromise below 54°40′ on free-soil Oregon while waging war for southwestern lands below 36°30′—fueling suspicions of a Southern ‘Slave Power’ agenda."
+    },
+    {
+      "id": "q_u5_02",
+      "unit": 5,
+      "topic": "5.2",
+      "topicTitle": "Manifest Destiny & Territorial Expansion",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following mid-nineteenth-century developments directly accelerated overland migration, settlement, and economic integration of the American West between 1848 and 1869?<br><br>I. The discovery of gold in the Sierra Nevada foothills of California, drawing hundreds of thousands of migrants from the eastern United States, Latin America, Europe, and China.<br>II. Federal land grants and government bond subsidies authorized under the Pacific Railway Acts to construct a transcontinental rail link.<br>III. Enactment of the Chinese Exclusion Act suspending the immigration of Chinese laborers for ten years.<br>IV. Passage of the Preemption and Homestead Acts opening surveyed public domain lands to settler households at low cost.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection",
+          "explanation": "Incorrect. While the 1848–1849 California Gold Rush (I) sparked massive migration, the Pacific Railway Acts of 1862/1864 (II) and the Preemption/Homestead Acts (IV) also directly accelerated western settlement before 1869."
+        },
+        {
+          "id": "B",
+          "text": "I and III only",
+          "isCorrect": false,
+          "distractorType": "Period 6 Chronological & Causal Trap (1882 Chinese Exclusion Act)",
+          "explanation": "Incorrect. Statement III refers to the Chinese Exclusion Act of 1882 (Period 6), which fell outside 1848–1869 and restricted rather than accelerated trans-Pacific migration after Chinese workers had already built the Central Pacific Railroad."
+        },
+        {
+          "id": "C",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Period 6 Chronological & Causal Trap (1882 Chinese Exclusion Act)",
+          "explanation": "Incorrect. Although the Pacific Railway Acts (II) culminated in the 1869 Promontory Summit link, Statement III occurred in 1882 and restricted immigration, while Statements I and IV are omitted."
+        },
+        {
+          "id": "D",
+          "text": "I, II, and IV only",
+          "isCorrect": true,
+          "explanation": "Correct. Between 1848 and 1869, the California Gold Rush (I), massive federal land and bond subsidies under the Pacific Railway Acts of 1862 and 1864 (II), and public-land laws led by the Homestead Act of 1862 (IV) rapidly integrated the trans-Mississippi West."
+        }
+      ],
+      "keyTakeaway": "Mineral strikes (the 1849 California Gold Rush) and activist Republican federal land and infrastructure policies (the Homestead and Pacific Railway Acts of 1862) drove mid-nineteenth-century western integration.",
+      "testTip": "Watch chronological boundaries carefully: Chinese immigrants were crucial laborers in California goldfields (1850s) and on the Central Pacific Railroad (1860s) decades before Congress passed the Chinese Exclusion Act of 1882."
+    },
+    {
+      "id": "q_u5_03",
+      "unit": 5,
+      "topic": "5.2",
+      "topicTitle": "Manifest Destiny & Territorial Expansion",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "During Franklin Pierce’s administration, the 1853 Gadsden Purchase and the leaked 1854 Ostend Manifesto both reflected Southern expansionists’ strategic desire to",
+      "options": [
+        {
+          "id": "A",
+          "text": "secure a southern railroad route and acquire Caribbean slave territory",
+          "isCorrect": true,
+          "explanation": "Correct. Negotiated at the urging of Secretary of War Jefferson Davis, the Gadsden Purchase acquired flat desert terrain in southern Arizona/New Mexico for a southern transcontinental railroad, while the Ostend Manifesto urged purchasing—or seizing—Spanish Cuba to carve out new slave states."
+        },
+        {
+          "id": "B",
+          "text": "open isolated Japanese ports to American steamships and shipwrecked Pacific whalers through Commodore Matthew Perry’s naval diplomacy",
+          "isCorrect": false,
+          "distractorType": "Concurrent Pacific Diplomacy Mismatch (Treaty of Kanagawa, 1854)",
+          "explanation": "Incorrect. Commodore Matthew Perry’s 1853–1854 expedition to Edo Bay and the resulting Treaty of Kanagawa did open Japanese ports to U.S. trade and coaling, but that commercial initiative served maritime merchants rather than Southern slave-expansionist goals."
+        },
+        {
+          "id": "C",
+          "text": "partition the Oregon Country peacefully with Great Britain along the forty-ninth parallel while preserving navigation rights on the Columbia River",
+          "isCorrect": false,
+          "distractorType": "Treaty Misattribution (Oregon Treaty of 1846)",
+          "explanation": "Incorrect. The division of the Oregon Country at the 49th parallel with Columbia River navigation guarantees for the Hudson’s Bay Company was achieved by the Oregon Treaty of 1846 under President Polk."
+        },
+        {
+          "id": "D",
+          "text": "assign defined Great Plains territories to Indigenous nations in exchange for annuity payments and safe emigrant passage under the Treaty of Fort Laramie",
+          "isCorrect": false,
+          "distractorType": "Policy Domain Mismatch (1851 Treaty of Fort Laramie)",
+          "explanation": "Incorrect. The 1851 Treaty of Fort Laramie established early reservation-corridor boundaries with Plains nations to protect Oregon and California Trail wagon trains, unrelated to the Gadsden strip or Spanish Cuba."
+        }
+      ],
+      "keyTakeaway": "After California entered as a free state in 1850, Southern expansionists pursued the Gadsden Purchase (1853) for a southern rail corridor and eyed Cuba (the 1854 Ostend Manifesto) and Nicaragua (William Walker’s filibustering) to expand plantation slavery.",
+      "testTip": "Pair the Ostend Manifesto (1854) with the Kansas–Nebraska Act (1854): together, they outraged Northerners and convinced voters that the Pierce administration was controlled by the ‘Slave Power.’"
+    },
+    {
+      "id": "q_u5_04",
+      "unit": 5,
+      "topic": "5.3",
+      "topicTitle": "The Mexican–American War & Wilmot Proviso",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u5_1",
+      "stem": "Supporters of the measure in Excerpt 1 countered the constitutional theory advanced in Excerpt 2 primarily by citing which of the following historical precedents?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Supreme Court’s ruling in Prigg v. Pennsylvania affirming exclusive federal jurisdiction over fugitive slave renditions across state borders",
+          "isCorrect": false,
+          "distractorType": "Constitutional Precedent Mismatch (Article IV Fugitive Slave Clause)",
+          "explanation": "Incorrect. Prigg v. Pennsylvania (1842) interpreted the Fugitive Slave Clause of Article IV, Section 2—striking down a Pennsylvania anti-kidnapping law while allowing states to bar their own officials from aiding slave catchers—not Congress’s power over federal territories."
+        },
+        {
+          "id": "B",
+          "text": "The Virginia and Kentucky Resolutions asserting that sovereign states retained authority to judge federal infractions of the constitutional compact",
+          "isCorrect": false,
+          "distractorType": "Ideological Inversion (Compact Theory Underpinned Excerpt 2, Not Excerpt 1)",
+          "explanation": "Incorrect. Compact theory from the 1798–1799 Virginia and Kentucky Resolutions underpinned John C. Calhoun’s state-sovereignty reasoning in Excerpt 2, whereas supporters of Excerpt 1 asserted broad congressional power under Article IV, Section 3."
+        },
+        {
+          "id": "C",
+          "text": "The Northwest Ordinance of 1787 and the Missouri Compromise of 1820 prohibiting chattel slavery in designated federal territories",
+          "isCorrect": true,
+          "explanation": "Correct. Supporters of David Wilmot’s Proviso (Excerpt 1)—and later Free-Soilers and Republicans—pointed directly to the Northwest Ordinance (reenacted by the First Congress in 1789) and the 1820 Missouri Compromise ban north of 36°30′ to prove that the Founders recognized Congress’s power under Article IV, Section 3 to exclude territorial slavery."
+        },
+        {
+          "id": "D",
+          "text": "Pinckney’s Treaty and the Adams–Onís Treaty fixing borders and river navigation rights with Spain",
+          "isCorrect": false,
+          "distractorType": "Treaty Power Mismatch (Border Diplomacy vs. Territorial Governance)",
+          "explanation": "Incorrect. Pinckney’s Treaty (1795) and the Adams–Onís Treaty (1819) resolved Mississippi navigation and Spanish Florida/Oregon borders via executive treaty-making, without establishing congressional bans on territorial slavery."
+        }
+      ],
+      "keyTakeaway": "The Mexican–American War pitted the Wilmot Proviso (grounded in the Northwest Ordinance and Missouri Compromise precedents of congressional exclusion) against John C. Calhoun’s ‘common property’ doctrine (denying Congress any power to bar slave property from territories).",
+      "testTip": "Notice that Excerpt 1’s exact wording (‘neither slavery nor involuntary servitude... except for crime’) was lifted directly from Article VI of the Northwest Ordinance of 1787—and later became the text of the Thirteenth Amendment (1865)!"
+    },
+    {
+      "id": "q_u5_05",
+      "unit": 5,
+      "topic": "5.3",
+      "topicTitle": "The Mexican–American War & Wilmot Proviso",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u5_1",
+      "stem": "The ideological stance expressed in Excerpt 1 contributed most directly to which of the following political developments during the late 1840s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "William Lloyd Garrison’s American Anti-Slavery Society demanding immediate uncompensated emancipation everywhere and burning the Constitution",
+          "isCorrect": false,
+          "distractorType": "Faction & Chronological Mismatch (1833 Radical Moral Abolitionism)",
+          "explanation": "Incorrect. Garrison founded the American Anti-Slavery Society in 1833 to demand immediate moral abolition everywhere and denounce the Constitution, whereas Excerpt 1’s backers worked through Congress and electoral politics solely to restrict territorial expansion."
+        },
+        {
+          "id": "B",
+          "text": "Formation of the Free-Soil Party in 1848 to keep western lands for white free labor",
+          "isCorrect": true,
+          "explanation": "Correct. Unlike moral abolitionists who championed Black civil equality, Congressman David Wilmot dubbed his measure the ‘White Man’s Proviso,’ rallying Barnburner Democrats and Conscience Whigs into the 1848 Free-Soil Party to shield white wage earners and family farmers from plantation competition without touching slavery in existing states."
+        },
+        {
+          "id": "C",
+          "text": "Senator Stephen A. Douglas’s Kansas–Nebraska Act of 1854 repealing the Missouri Compromise line in favor of settler popular sovereignty",
+          "isCorrect": false,
+          "distractorType": "Competing Doctrine Mismatch (1854 Popular Sovereignty Rejected Mandatory Congressional Exclusion)",
+          "explanation": "Incorrect. Popular sovereignty—first floated by Lewis Cass in 1848 and enacted for the Louisiana Purchase in the 1854 Kansas–Nebraska Act—was designed to bypass the Wilmot Proviso’s mandatory congressional ban."
+        },
+        {
+          "id": "D",
+          "text": "Creation of the American Colonization Society in 1817 to purchase manumitted Chesapeake bondspeople and resettle them in West Africa",
+          "isCorrect": false,
+          "distractorType": "Movement Misattribution (Early Republic Gradualism & Liberia Resettlement)",
+          "explanation": "Incorrect. Gradual compensated manumission paired with overseas resettlement in Monrovia, Liberia defined the American Colonization Society (founded 1816–1817), not the 1846–1848 Free-Soil coalition."
+        }
+      ],
+      "keyTakeaway": "Crucial APUSH distinction: Abolitionists (Garrison, Douglass) attacked slavery everywhere on moral and human-rights grounds, whereas Free-Soilers (Wilmot, 1848 Van Buren ticket) sought only to ban slavery’s expansion into western territories—often to protect white ‘free labor’ from plantation competition.",
+      "testTip": "Whenever an APUSH question contrasts ‘Free-Soil’ with ‘Abolitionism,’ check racial attitudes and constitutional scope: Free-Soilers accepted slavery’s legality in existing states and frequently opposed Black settlement in the West."
+    },
+    {
+      "id": "q_u5_06",
+      "unit": 5,
+      "topic": "5.3",
+      "topicTitle": "The Mexican–American War & Wilmot Proviso",
+      "skill": "Claims & Evidence",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u5_1",
+      "stem": "After the Senate repeatedly blocked the proviso in Excerpt 1, which of the following accurately describes how the 1848 peace settlement with Mexico affected Mexican and Indigenous inhabitants of the newly acquired Southwest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Treaty of Guadalupe Hidalgo promised U.S. citizenship and property protection to Mexican residents who remained, yet federal land commissions, Anglo squatters, and discriminatory taxes stripped many Californios and Hispanos of their ranchos while excluding Native peoples from citizenship.",
+          "isCorrect": true,
+          "explanation": "Correct. Articles VIII and IX of the Treaty of Guadalupe Hidalgo guaranteed U.S. citizenship rights and Spanish/Mexican land titles to Mexican nationals who stayed, but the California Land Act of 1851 forced rancheros into costly multi-year litigation in English, dispossessing elites while California enacted coercive Indigenous labor laws and Foreign Miners’ Taxes."
+        },
+        {
+          "id": "B",
+          "text": "The Adams–Onís Treaty transferred Spanish Florida to the United States in exchange for federal assumption of five million dollars in citizen claims while relinquishing shadowy U.S. boundary claims to Texas under the Louisiana Purchase.",
+          "isCorrect": false,
+          "distractorType": "Treaty Misattribution (1819 Adams–Onís Transcontinental Treaty)",
+          "explanation": "Incorrect. Those exact territorial and financial terms belong to the 1819 Adams–Onís Treaty between Secretary of State John Quincy Adams and Spain, nearly thirty years before Guadalupe Hidalgo."
+        },
+        {
+          "id": "C",
+          "text": "The Treaty of New Echota provided the legal pretext for the forced removal of the Cherokee Nation westward across the Mississippi River into Indian Territory in exchange for five million dollars and western lands.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Regional Misattribution (1835 Jacksonian Removal Treaty)",
+          "explanation": "Incorrect. The 1835 Treaty of New Echota and the Indian Removal Act of 1830 governed the forced relocation of the Cherokee along the Trail of Tears during the 1830s."
+        },
+        {
+          "id": "D",
+          "text": "The Alaska Purchase Treaty transferred Russian America to the United States for seven million two hundred thousand dollars while offering Russian Orthodox inhabitants three years to return home or accept U.S. citizenship.",
+          "isCorrect": false,
+          "distractorType": "Treaty Misattribution (1867 Alaska Purchase Treaty)",
+          "explanation": "Incorrect. Secretary of State William H. Seward negotiated the $7.2 million Alaska Purchase Treaty with Russia in 1867, nineteen years after the Mexican–American War."
+        }
+      ],
+      "keyTakeaway": "Although the Treaty of Guadalupe Hidalgo (1848) formally guaranteed property and citizenship to Mexican residents in the Mexican Cession, U.S. land commissions (such as the California Land Act of 1851), Anglo squatters, and racialized legal barriers eroded Californio and Hispano landholding and devastated California Native populations.",
+      "testTip": "Topic 5.3 frequently pairs the diplomatic terms of Guadalupe Hidalgo ($15 million for ~525,000 square miles, Rio Grande border) with the social history of Californios, Tejanos, Chinese miners (Foreign Miners’ Tax), and California Indians."
+    },
+    {
+      "id": "q_u5_07",
+      "unit": 5,
+      "topic": "5.3",
+      "topicTitle": "The Mexican–American War & Wilmot Proviso",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Why did Conscience Whigs in New England and Northern Whigs such as Representative Abraham Lincoln—in his December 1847 ‘Spot Resolutions’—challenge President James K. Polk’s May 1846 war message?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Polk had vetoed Whig river-and-harbor internal improvement bills while signing the Walker Tariff of 1846 to reduce protective customs duties.",
+          "isCorrect": false,
+          "distractorType": "Domestic Policy Confusion (True Polk Vetoes, Wrong Target of Spot Resolutions)",
+          "explanation": "Incorrect. Although Polk did anger Northern Whigs by vetoing internal improvement bills and enacting the low-rate Walker Tariff and Independent Treasury in 1846, Lincoln’s Spot Resolutions specifically interrogated the legal and geographic origins of hostilities on the Texas border."
+        },
+        {
+          "id": "B",
+          "text": "Polk had recalled diplomat Nicholas Trist after the fall of Mexico City, yet Trist stayed to sign the Treaty of Guadalupe Hidalgo anyway.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Procedural Mismatch (February 1848 Peace Negotiations)",
+          "explanation": "Incorrect. Nicholas Trist did defy Polk’s recall order to conclude the Treaty of Guadalupe Hidalgo in February 1848 (thwarting ‘All Mexico’ expansionists), but that occurred at the end of the war rather than in Polk’s May 1846 war message."
+        },
+        {
+          "id": "C",
+          "text": "Henry David Thoreau had refused to pay his Massachusetts poll tax and published ‘Civil Disobedience’ urging individual moral resistance to an unjust state.",
+          "isCorrect": false,
+          "distractorType": "Extraparliamentary Protest Confusion (Transcendentalist Tax Resistance)",
+          "explanation": "Incorrect. Thoreau’s 1846 night in the Concord jail and 1849 essay ‘Resistance to Civil Government’ exemplified Transcendentalist individual conscience outside politics, whereas Lincoln and Congressional Whigs challenged Polk’s constitutional war-making claims inside the House."
+        },
+        {
+          "id": "D",
+          "text": "Polk claimed that Mexico had shed American blood upon American soil inside disputed territory between the Nueces River and the Rio Grande border.",
+          "isCorrect": true,
+          "explanation": "Correct. Because Spanish and Mexican Texas had historically ended at the Nueces River, Lincoln demanded that Polk identify the exact ‘spot’ where Mexican cavalry ambushed Thornton’s patrol—charging that Polk had unconstitutionally provoked an aggressive war by marching U.S. troops into Mexican-inhabited land."
+        }
+      ],
+      "keyTakeaway": "Critics of the Mexican–American War—including Northern Whigs (Lincoln’s ‘Spot Resolutions’), Conscience Whigs, and Transcendentalists (Thoreau)—argued that Polk manufactured a border clash between the Nueces River and Rio Grande to wage an aggressive war of conquest.",
+      "testTip": "Note that Whigs opposed the war’s origins yet still voted military supplies for U.S. troops in the field (remembering how the Hartford Convention had doomed the Federalists in 1814)—and ironically nominated Mexican War hero Zachary Taylor in 1848!"
+    },
+    {
+      "id": "q_u5_08",
+      "unit": 5,
+      "topic": "5.4",
+      "topicTitle": "The Compromise of 1850 & Fugitive Slave Act",
+      "skill": "Claims & Evidence",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following statutory provisions were enacted by Congress as components of the Compromise of 1850?<br><br>I. Admission of California to the Union as a free state without a paired slave state.<br>II. Abolition of the domestic slave trade—though not chattel slavery itself—within the District of Columbia.<br>III. Explicit repeal of the 1820 Missouri Compromise prohibition on slavery north of latitude 36°30′ in the Louisiana Purchase.<br>IV. Organization of the Utah and New Mexico territories without congressional restrictions on slavery, leaving its status to territorial settlement and future statehood.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection",
+          "explanation": "Incorrect. Admitting free California (I) was the centerpiece Northern gain in 1850, but Congress also banned the D.C. slave trade (II) and organized Utah and New Mexico under popular sovereignty (IV) alongside a stringent Fugitive Slave Act and Texas boundary/debt settlement."
+        },
+        {
+          "id": "B",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits Territorial Popular Sovereignty in Utah/NM)",
+          "explanation": "Incorrect. Statements I and II were the two major concessions to the North, but Statement IV (popular sovereignty in the Utah and New Mexico territories) was also enacted in September 1850."
+        },
+        {
+          "id": "C",
+          "text": "I, II, and IV only",
+          "isCorrect": true,
+          "explanation": "Correct. Guided separately through Congress by Stephen A. Douglas after Henry Clay’s omnibus bill stalled, the Compromise of 1850 admitted California as a free state (I), ended the D.C. slave auctions while keeping D.C. slavery legal (II), organized Utah and New Mexico under popular sovereignty (IV), adjusted the Texas–New Mexico border with $10 million in debt assumption, and enacted the Fugitive Slave Act of 1850. Statement III occurred four years later in the Kansas–Nebraska Act of 1854."
+        },
+        {
+          "id": "D",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Statutory Conflation (Confuses 1850 Compromise with 1854 Kansas–Nebraska Act)",
+          "explanation": "Incorrect. Statement III is the single biggest APUSH trap on 1850s legislation: the Compromise of 1850 applied only to the Mexican Cession and left the 1820 Missouri Compromise line intact; Stephen Douglas repealed 36°30′ in the Kansas–Nebraska Act of 1854."
+        }
+      ],
+      "keyTakeaway": "The Compromise of 1850 admitted California as a free state, banned the D.C. slave trade, settled the Texas–New Mexico border, applied popular sovereignty to Utah and New Mexico, and enacted a draconian new Fugitive Slave Act—while leaving the 1820 Missouri Compromise intact until 1854.",
+      "testTip": "Memorize this crucial distinction: Compromise of 1850 = popular sovereignty in Utah & New Mexico (Mexican Cession); Kansas–Nebraska Act of 1854 = popular sovereignty in the Louisiana Purchase (repealing the 1820 Missouri Compromise)!"
+    },
+    {
+      "id": "q_u5_09",
+      "unit": 5,
+      "topic": "5.4",
+      "topicTitle": "The Compromise of 1850 & Fugitive Slave Act",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which development in federal enforcement of slaveholders’ property claims provoked widespread resistance among previously moderate Northerners during the early 1850s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Fugitive Slave Act of 1850 denied jury trials and testimony to accused runaways, paid federal commissioners higher fees to remand captives, and forced Northern citizens into posses.",
+          "isCorrect": true,
+          "explanation": "Correct. By denying habeas corpus and jury trials, paying federal commissioners $10 if they ruled a captive enslaved versus $5 if free, and threatening ordinary Northern bystanders with $1,000 fines and prison if they refused to assist federal marshals, the 1850 statute brought the coercion of slavery directly onto Northern streets."
+        },
+        {
+          "id": "B",
+          "text": "The Supreme Court’s 1842 ruling in Prigg v. Pennsylvania affirmed exclusive federal jurisdiction over fugitive slave renditions while allowing Northern state magistrates to decline enforcement duties.",
+          "isCorrect": false,
+          "distractorType": "Causal Inversion (The 1850 Act Was Passed to Overcome Prigg’s Loophole)",
+          "explanation": "Incorrect. In Prigg v. Pennsylvania (1842), Justice Joseph Story ruled that while states could not obstruct renditions, state officials did not have to enforce the 1793 federal law—prompting Southern lawmakers to demand the new federal commissioner machinery of the 1850 Act."
+        },
+        {
+          "id": "C",
+          "text": "The House of Representatives adopted the Pinckney Gag Rule in 1836 to automatically table citizen antislavery petitions without committee referral or floor debate.",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (1836–1844 Jacksonian Petition Controversy)",
+          "explanation": "Incorrect. The House Gag Rule (1836–1844, overturned through John Quincy Adams’s campaign) was a Period 4 battle over the First Amendment right of petition, repealed six years before the Compromise of 1850."
+        },
+        {
+          "id": "D",
+          "text": "Congress enacted the First Confiscation Act in 1861 seizing enslaved laborers employed on Confederate fortifications.",
+          "isCorrect": false,
+          "distractorType": "Chronological Inversion (1861 Civil War Contraband Policy)",
+          "explanation": "Incorrect. Passed in August 1861 after Southern secession, the First Confiscation Act shielded self-emancipating refugees from being returned under the 1850 Fugitive Slave Act."
+        }
+      ],
+      "keyTakeaway": "Intended to pacify the South, the Fugitive Slave Act of 1850 backfired politically in the North: high-profile renditions (such as Anthony Burns in Boston), asymmetric commissioner fees ($10 vs. $5), forced citizen posses, and Harriet Beecher Stowe’s Uncle Tom’s Cabin (1852) turned lukewarm Northerners against slavery.",
+      "testTip": "Notice the ironic constitutional flip-flop in 1850: states’-rights Southerners demanded massive centralized federal police power to capture fugitives inside Northern states, while nationalist Northerners invoked state sovereignty via personal liberty laws!"
+    },
+    {
+      "id": "q_u5_10",
+      "unit": 5,
+      "topic": "5.4",
+      "topicTitle": "The Compromise of 1850 & Fugitive Slave Act",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Following armed federal renditions such as the 1854 return of Anthony Burns from Boston to Virginia, how did Northern state governments formally resist enforcement of the Fugitive Slave Act of 1850?",
+      "options": [
+        {
+          "id": "A",
+          "text": "South Carolina’s 1832 Nullification Convention declared the federal Tariffs of 1828 and 1832 unconstitutional within state borders and authorized volunteer militia preparations.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Sectional Mismatch (1832 Tariff Nullification Crisis)",
+          "explanation": "Incorrect. South Carolina’s 1832 Ordinance of Nullification targeted federal protective tariffs during Andrew Jackson’s presidency, though Wisconsin’s Supreme Court briefly echoed state-interposition rhetoric in the 1850s Joshua Glover rescue before Ableman v. Booth (1859) overruled it."
+        },
+        {
+          "id": "B",
+          "text": "Nine Northern legislatures enacted strengthened personal liberty laws barring state officials and jails from assisting fugitive captures.",
+          "isCorrect": true,
+          "explanation": "Correct. Across New England and the Upper Midwest, Northern legislatures enacted new personal liberty statutes in the 1850s that criminalized state participation in slave catching, denied federal marshals use of local jails, and guaranteed habeas corpus and jury trials—grievances South Carolina later highlighted in its 1860 Declaration of Immediate Causes."
+        },
+        {
+          "id": "C",
+          "text": "Two-thirds majorities in the lame-duck Congress of March 1861 passed the proposed Corwin Amendment to shield state slave institutions from federal interference.",
+          "isCorrect": false,
+          "distractorType": "Policy Inversion (1861 Conciliatory Secession-Winter Proposal)",
+          "explanation": "Incorrect. Passed by Congress in March 1861 (and ratified by only a handful of states before war intervened), the unratified Corwin Amendment sought to appease slave states rather than resist fugitive renditions."
+        },
+        {
+          "id": "D",
+          "text": "Antislavery businessmen chartered the New England Emigrant Aid Company to finance free-state settlers in Kansas.",
+          "isCorrect": false,
+          "distractorType": "Organizational Conflation (Private Kansas Settlement vs. State Fugitive-Law Resistance)",
+          "explanation": "Incorrect. Private Northern antislavery reformers organized the New England Emigrant Aid Company in 1854 to send free-soil settlers to Kansas Territory after the Kansas–Nebraska Act, distinct from state personal liberty laws."
+        }
+      ],
+      "keyTakeaway": "Northern state personal liberty laws—combined with Vigilance Committees, Underground Railroad extensions into British Canada, and jury nullifications—rendered the Fugitive Slave Act of 1850 unenforceable in much of the upper North and deepened Southern fury.",
+      "testTip": "When Southern states seceded in 1860–1861, South Carolina’s ‘Declaration of the Immediate Causes’ explicitly cited Northern states’ personal liberty laws as a breach of the constitutional compact (Article IV, Section 2)."
+    },
+    {
+      "id": "q_u5_11",
+      "unit": 5,
+      "topic": "5.5",
+      "topicTitle": "Sectional Conflict: Immigration, Nativism & Bleeding Kansas",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which statement accurately contrasts the predominant settlement and occupational patterns of the two largest European immigrant groups arriving in the United States between 1845 and 1855?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chinese contract laborers concentrated in Sierra Nevada gold-mining camps and railroad construction crews while Mexican rancheros dominated cattle grazing across California",
+          "isCorrect": false,
+          "distractorType": "Geographic & Demographic Mismatch (Non-European Pacific/Borderland Groups)",
+          "explanation": "Incorrect. While Chinese miners/railroad workers and Californio rancheros were vital groups in the post-1848 Far West, neither were part of the European transatlantic immigration wave of 1845–1855."
+        },
+        {
+          "id": "B",
+          "text": "Italian, Polish, and Russian Jewish migrants clustered overwhelmingly in Northeastern garment tenements, Pennsylvania coal towns, and Midwestern steel mills after 1880",
+          "isCorrect": false,
+          "distractorType": "Chronological Displacement (Period 6–7 ‘New Immigration,’ 1880–1920)",
+          "explanation": "Incorrect. Large-scale migration from Southern and Eastern Europe (‘New Immigrants’) accelerated after 1880 during the Gilded Age and Progressive Era, whereas mid-century ‘Old Immigrants’ came predominantly from Ireland and the German states."
+        },
+        {
+          "id": "C",
+          "text": "Scots-Irish Presbyterian families pushed southward through the Great Wagon Road of the Shenandoah Valley while English Puritans established covenanted towns",
+          "isCorrect": false,
+          "distractorType": "Chronological Displacement (Period 2 Colonial Settlement Patterns)",
+          "explanation": "Incorrect. Puritan covenant towns (1630s) and Scots-Irish backcountry migration down the Shenandoah Valley (1720s–1770s) belong to British colonial North America in Period 2."
+        },
+        {
+          "id": "D",
+          "text": "Impoverished Irish Catholics stayed in Northeastern port cities, while wealthier Germans often settled Midwestern farms and towns",
+          "isCorrect": true,
+          "explanation": "Correct. Fleeing the Great Potato Famine with little capital, Irish Catholic immigrants took wage labor in Boston, New York, and Philadelphia factories, docks, and domestic service (forming a loyal Democratic bloc), whereas German ‘Forty-Eighters’ and artisans/farmers arrived with modest savings to establish farms and brewing/craft communities across the ‘German Triangle’ (Cincinnati, St. Louis, Milwaukee)."
+        }
+      ],
+      "keyTakeaway": "Between 1845 and 1855, roughly three million immigrants—led by famine-stricken Irish Catholics (clustering in Northeastern urban wage labor and Democratic machine politics) and diverse Germans (settling Midwestern farms and cities)—transformed Northern demographics and widened the North’s population edge over the South.",
+      "testTip": "APUSH loves testing ‘Old Immigrants’ (1840s–1850s: Irish & German, Northern/Western Europe) vs. ‘New Immigrants’ (1880s–1910s: Italian, Polish, Russian, Greek, Southern/Eastern Europe)."
+    },
+    {
+      "id": "q_u5_12",
+      "unit": 5,
+      "topic": "5.5",
+      "topicTitle": "Sectional Conflict: Immigration, Nativism & Bleeding Kansas",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Why did the nativist American (‘Know-Nothing’) Party win sweeping state-level victories across the North in 1854–1855 as the Whig Party collapsed, yet rapidly lose Northern voters to the Republican Party by 1856?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Congress enacted the 1798 Naturalization Act raising the residency requirement for U.S. citizenship from five to fourteen years, satisfying Federalist nativist demands.",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (1798 Federalist Alien and Sedition Acts)",
+          "explanation": "Incorrect. Congress raised the naturalization waiting period from five to fourteen years in the Naturalization Act of 1798 under John Adams (repealed under Jefferson in 1802); in the 1850s, Know-Nothings demanded a 21-year waiting period that Congress never enacted."
+        },
+        {
+          "id": "B",
+          "text": "The Supreme Court’s Passenger Cases decision invalidated state head taxes on arriving maritime immigrants as an intrusion upon Congress’s interstate and foreign commerce power.",
+          "isCorrect": false,
+          "distractorType": "Judicial Misattribution (1849 Commerce Clause Ruling Unrelated to 1856 Collapse)",
+          "explanation": "Incorrect. Although the Supreme Court did strike down New York and Massachusetts port head taxes in the Passenger Cases (1849), that ruling preceded—and actually heightened—state-level nativist frustration rather than causing the Know-Nothings’ 1855–1856 collapse."
+        },
+        {
+          "id": "C",
+          "text": "Anti-Catholic and anti-immigrant sentiment initially drew ex-Whigs, but the party split sectionally when its national convention endorsed the Kansas–Nebraska Act.",
+          "isCorrect": true,
+          "explanation": "Correct. Many Northern Protestants temporarily turned to the Know-Nothings out of hostility toward Catholic parochial schools, immigrant voting, and alcohol; however, when Southern delegates pushed a pro-Kansas–Nebraska plank through the June 1855 national council—followed by violence in Bleeding Kansas—antislavery ‘North Americans’ bolted into the Republican Party."
+        },
+        {
+          "id": "D",
+          "text": "President Theodore Roosevelt negotiated the 1907 Gentlemen’s Agreement while Congress later overrode Woodrow Wilson’s veto to impose an immigrant literacy test.",
+          "isCorrect": false,
+          "distractorType": "Chronological Displacement (Period 7 Progressive Era Immigration Restrictions, 1907 & 1917)",
+          "explanation": "Incorrect. The Gentlemen’s Agreement with Japan (1907) and the Immigration Act of 1917 (imposing a literacy test and Asiatic Barred Zone) occurred more than half a century later during the Progressive Era."
+        }
+      ],
+      "keyTakeaway": "Although anti-Catholic and anti-immigrant nativism fueled the meteoric rise of the Know-Nothing (American) Party in 1854, sectional conflict over slavery’s expansion—dramatized by Bleeding Kansas and the Sumner beating—proved far stronger, enabling the Republican Party to absorb most Northern anti-Democratic voters.",
+      "testTip": "Notice how Republicans cleverly wooed Protestant German voters in the Midwest while distancing themselves from extreme Know-Nothing nativism (as Abraham Lincoln did privately in his famous 1855 letter to Joshua Speed) to build a winning Northern coalition by 1860."
+    },
+    {
+      "id": "q_u5_13",
+      "unit": 5,
+      "topic": "5.5",
+      "topicTitle": "Sectional Conflict: Immigration, Nativism & Bleeding Kansas",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which major political realignment resulted directly from Senator Stephen A. Douglas’s Kansas–Nebraska Act of 1854?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The intersectional Whig Party collapsed, Northern Democrats fractured, and opponents formed the sectional Republican Party.",
+          "isCorrect": true,
+          "explanation": "Correct. By repealing the sacred 36°30′ Missouri Compromise line to win Southern backing for a Chicago-anchored transcontinental railroad, Douglas severed Northern and Southern Whigs permanently, cost Northern Democrats half their House seats in 1854, and united ex-Whigs, Free-Soilers, and anti-Nebraska Democrats into the purely Northern Republican Party."
+        },
+        {
+          "id": "B",
+          "text": "Conscience Whigs, Barnburner New York Democrats, and Liberty Party abolitionists united in 1848 behind Martin Van Buren’s Free-Soil presidential ticket.",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (1848 Free-Soil Party Coalition)",
+          "explanation": "Incorrect. Conscience Whigs, New York ‘Barnburner’ Democrats, and Liberty veterans united to nominate former president Martin Van Buren on the Free-Soil ticket in 1848 following the Mexican–American War, six years before the Kansas–Nebraska Act."
+        },
+        {
+          "id": "C",
+          "text": "Opponents of Andrew Jackson’s 1832 Bank Veto and executive assertions coalesced into the Whig Party around Henry Clay’s American System.",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (1834 Formation of the Second Party System)",
+          "explanation": "Incorrect. Jackson’s 1832 Bank Veto and executive assertions catalyzed the formation of the Whig Party in 1833–1834 (creating the Second Party System), whereas the Kansas–Nebraska Act of 1854 destroyed that very Second Party System."
+        },
+        {
+          "id": "D",
+          "text": "Four Upper South states seceded in spring 1861 after Fort Sumter and moved the Confederate capital to Richmond.",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (April–May 1861 Fort Sumter Crisis)",
+          "explanation": "Incorrect. Virginia, Arkansas, Tennessee, and North Carolina remained in the Union until April–May 1861, seceding only after Confederates fired on Fort Sumter and Lincoln called for 75,000 militia troops."
+        }
+      ],
+      "keyTakeaway": "The Kansas–Nebraska Act of 1854 was the deathblow to the Second Party System (Whigs vs. Democrats): previously cross-sectional national parties had contained slavery debates, whereas the emergence of the purely Northern Republican Party made a Republican presidential victory an existential threat to the South.",
+      "testTip": "Track the three party-system turning points across Units 3–5: 1790s Hamilton vs. Jefferson (First Party System) -> 1828–1834 Jacksonians vs. Whigs (Second Party System) -> 1854 Kansas–Nebraska Act / Rise of Republicans (Third Party System)."
+    },
+    {
+      "id": "q_u5_14",
+      "unit": 5,
+      "topic": "5.5",
+      "topicTitle": "Sectional Conflict: Immigration, Nativism & Bleeding Kansas",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Why did President James Buchanan’s decision in 1857–1858 to urge Congress to admit Kansas under the proslavery Lecompton Constitution trigger a bitter split with Senator Stephen A. Douglas and Northern Democrats?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rival free-state settlers meeting at Topeka had drafted an unauthorized state constitution that barred both enslaved laborers and free African Americans from Kansas.",
+          "isCorrect": false,
+          "distractorType": "True Historical Context, Wrong Cause of Buchanan–Douglas Split",
+          "explanation": "Incorrect. Free-state settlers did draft the extra-legal 1855 Topeka Constitution (which reflected Free-Soil racial exclusion by barring free Black residents alongside slavery), but Douglas himself had initially criticized the Topeka movement; he broke with Buchanan specifically over the fraudulent Lecompton charter."
+        },
+        {
+          "id": "B",
+          "text": "Drafted via boycotted elections and border-ruffian fraud that prevented Kansas’s clear free-soil majority from voting to reject slavery altogether, the Lecompton charter turned popular sovereignty into a sham.",
+          "isCorrect": true,
+          "explanation": "Correct. The Lecompton convention offered voters a rigged referendum allowing them to vote only ‘with slavery’ or ‘with no further introduction of slavery’ (protecting existing slave property). Because free-soilers outnumbered proslavery settlers by wide margins, Douglas joined Republicans to defeat Lecompton and salvage genuine popular sovereignty—shattering the Democratic Party ahead of 1860."
+        },
+        {
+          "id": "C",
+          "text": "Representative Preston Brooks of South Carolina had beaten Senator Charles Sumner unconscious on the Senate floor after Sumner’s ‘Crime Against Kansas’ speech.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Partisan Mismatch (May 1856 Caning Polarized Sections, Not Democrats Internally)",
+          "explanation": "Incorrect. Preston Brooks’s brutal May 1856 caning of Republican Senator Charles Sumner electrified Republican turnout in 1856 under President Pierce, whereas the Lecompton split of 1857–1858 divided Northern Douglas Democrats from Buchanan’s Southern-dominated administration."
+        },
+        {
+          "id": "D",
+          "text": "John Brown and his followers had executed five proslavery settlers along Pottawatomie Creek in retaliation for the proslavery sack of Lawrence, Kansas.",
+          "isCorrect": false,
+          "distractorType": "Guerrilla Event Mismatch (May 1856 Bleeding Kansas Violence)",
+          "explanation": "Incorrect. The sack of Lawrence and John Brown’s Pottawatomie Creek killings occurred in May 1856, igniting guerrilla warfare across Kansas Territory rather than dividing Buchanan and Douglas in Congress over statehood ratification."
+        }
+      ],
+      "keyTakeaway": "Bleeding Kansas exposed the fatal flaw of popular sovereignty: armed proslavery ‘Border Ruffians’ from Missouri and antislavery settlers turned elections into guerrilla warfare, and Buchanan’s backing of the fraudulent Lecompton Constitution (1857–1858) fractured the Democratic Party—the nation’s last remaining intersectional institution.",
+      "testTip": "Remember why the Democratic split of 1860 (Charleston convention walkout) happened: Southern Democrats never forgave Stephen Douglas for blocking Kansas’s admission as a slave state under the Lecompton Constitution in 1858 and articulating the Freeport Doctrine."
+    },
+    {
+      "id": "q_u5_15",
+      "unit": 5,
+      "topic": "5.6",
+      "topicTitle": "Failure of Compromise: Dred Scott, Lincoln-Douglas & Harpers Ferry",
+      "skill": "Claims & Evidence",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u5_2",
+      "stem": "Based on the excerpt, which of the following constitutional holdings were established by the Supreme Court’s March 1857 majority opinion?<br><br>I. Persons of African descent—whether enslaved or free—were not U.S. citizens under the federal Constitution and therefore lacked legal standing to sue in federal courts.<br>II. Territorial legislatures could lawfully exclude slavery prior to statehood simply by declining to enact local slave-code police regulations.<br>III. Congress lacked constitutional authority to prohibit slavery in federal territories because the Fifth Amendment protected enslavers’ property rights against deprivation without due process.<br>IV. State courts lacked authority to issue writs of habeas corpus releasing federal prisoners convicted of violating the Fugitive Slave Act of 1850.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits Fifth Amendment Territorial Property Holding)",
+          "explanation": "Incorrect. Chief Justice Roger B. Taney did not stop after denying Black federal citizenship and standing (I); he pressed on to invalidate the Missouri Compromise restriction under the Fifth Amendment Due Process Clause (III)."
+        },
+        {
+          "id": "B",
+          "text": "I and III only",
+          "isCorrect": true,
+          "explanation": "Correct. As shown directly in the two parts of the March 1857 Dred Scott v. Sandford excerpt, Taney ruled first that African Americans were excluded from national citizenship and could not sue in federal court (I), and second that slave property was expressly protected by the Fifth Amendment, rendering the 1820 Missouri Compromise ban on territorial slavery unconstitutional (III)."
+        },
+        {
+          "id": "C",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Doctrinal Inversion (Statement II Is Douglas’s 1858 Freeport Doctrine)",
+          "explanation": "Incorrect. Statement II describes Senator Stephen A. Douglas’s August 1858 Freeport Doctrine—his political workaround attempting to rescue popular sovereignty from Taney’s sweeping Fifth Amendment ruling—not the Court’s holding."
+        },
+        {
+          "id": "D",
+          "text": "I, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Case Conflation (Statement IV Is Ableman v. Booth, 1859)",
+          "explanation": "Incorrect. Statement IV accurately summarizes Taney’s unanimous 1859 ruling in Ableman v. Booth (reversing the Wisconsin Supreme Court in the Joshua Glover fugitive-rescue case), which was a separate Supreme Court case two years after Dred Scott."
+        }
+      ],
+      "keyTakeaway": "In Dred Scott v. Sandford (1857), Chief Justice Roger B. Taney adopted John C. Calhoun’s extreme proslavery constitutional theory: ruling that Black Americans had ‘no rights which the white man was bound to respect’ as U.S. citizens and that Congress could not ban slavery in any federal territory (invalidating the 1820 Missouri Compromise).",
+      "testTip": "Notice how Dred Scott simultaneously gutted BOTH the Republican platform (congressional exclusion of territorial slavery) AND Douglas’s popular sovereignty (if Congress lacked power to bar slavery in a territory, how could Congress delegate such power to a territorial legislature?)."
+    },
+    {
+      "id": "q_u5_16",
+      "unit": 5,
+      "topic": "5.6",
+      "topicTitle": "Failure of Compromise: Dred Scott, Lincoln-Douglas & Harpers Ferry",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u5_2",
+      "stem": "Which constitutional argument did Stephen A. Douglas advance during the 1858 Illinois Senate debates when Abraham Lincoln pressed him to reconcile popular sovereignty with the March 1857 ruling in the excerpt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Senator William H. Seward’s 1850 ‘higher law’ speech argued that divine moral justice superseded constitutional protections for bondage.",
+          "isCorrect": false,
+          "distractorType": "Speaker & Ideological Misattribution (1850 Antislavery Whig Argument)",
+          "explanation": "Incorrect. Senator William H. Seward of New York famously appealed to a ‘higher law than the Constitution’ while opposing the Compromise of 1850; Douglas rejected moralistic attacks on slavery, famously declaring he ‘cared not whether slavery was voted down or voted up.’"
+        },
+        {
+          "id": "B",
+          "text": "Senator John J. Crittenden’s December 1860 compromise amendments proposed restoring and extending the 36°30′ partition line westward to California.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Policy Mismatch (December 1860 Crittenden Compromise)",
+          "explanation": "Incorrect. Douglas had personally spearheaded the repeal of the 36°30′ line in 1854, and the Crittenden Compromise was proposed in December 1860 during the secession crisis after Lincoln’s presidential victory."
+        },
+        {
+          "id": "C",
+          "text": "Douglas’s Freeport Doctrine argued that settlers could bar slavery by withholding local police laws.",
+          "isCorrect": true,
+          "explanation": "Correct. At Freeport, Illinois (August 1858), Douglas argued that whatever the Supreme Court ruled in the abstract, slavery could not exist for a day unless the local territorial legislature enacted supportive slave codes and police regulations—winning Douglas reelection in Illinois in 1858 while fatally alienating Southern Democrats for 1860."
+        },
+        {
+          "id": "D",
+          "text": "Senator Jefferson Davis’s 1860 resolutions demanded that Congress enact a federal territorial slave code protecting chattel property across the West.",
+          "isCorrect": false,
+          "distractorType": "Factional Inversion (Southern Democratic Response Against the Freeport Doctrine)",
+          "explanation": "Incorrect. Enraged by Douglas’s Freeport Doctrine, Southern Democrats led by Senator Jefferson Davis demanded a federal slave code for territories—the exact demand that split the 1860 Charleston Democratic Convention when Douglasites refused."
+        }
+      ],
+      "keyTakeaway": "Lincoln’s trap at Freeport in 1858 worked brilliantly over the long run: Douglas’s Freeport Doctrine salvaged his 1858 Illinois Senate seat among Northern voters, but drove Southern Democrats to demand a federal territorial slave code and walk out of the 1860 Democratic Convention.",
+      "testTip": "Remember how U.S. Senators were chosen before the Seventeenth Amendment (1913): state legislatures elected Senators, so Douglas won the 1858 Illinois legislative vote even as Lincoln’s debates elevated Lincoln into a national moderate Republican contender for 1860."
+    },
+    {
+      "id": "q_u5_17",
+      "unit": 5,
+      "topic": "5.6",
+      "topicTitle": "Failure of Compromise: Dred Scott, Lincoln-Douglas & Harpers Ferry",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u5_2",
+      "stem": "Why did the March 1857 Supreme Court opinion in the excerpt pose an immediate ideological crisis for the Republican Party?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The American Party’s 1856 national platform had centered on extending immigrant naturalization residency requirements to twenty-one years and restricting officeholding to native-born Protestants.",
+          "isCorrect": false,
+          "distractorType": "Party Platform Mismatch (1856 Know-Nothing Platform)",
+          "explanation": "Incorrect. Those nativist planks belonged to Millard Fillmore’s 1856 American (Know-Nothing) Party platform, which was unaffected by Chief Justice Taney’s Fifth Amendment ruling on territorial slavery."
+        },
+        {
+          "id": "B",
+          "text": "The Constitutional Union Party’s platform avoided taking any position on slavery’s expansion by pledging allegiance solely to the Constitution, the Union, and the enforcement of laws.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Party Mismatch (1860 Bell/Everett Platform)",
+          "explanation": "Incorrect. Former Border-State Whigs formed the Constitutional Union Party behind John Bell in 1860 precisely to sidestep partisan conflict over Dred Scott and territorial slavery."
+        },
+        {
+          "id": "C",
+          "text": "The Democratic Party’s commitment to the Walker Tariff and Independent Treasury rested on strict-constructionist limits against federally chartered banks and protective duties.",
+          "isCorrect": false,
+          "distractorType": "Policy Domain Mismatch (Jacksonian Fiscal Orthodoxy)",
+          "explanation": "Incorrect. Low tariffs and the Independent Treasury were core Democratic fiscal planks since 1846, whereas Republicans favored protective tariffs (especially after the Panic of 1857) and focused above all on halting slavery’s expansion."
+        },
+        {
+          "id": "D",
+          "text": "Chief Justice Taney’s Fifth Amendment holding declared the Republican Party’s foundational unifying plank—congressional exclusion of slavery from all federal territories—unconstitutional.",
+          "isCorrect": true,
+          "explanation": "Correct. Under the 1856 slogan ‘Free Soil, Free Labor, Free Speech, Free Men, Frémont,’ Republicans united diverse Northern factions around Congress’s constitutional power and duty to ban slavery in all territories. Taney’s ruling outlawed that exact plank and sparked Lincoln’s ‘House Divided’ warning (1858) that a *second* Dred Scott ruling might soon legalize slavery inside free states as well."
+        }
+      ],
+      "keyTakeaway": "Far from settling the slavery question as President Buchanan and Chief Justice Taney hoped, Dred Scott v. Sandford delegitimized the Supreme Court in Northern eyes and fueled Republican warnings (Lincoln’s 1858 ‘House Divided’ speech) of a Slave Power conspiracy to nationalize slavery.",
+      "testTip": "Understand Lincoln’s ‘House Divided’ argument (1858): if Dred Scott barred Congress from banning slavery in *territories*, what stopped a future Taney ruling from barring *states* from banning slavery—making slavery legal from Maine to California?"
+    },
+    {
+      "id": "q_u5_18",
+      "unit": 5,
+      "topic": "5.6",
+      "topicTitle": "Failure of Compromise: Dred Scott, Lincoln-Douglas & Harpers Ferry",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "How did Northern abolitionist reactions to John Brown’s October 1859 raid on the federal armory at Harpers Ferry, Virginia, and his December execution accelerate the sectional crisis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Widespread Northern church bells, memorial sermons, and praise for Brown’s martyrdom—coupled with revelations of financial backing from six prominent Northern abolitionists—convinced white Southerners that the Republican North plotted violent slave insurrections, spurring Southern militia mobilization.",
+          "isCorrect": true,
+          "explanation": "Correct. Even though Republican leaders like Lincoln and Seward swiftly condemned Brown’s raid as unlawful violence, Transcendentalists (Emerson calling Brown’s gallows ‘glorious like the Cross’), Northern mourning rituals, and exposure of the ‘Secret Six’ funders terrified white Southerners into reorganizing state militias that became the nucleus of the Confederate Army."
+        },
+        {
+          "id": "B",
+          "text": "Nat Turner’s armed rebellion in Southampton County prompted the Virginia House of Delegates to hold an open legislative debate over gradual emancipation and colonization before voting narrowly to tighten harsh bans on enslaved literacy and Black preaching.",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (1831–1832 Virginia Slavery Debate)",
+          "explanation": "Incorrect. Virginia’s landmark 1831–1832 legislative debate over gradual emancipation—the last open antislavery debate in a Deep or Upper South legislature—followed Nat Turner’s August 1831 uprising, twenty-eight years before Harpers Ferry."
+        },
+        {
+          "id": "C",
+          "text": "David Walker’s Appeal to the Coloured Citizens of the World circulated secretly through Southern ports via Black mariners, prompting Georgia and North Carolina to enact quarantine laws imprisoning free Black sailors.",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (1829–1830 Abolitionist Pamphlet Crisis)",
+          "explanation": "Incorrect. Boston abolitionist David Walker published his militant Appeal in 1829, provoking Southern anti-literacy and Negro Seamen restrictions at the dawn of the 1830s."
+        },
+        {
+          "id": "D",
+          "text": "Abraham Lincoln’s February 1860 Cooper Union Address cited the territorial voting records of the Constitutional Framers to defend congressional non-extension while explicitly condemning Brown’s raid as unlawful.",
+          "isCorrect": false,
+          "distractorType": "Moderate Republican Reassurance vs. Polarizing Effect on White Southerners",
+          "explanation": "Incorrect. Lincoln did deliver his landmark Cooper Union speech in February 1860 to distance moderate Republicans from John Brown and reassure Northern conservatives, whereas it was Northern abolitionists’ lionization of Brown—not Lincoln’s disavowal—that panicked white Southerners."
+        }
+      ],
+      "keyTakeaway": "John Brown’s 1859 raid on Harpers Ferry failed militarily within thirty-six hours (captured by U.S. Marines under Colonel Robert E. Lee), but polarized sectional psychology beyond repair—convincing white Southerners that electing a ‘Black Republican’ in 1860 meant existential peril.",
+      "testTip": "Note how Republicans responded to Harpers Ferry in 1860 (e.g., Lincoln’s Cooper Union speech and the 1860 Republican platform): they condemned Brown’s raid as ‘among the gravest of crimes’ to reassure Northern moderates, yet Southern ‘Fire-Eaters’ refused to distinguish Republicans from Brown."
+    },
+    {
+      "id": "q_u5_19",
+      "unit": 5,
+      "topic": "5.7",
+      "topicTitle": "Election of 1860 and Secession",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Even though combined opposition candidates won roughly sixty percent of the national popular vote in 1860, what did Abraham Lincoln’s Electoral College victory demonstrate to Southern political leaders?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Constitutional Union nominee John Bell could carry Upper South border states such as Virginia, Kentucky, and Tennessee by campaigning strictly on preserving the Union without addressing territorial slavery.",
+          "isCorrect": false,
+          "distractorType": "True Election Result, Wrong Strategic Implication for Deep South Secessionists",
+          "explanation": "Incorrect. John Bell did win Virginia, Kentucky, and Tennessee (39 electoral votes) on the Constitutional Union ticket, showing lingering conditional unionism in the Upper South, whereas Lincoln’s victory alarmed Southerners for a broader structural reason."
+        },
+        {
+          "id": "B",
+          "text": "Accelerated Northern population growth allowed a unified free-state party to capture the presidency without winning a single electoral vote—or even appearing on ballots—across most of the South.",
+          "isCorrect": true,
+          "explanation": "Correct. Even if all three anti-Lincoln candidates (Douglas, Breckinridge, and Bell) had pooled their votes onto a single fusion slate in every state, Lincoln still would have won an Electoral College majority by sweeping nearly every free state—proving to Southerners that they had permanently lost veto power over the executive branch and federal patronage."
+        },
+        {
+          "id": "C",
+          "text": "Southern Democrats who walked out of the Charleston convention could unite behind Vice President John C. Breckinridge to sweep eleven slave states on a federal slave-code platform.",
+          "isCorrect": false,
+          "distractorType": "Partial Factual Accuracy / Strategic Misdirection",
+          "explanation": "Incorrect. Breckinridge carried nine Deep and Upper South slave states plus Delaware and Maryland (72 electoral votes), demonstrating Southern solidarity for a federal slave code, not the Northern demographic dominance revealed by Lincoln’s 180 electoral votes."
+        },
+        {
+          "id": "D",
+          "text": "When four presidential contenders divided the national vote without an electoral majority, the House of Representatives chose the president voting by state delegations under the Twelfth Amendment.",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (Describes the Four-Way Election of 1824, Not 1860)",
+          "explanation": "Incorrect. Unlike the four-way Election of 1824 (Jackson, J. Q. Adams, Crawford, Clay), which threw the presidency into the House because no candidate won an electoral majority, Lincoln won a decisive 180-of-303 Electoral College majority outright in November 1860."
+        }
+      ],
+      "keyTakeaway": "Lincoln’s 1860 victory (~39.8% popular vote, 180 electoral votes, zero Southern electoral votes) revealed that Northern free-state demographic growth had permanently ended Southern control of the national executive—triggering South Carolina’s secession in December 1860.",
+      "testTip": "Avoid the common myth that ‘Lincoln only won in 1860 because the Democrats split’: because Northern electoral votes were so heavily concentrated, Lincoln won outright majorities in enough populous free states to win the Electoral College even against a hypothetical united opponent!"
+    },
+    {
+      "id": "q_u5_20",
+      "unit": 5,
+      "topic": "5.7",
+      "topicTitle": "Election of 1860 and Secession",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "During the secession winter of 1860–1861, why did President-elect Abraham Lincoln instruct Congressional Republicans to stand ‘firm, as a chain of steel’ against Senator John J. Crittenden’s compromise package even while expressing no objection to the separate Corwin Amendment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Former president John Tyler’s February 1861 Washington Peace Conference was boycotted by the seven Deep South states that were simultaneously drafting the Confederate Constitution in Montgomery, Alabama.",
+          "isCorrect": false,
+          "distractorType": "True Concurrent Event, Wrong Explanation of Lincoln’s Constitutional Distinction",
+          "explanation": "Incorrect. Although the seven Deep South states (SC, MS, FL, AL, GA, LA, TX) did boycott the February 1861 Washington Peace Conference to form the Confederacy in Montgomery, that does not explain why Lincoln accepted the Corwin Amendment while vetoing Crittenden’s plan."
+        },
+        {
+          "id": "B",
+          "text": "Outgoing President James Buchanan argued in his December 1860 annual message that although secession was unconstitutional, the federal government lacked constitutional authority to coerce a seceding state by force.",
+          "isCorrect": false,
+          "distractorType": "Administration Mismatch (Describes Buchanan’s Lame-Duck Paralysis)",
+          "explanation": "Incorrect. Buchanan’s paralyzed December 1860 stance (‘the South has no right to secede, but I have no power to stop them’) explained federal inaction before March 4, 1861, not Lincoln’s rejection of the Crittenden Compromise."
+        },
+        {
+          "id": "C",
+          "text": "Confederate Vice President Alexander H. Stephens declared in his March 1861 ‘Cornerstone Speech’ that the new Southern republic rested explicitly upon racial inequality and African slavery.",
+          "isCorrect": false,
+          "distractorType": "True Confederate Statement, Wrong Explanation of Republican Bargaining Stance",
+          "explanation": "Incorrect. Stephens’s famous Savannah ‘Cornerstone Speech’ (March 21, 1861) laid bare the ideological foundation of Confederate secession, after Congress had already defeated Crittenden’s amendments and passed the Corwin Amendment."
+        },
+        {
+          "id": "D",
+          "text": "Whereas the Corwin Amendment merely reaffirmed non-interference with slavery inside existing states, Crittenden’s plan extended the 36°30′ line to the Pacific for all present and ‘hereafter acquired’ territory—repudiating the 1860 Republican platform and inviting filibustering wars in Mexico and Cuba.",
+          "isCorrect": true,
+          "explanation": "Correct. Republicans had pledged in 1860 not to touch slavery in existing states (making the Corwin Amendment redundant in Lincoln’s eyes), but halting territorial expansion was the party’s raison d’être; Lincoln warned that protecting slavery south of 36°30′ in ‘hereafter acquired’ lands would immediately trigger wars of conquest across Latin America."
+        }
+      ],
+      "keyTakeaway": "In the 1860–1861 secession crisis, Lincoln drew a bright constitutional line: willing to reassure Southerners that slavery was safe in existing states (even tolerating the unratified Corwin Amendment), he flatly rejected the Crittenden Compromise because extending 36°30′ to current and ‘hereafter acquired’ territories betrayed Republican non-extension and incentivized Caribbean/Mexican conquest.",
+      "testTip": "Contrasting the Crittenden Compromise (slavery in territories south of 36°30′ -> rejected by Lincoln) with the Corwin Amendment (protecting slavery in existing states -> passed Congress March 1861) proves beyond doubt that *territorial expansion of slavery* was the breaking point of 1860–1861."
+    },
+    {
+      "id": "q_u5_21",
+      "unit": 5,
+      "topic": "5.7",
+      "topicTitle": "Election of 1860 and Secession",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Whereas seven Lower South cotton states seceded between December 1860 and February 1861 before Lincoln took office, what directly reversed initial unionist majorities in Virginia, Arkansas, Tennessee, and North Carolina in April–May 1861?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lincoln’s issuance of the Preliminary Emancipation Proclamation following Antietam warning rebel states that enslaved people would be freed on January 1, 1863.",
+          "isCorrect": false,
+          "distractorType": "Chronological Inversion (September 1862 Mid-War Turning Point)",
+          "explanation": "Incorrect. Lincoln issued the Preliminary Emancipation Proclamation in September 1862, nearly a year and a half *after* the four Upper South states seceded in spring 1861."
+        },
+        {
+          "id": "B",
+          "text": "Congress’s admission of thirty-nine unionist trans-Allegheny counties of northwestern Virginia into the Union as the separate state of West Virginia.",
+          "isCorrect": false,
+          "distractorType": "Reversed Causal Chain (West Virginia Statehood Resulted FROM Virginia’s Secession)",
+          "explanation": "Incorrect. Unionists at the Wheeling Convention broke away *because* Virginia’s Richmond convention voted to secede in April 1861, culminating in West Virginia’s admission to the Union in June 1863."
+        },
+        {
+          "id": "C",
+          "text": "The Confederate bombardment of Fort Sumter and Lincoln’s subsequent call for seventy-five thousand state militia volunteers to put down the insurrection.",
+          "isCorrect": true,
+          "explanation": "Correct. Upper South conventions in states like Virginia had initially voted down secession while hoping for compromise, but after Confederates fired on Lincoln’s unarmed provisioning expedition at Fort Sumter (April 12, 1861) and Lincoln called on governors for 75,000 troops (April 15), Upper South leaders refused to wage war against fellow slave states."
+        },
+        {
+          "id": "D",
+          "text": "General Ulysses S. Grant’s riverine capture of Forts Henry and Donelson along the Tennessee and Cumberland Rivers.",
+          "isCorrect": false,
+          "distractorType": "Chronological Inversion (February 1862 Western Theater Campaign)",
+          "explanation": "Incorrect. Grant captured Confederate Forts Henry and Donelson in February 1862, nine months after Tennessee had already joined the Confederacy."
+        }
+      ],
+      "keyTakeaway": "Secession occurred in two distinct waves: (1) the seven Deep South states (SC, MS, FL, AL, GA, LA, TX) seceded in winter 1860–1861 over Lincoln’s election; (2) four Upper South states (VA, AR, TN, NC) seceded in April–May 1861 over Fort Sumter and Lincoln’s call for 75,000 troops, while four slaveholding Border States (DE, MD, KY, MO) stayed in the Union.",
+      "testTip": "Always keep the three tiers of slave states distinct in APUSH essays and MCQs: 7 Lower South seceded before Sumter -> 4 Upper South seceded after Sumter -> 4 loyal slaveholding Border States (MD, DE, KY, MO, plus WV in 1863) never seceded!"
+    },
+    {
+      "id": "q_u5_22",
+      "unit": 5,
+      "topic": "5.8",
+      "topicTitle": "Military Conflict in the Civil War",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following structural advantages aided the Union war effort relative to the Confederacy between 1861 and 1865?<br><br>I. Control over more than two-thirds of the nation’s railroad mileage alongside overwhelming industrial output in pig iron, firearms, textiles, and locomotives.<br>II. Possession of an established U.S. Navy capable of expanding rapidly to tighten the Anaconda Plan coastal blockade around Southern ports.<br>III. Fighting primarily a defensive war on familiar interior lines requiring only a military stalemate rather than total conquest of the enemy’s homeland.<br>IV. A roughly four-to-one advantage in free population reinforced by wartime European immigration and the enlistment of nearly two hundred thousand African American soldiers and sailors.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I, II, and IV only",
+          "isCorrect": true,
+          "explanation": "Correct. Although the Confederacy boasted seasoned military commanders and fought on home terrain, the Union ultimately prevailed by mobilizing its vast industrial and rail superiority (I), tightening Winfield Scott’s Anaconda naval blockade (II), and leveraging its 22-million population plus ~180,000–200,000 Black soldiers and sailors (IV)."
+        },
+        {
+          "id": "B",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Belligerent Inversion (Statement III Was a Key Confederate Advantage)",
+          "explanation": "Incorrect. Statement III describes the Confederacy’s greatest strategic advantage: like Patriot forces in the American Revolution, the Confederacy needed only to defend its territory and exhaust Northern political will, whereas the Union bore the immense burden of invading and occupying a subcontinent."
+        },
+        {
+          "id": "C",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits Demographic & USCT Manpower Advantage)",
+          "explanation": "Incorrect. Statements I and II are accurate, but Statement IV—the Union’s demographic edge and the decisive late-war infusion of United States Colored Troops—was equally indispensable in Grant’s 1864–1865 attrition campaigns."
+        },
+        {
+          "id": "D",
+          "text": "IV only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection",
+          "explanation": "Incorrect. Union manpower (IV) could not have subdued the Confederacy without standardized Northern railroads, industrial ordnance (I), and the naval blockade that choked off Southern cotton revenues and imports (II)."
+        }
+      ],
+      "keyTakeaway": "Confederate initial advantages (defensive posture, interior lines, experienced officer corps, defined war aim of independence) enabled early Eastern Theater victories, but in a protracted war of attrition and ‘hard war’ infrastructure destruction, Union superiority in industry, finance, railroads, navy, and manpower (including ~200,000 Black troops) proved decisive.",
+      "testTip": "College Board prompts frequently ask why the Confederacy lost *despite* early military success: link Union material/manpower mobilization + the Anaconda blockade + emancipation + decisive Union leadership (Lincoln, Grant, Sherman) + internal Confederate states’-rights and class fissures."
+    },
+    {
+      "id": "q_u5_23",
+      "unit": 5,
+      "topic": "5.8",
+      "topicTitle": "Military Conflict in the Civil War",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Why did the Confederacy’s ‘King Cotton diplomacy’ fail to compel Great Britain to grant formal diplomatic recognition or intervene militarily against the Union blockade?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Union Captain Charles Wilkes boarded the British mail packet RMS Trent in November 1861 to arrest Confederate diplomats James Mason and John Slidell.",
+          "isCorrect": false,
+          "distractorType": "Reversed Diplomatic Effect (Trent Affair Nearly Triggered Anglo-Union War)",
+          "explanation": "Incorrect. The November 1861 Trent Affair outraged London and brought Great Britain perilously *close* to war against the Union until Lincoln and Secretary of State Seward prudently released Mason and Slidell (‘one war at a time’)."
+        },
+        {
+          "id": "B",
+          "text": "Private British shipyards at Birkenhead built commerce raiders such as the CSS Alabama that destroyed dozens of Union merchant vessels before the Laird rams were halted.",
+          "isCorrect": false,
+          "distractorType": "True Diplomatic Friction, Not Why Recognition Failed",
+          "explanation": "Incorrect. Confederate purchasing agents did acquire British-built commerce raiders like the CSS Alabama (generating postwar ‘Alabama claims’ settled in the 1871 Treaty of Washington), though London seized the armored Laird rams in 1863 after Charles Francis Adams threatened war."
+        },
+        {
+          "id": "C",
+          "text": "French Emperor Napoleon III exploited U.S. wartime preoccupation by sending troops into Mexico to topple Benito Juárez’s republic and crown Archduke Maximilian.",
+          "isCorrect": false,
+          "distractorType": "Concurrent Foreign Intervention Mismatch (1862–1867 French Mexico Episode)",
+          "explanation": "Incorrect. Napoleon III did install Habsburg Archduke Maximilian in Mexico (until Union victory and U.S. diplomatic pressure forced French withdrawal by 1867), and Napoleon actually *favored* joint Anglo-French mediation—refusing to act only because Britain held back."
+        },
+        {
+          "id": "D",
+          "text": "Stockpiled prewar cotton, Egyptian and Indian fiber, Northern wheat imports, and Antietam deterred Britain.",
+          "isCorrect": true,
+          "explanation": "Correct. British textile mills had accumulated huge 1859–1860 cotton surpluses before the Southern self-embargo, subsequently expanded cotton cultivation in Egypt and India, depended heavily on Northern grain after poor European harvests, and recoiled politically from backing slaveholders once Lee lost at Antietam and Lincoln issued the Emancipation Proclamation."
+        }
+      ],
+      "keyTakeaway": "Confederate leaders overestimated European dependence on Southern cotton: prewar British stockpiles, alternative cotton from Egypt and India, British reliance on Union wheat (‘King Corn’), Lee’s setback at Antietam, and the moral shift of the Emancipation Proclamation kept Britain neutral.",
+      "testTip": "Connect the Battle of Antietam (September 1862) directly to Civil War diplomacy: Antietam simultaneously halted British Cabinet discussions of mediation AND gave Lincoln the military victory needed to issue the Preliminary Emancipation Proclamation."
+    },
+    {
+      "id": "q_u5_24",
+      "unit": 5,
+      "topic": "5.8",
+      "topicTitle": "Military Conflict in the Civil War",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Why do historians pair the simultaneous July 1863 Union victories at Gettysburg and Vicksburg with General William Tecumseh Sherman’s September 1864 capture of Atlanta as the decisive military-political turning points of the Civil War?",
+      "options": [
+        {
+          "id": "A",
+          "text": "General George B. McClellan’s cautious Peninsula Campaign retreat during the Seven Days Battles and General Ambrose Burnside’s costly frontal assaults at Fredericksburg demonstrated Confederate defensive strength in Virginia.",
+          "isCorrect": false,
+          "distractorType": "Chronological Mismatch (1862 Confederate Eastern Theater Successes)",
+          "explanation": "Incorrect. Lee’s defense of Richmond in the Seven Days Battles (June–July 1862) and lopsided victory at Fredericksburg (December 1862) marked the nadir of Union fortunes in the East prior to 1863."
+        },
+        {
+          "id": "B",
+          "text": "The March 1862 duel between the ironclads USS Monitor and CSS Virginia at Hampton Roads ended wooden naval warfare without breaking the Union coastal blockade of the Chesapeake.",
+          "isCorrect": false,
+          "distractorType": "Technological Milestone Mismatch (1862 Naval Engagement)",
+          "explanation": "Incorrect. While the tactical draw between the Monitor and Virginia (Merrimack) transformed global naval engineering and preserved the blockade at Hampton Roads, it did not sever the Confederacy or decide the 1864 presidential election."
+        },
+        {
+          "id": "C",
+          "text": "Gettysburg ended Robert E. Lee’s strategic invasions of the North and Vicksburg split the Confederacy by giving the Union full control of the Mississippi River, while Atlanta’s fall reversed Northern war-weariness to secure Lincoln’s 1864 reelection over George B. McClellan.",
+          "isCorrect": true,
+          "explanation": "Correct. July 4, 1863 crippled Lee’s offensive capacity at Gettysburg and surrendered Vicksburg (completing the Anaconda Plan’s western river spine); yet bloody 1864 attrition in Virginia endangered Lincoln’s reelection against Democratic nominee McClellan (whose party platform demanded a cease-fire) until Sherman took Atlanta in September 1864 and marched to the sea."
+        },
+        {
+          "id": "D",
+          "text": "Ulysses S. Grant’s capture of Forts Henry and Donelson in Tennessee alongside Admiral David Farragut’s seizure of New Orleans secured Kentucky and closed the Confederacy’s largest port in spring 1862.",
+          "isCorrect": false,
+          "distractorType": "Chronological Mismatch (Early 1862 Western & Gulf Openings)",
+          "explanation": "Incorrect. Grant’s February 1862 river victories and Farragut’s April 1862 capture of New Orleans were vital early Union breakthroughs, but Vicksburg and Port Hudson kept the middle Mississippi in Confederate hands until July 1863."
+        }
+      ],
+      "keyTakeaway": "Gettysburg and Vicksburg (July 1863) broke Confederate offensive reach and bisected the South along the Mississippi, while Sherman’s capture of Atlanta (September 1864) guaranteed Lincoln’s 1864 reelection—extinguishing the Confederacy’s last hope of a negotiated peace with Northern Peace Democrats.",
+      "testTip": "Remember Sherman’s March to the Sea (Atlanta to Savannah, late 1864) as the textbook example of Union ‘hard war’ / total-war strategy: systematically destroying railroads (‘Sherman’s neckties’), depots, and plantations to shatter Confederate logistics and civilian morale."
+    },
+    {
+      "id": "q_u5_25",
+      "unit": 5,
+      "topic": "5.9",
+      "topicTitle": "Government Policies During the Civil War & Emancipation",
+      "skill": "Continuity & Change",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u5_3",
+      "stem": "Comparing the March 1865 address in the excerpt with Lincoln’s March 1861 First Inaugural Address and Congress’s July 1861 Crittenden–Johnson Resolution best illustrates which overarching transformation during the Civil War?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lincoln countermanded General John C. Frémont’s August 1861 Missouri martial-law emancipation proclamation and General David Hunter’s May 1862 coastal edict to prevent slaveholding Border States from seceding.",
+          "isCorrect": false,
+          "distractorType": "Early-War Snapshot Only (Describes 1861–Early 1862 Restraint Rather Than the Change Over Time)",
+          "explanation": "Incorrect. Lincoln did revoke Frémont’s (1861) and Hunter’s (1862) premature regional emancipation orders to keep Missouri, Kentucky, and Maryland in the Union, which reflects the *initial* phase before the dramatic shift seen in 1863–1865."
+        },
+        {
+          "id": "B",
+          "text": "Union war aims evolved from restoring the prewar constitutional Union without disturbing Southern slavery into a redemptive struggle requiring the complete abolition of bondage—accelerated by enslaved people fleeing to Union lines.",
+          "isCorrect": true,
+          "explanation": "Correct. In 1861, Lincoln’s First Inaugural and the Crittenden–Johnson Resolution disclaimed any intent to interfere with Southern slavery, aiming solely to preserve the Union. Propelled by mass self-emancipation (‘contrabands’), military necessity, Radical Republican pressure, and staggering casualties, Lincoln reframed the war at Gettysburg (‘new birth of freedom’) and in his Second Inaugural (March 1865) as divine judgment ending 250 years of slavery."
+        },
+        {
+          "id": "C",
+          "text": "The Supreme Court ruled in Ex parte Milligan that martial-law military tribunals could not constitutionally try civilian citizens in states like Indiana where regular civil courts remained open.",
+          "isCorrect": false,
+          "distractorType": "Topical Mismatch (1866 Civil-Liberties Ruling Unrelated to Emancipation Trajectory)",
+          "explanation": "Incorrect. Ex parte Milligan (1866) curbed wartime executive use of military commissions in loyal Northern states *after* the war ended, unrelated to the shift in war aims recounted in the March 1865 inaugural address."
+        },
+        {
+          "id": "D",
+          "text": "Peace Democrats (‘Copperheads’) led by Ohio’s Clement Vallandigham denounced emancipation and conscription under the slogan ‘The Constitution as it is, and the Union as it was.’",
+          "isCorrect": false,
+          "distractorType": "Opposition Viewpoint Mismatch (Describes Resistance to the Transformation)",
+          "explanation": "Incorrect. Vallandigham and Copperhead Democrats fiercely opposed Lincoln’s evolution by demanding an immediate armistice restoring the prewar slaveholding Union—the exact stance repudiated by Lincoln’s 1864 victory and March 1865 address."
+        }
+      ],
+      "keyTakeaway": "Between 1861 and 1865, Union war aims shifted from conservative restoration of the Union (Crittenden–Johnson Resolution, July 1861) to revolutionary abolition (Contraband acts -> Emancipation Proclamation -> Gettysburg Address -> Thirteenth Amendment & Second Inaugural Address).",
+      "testTip": "Always credit BOTH top-down policy (Lincoln & Radical Republicans in Congress) AND bottom-up Black agency: hundreds of thousands of enslaved people forced the issue from 1861 onward by escaping to Union army camps, turning themselves from Confederate labor assets into Union scouts, laborers, and soldiers."
+    },
+    {
+      "id": "q_u5_26",
+      "unit": 5,
+      "topic": "5.9",
+      "topicTitle": "Government Policies During the Civil War & Emancipation",
+      "skill": "Sourcing & Situation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u5_3",
+      "stem": "Which constitutional and strategic rationale explains why the January 1, 1863 Emancipation Proclamation—preceding the March 1865 address in the excerpt—exempted the loyal slaveholding Border States and Union-occupied Confederate districts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Issued under the president’s Article II war powers as Commander-in-Chief, the January 1863 proclamation legally applied only as a military measure against areas actively in rebellion.",
+          "isCorrect": true,
+          "explanation": "Correct. Because the Constitution gave the president no peacetime power to abolish state-sanctioned slavery by decree, Lincoln grounded the Emancipation Proclamation strictly in his Article II Commander-in-Chief authority to seize enemy resources sustaining an active rebellion—both insulating the order from Taney Court invalidation and retaining Border State loyalty."
+        },
+        {
+          "id": "B",
+          "text": "Ratified in December 1865, the Thirteenth Amendment permanently abolished slavery and involuntary servitude across every state and territory except as punishment for crime.",
+          "isCorrect": false,
+          "distractorType": "Chronological Inversion (Thirteenth Amendment Ratified Dec 1865 AFTER War Powers Proclamation)",
+          "explanation": "Incorrect. Precisely *because* the 1863 wartime proclamation rested on war powers and exempted loyal slave territory, Lincoln pressed Congress in 1864–1865 to pass the Thirteenth Amendment (ratified December 1865) to make abolition permanent and universal."
+        },
+        {
+          "id": "C",
+          "text": "Pocket-vetoed by Lincoln in July 1864, the Radical Republicans’ Wade–Davis Bill demanded that fifty percent of a seceded state’s voters swear an ‘ironclad oath’ of never having aided the rebellion.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Policy Mismatch (July 1864 Reconstruction Dispute)",
+          "explanation": "Incorrect. Lincoln’s July 1864 pocket veto of the Wade–Davis Bill reflected his clash with Congressional Radicals (Benjamin Wade and Henry Winter Davis) over lenient 10% wartime reconstruction terms, eighteen months after the Emancipation Proclamation."
+        },
+        {
+          "id": "D",
+          "text": "Admitted in June 1863 under the Willey Amendment, West Virginia enacted gradual emancipation for enslaved youths.",
+          "isCorrect": false,
+          "distractorType": "Narrow Regional Detail Mismatch (1863 Willey Amendment for West Virginia Only)",
+          "explanation": "Incorrect. Although Congress did require West Virginia to adopt the gradual-emancipation Willey Amendment prior to statehood in June 1863, that did not explain the constitutional war-powers exemptions across Delaware, Maryland, Kentucky, Missouri, Tennessee, and occupied Louisiana/Virginia."
+        }
+      ],
+      "keyTakeaway": "The Emancipation Proclamation (January 1, 1863) was an executive war measure under the Commander-in-Chief clause: it exempted the loyal Border States (DE, MD, KY, MO) and Union-occupied Confederate zones, yet transformed every subsequent advance of the Union Army into an army of liberation and authorized Black enlistment.",
+      "testTip": "When evaluating the Emancipation Proclamation, avoid two opposite traps: it did NOT ‘free zero slaves’ (it freed tens of thousands immediately along coastal/riverine lines and millions as Union armies advanced, while authorizing ~180,000 USCT troops), NOR did it abolish slavery nationwide (that required the Thirteenth Amendment in 1865)."
+    },
+    {
+      "id": "q_u5_27",
+      "unit": 5,
+      "topic": "5.9",
+      "topicTitle": "Government Policies During the Civil War & Emancipation",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Capitalizing on the departure of Southern Democratic lawmakers from Capitol Hill during the Civil War (1861–1865), the Republican Congress enacted which of the following economic policies to promote industrial capitalism and western development?<br><br>I. The Homestead Act granting 160-acre western tracts to five-year resident settlers alongside the Morrill Land-Grant College Act funding agricultural and mechanical universities.<br>II. The National Banking Acts establishing a uniform national bank-note currency backed by federal bonds, paired with the protective Morrill Tariff and Legal Tender Act (‘greenbacks’).<br>III. The Interstate Commerce Act creating a federal commission to regulate railroad freight rates and outlaw discriminatory rebate pools.<br>IV. The Federal Reserve Act establishing twelve regional central banks to manage an elastic currency and discount rates.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits Republican Wartime Finance & Tariff Laws)",
+          "explanation": "Incorrect. The Homestead and Morrill Land-Grant Acts of 1862 (I) were cornerstones of the Republican western program, but Congress simultaneously revolutionized national banking, paper currency, and protective tariffs (II)—alongside the Pacific Railway Act of 1862."
+        },
+        {
+          "id": "B",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Conflation (Includes 1887 Gilded Age & 1913 Progressive Era Laws)",
+          "explanation": "Incorrect. Congress passed the Interstate Commerce Act in 1887 (Period 6, responding to Granger/farm protests against railroads) and the Federal Reserve Act in 1913 under Woodrow Wilson (Period 7)."
+        },
+        {
+          "id": "C",
+          "text": "I and II only",
+          "isCorrect": true,
+          "explanation": "Correct. With Southern obstructionists gone, the wartime Republican Congress enacted Henry Clay’s old Whig/American System dream on a continental scale: the Morrill Tariff (1861), Legal Tender Act (1862), Homestead Act (1862), Morrill Land-Grant Act (1862), Pacific Railway Act (1862), and National Banking Acts (1863–1864)."
+        },
+        {
+          "id": "D",
+          "text": "I, II, and III only",
+          "isCorrect": false,
+          "distractorType": "Chronological Trap (Statement III Is the 1887 Interstate Commerce Act)",
+          "explanation": "Incorrect. During the 1860s, Congress lavishly *subsidized* railroads without regulating their rates; federal railroad rate regulation (III) did not begin until the Interstate Commerce Act of 1887."
+        }
+      ],
+      "keyTakeaway": "The Civil War Republican Congress (1861–1865) enacted a sweeping blueprint for Gilded Age industrial capitalism: protective tariffs (Morrill Tariff), national banking and greenback paper currency, transcontinental railroad subsidies (Pacific Railway Act), free homesteads (Homestead Act), and land-grant universities (Morrill Land-Grant Act).",
+      "testTip": "Think of the 1862 legislative session as the bridge from Period 4’s ‘American System’ to Period 6’s ‘Gilded Age’: everything Southern Democrats had blocked in the 1840s and 1850s passed within eighteen months once they seceded!"
+    },
+    {
+      "id": "q_u5_28",
+      "unit": 5,
+      "topic": "5.9",
+      "topicTitle": "Government Policies During the Civil War & Emancipation",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which parallel home-front grievance exposed intense class and racial tensions over military mobilization in both the Confederacy (1862) and the Union (1863)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Armed white women marched on the Confederate capital during the April 1863 Richmond Bread Riot, smashing shop windows to protest runaway inflation and food shortages caused by unbacked paper currency and blockade bottlenecks.",
+          "isCorrect": false,
+          "distractorType": "Asymmetric Home-Front Crisis (Confederate Hyperinflation vs. Parallel Conscription Laws)",
+          "explanation": "Incorrect. The April 1863 Richmond Bread Riot vividly illustrated Confederate home-front deprivation (~9,000% inflation by war’s end vs. ~80% in the thriving Union economy), rather than a parallel statutory grievance shared across both societies."
+        },
+        {
+          "id": "B",
+          "text": "Northern women organized the U.S. Sanitary Commission while nurses such as Clara Barton and Dorothea Dix professionalized battlefield medical care and hospital administration across Union armies.",
+          "isCorrect": false,
+          "distractorType": "Positive Civic Mobilization Mismatch (Medical Voluntarism vs. Class Grievance)",
+          "explanation": "Incorrect. Women’s leadership in the U.S. Sanitary Commission and Union nursing (alongside Southern hospital matrons like Sally Tompkins) expanded female public authority rather than generating parallel class protests."
+        },
+        {
+          "id": "C",
+          "text": "Black soldiers in regiments such as the 54th Massachusetts Infantry refused all military wages for eighteen months until Congress equalized monthly pay between United States Colored Troops and white Union privates in 1864.",
+          "isCorrect": false,
+          "distractorType": "Union-Specific Equal-Rights Struggle (Confederacy Refused Black Enlistment Until March 1865)",
+          "explanation": "Incorrect. The 54th Massachusetts’s principled pay boycott (protesting the Militia Act’s $10 minus $3 clothing deduction vs. $13 plus clothing for white troops) occurred exclusively in the Union Army, as the Confederacy barred Black soldiers until the final weeks of March 1865."
+        },
+        {
+          "id": "D",
+          "text": "Draft exemptions—the Confederacy’s ‘twenty-Negro law’ and the Union’s three-hundred-dollar commutation fee—sparked ‘rich man’s war, poor man’s fight’ anger and the bloody July 1863 New York City Draft Riots.",
+          "isCorrect": true,
+          "explanation": "Correct. Both governments enacted military conscription (Confederacy April 1862; Union Enrollment Act March 1863) with wealth-based loopholes—allowing Southern planters owning 20+ enslaved people to claim an overseer exemption and affluent Northerners to hire substitutes or pay $300—igniting desertions in the Southern backcountry and four days of anti-draft, anti-Black mob violence by working-class, largely Irish protesters in New York City."
+        }
+      ],
+      "keyTakeaway": "Both the Confederacy (1862) and the Union (1863) resorted to national military conscription with elitist exemptions (‘twenty-Negro law’ in the South; $300 commutation / substitution in the North), fueling bitter ‘rich man’s war, poor man’s fight’ resentment and culminating in the July 1863 New York City Draft Riots.",
+      "testTip": "Notice why the New York City Draft Riots (July 1863) turned into a horrific anti-Black pogrom (burning the Colored Orphan Asylum): working-class white protesters resented both the $300 rich-man’s exemption AND the recent Emancipation Proclamation, fearing job competition with freedpeople."
+    },
+    {
+      "id": "q_u5_29",
+      "unit": 5,
+      "topic": "5.10",
+      "topicTitle": "Reconstruction (Presidential vs. Radical & 13th–15th Amendments)",
+      "skill": "Sourcing & Situation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u5_4",
+      "stem": "Which specific federal policy reversal in the autumn of 1865 directly prompted the South Carolina Sea Island freedpeople to submit the petition in the excerpt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "President Andrew Johnson pardoned wealthy Confederates and ordered Freedmen’s Bureau chief Oliver Otis Howard to return confiscated coastal lands—set aside under Sherman’s Special Field Order No. 15—to ex-rebels.",
+          "isCorrect": true,
+          "explanation": "Correct. In January 1865, General Sherman’s Special Field Order No. 15 had reserved 400,000 coastal acres in South Carolina and Georgia in 40-acre plots for 40,000 freedpeople. When Andrew Johnson issued sweeping individual pardons in late 1865, he ordered reluctant Freedmen’s Bureau head General O. O. Howard to Edisto Island in October 1865 to tell freed families to return the land and sign wage contracts with returning planters."
+        },
+        {
+          "id": "B",
+          "text": "Congress enacted the Southern Homestead Act of 1866 to open forty-six million acres of heavily forested and swampy public domain land across five Southern states to landless freedpeople and loyal white Southern Unionists.",
+          "isCorrect": false,
+          "distractorType": "Reversed Causal Chain (June 1866 Partial Legislative Response AFTER Land Restoration)",
+          "explanation": "Incorrect. Congress passed the largely ineffective Southern Homestead Act in June 1866 *in response* to Johnson’s blocking of confiscated land redistribution, eight months after the October 1865 Edisto Island petition."
+        },
+        {
+          "id": "C",
+          "text": "The House of Representatives impeached President Andrew Johnson for dismissing Secretary of War Edwin M. Stanton in violation of the Tenure of Office Act before the Senate fell one vote short of conviction.",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (Spring 1868 Impeachment Trial)",
+          "explanation": "Incorrect. Johnson’s impeachment and narrow 35–19 Senate acquittal over the Tenure of Office Act occurred in February–May 1868 at the height of Radical Reconstruction, not in autumn 1865."
+        },
+        {
+          "id": "D",
+          "text": "President Abraham Lincoln issued his Proclamation of Amnesty and Reconstruction offering property restoration—except in enslaved people—once ten percent of a state’s 1860 electorate swore future loyalty.",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (December 1863 Wartime Ten Percent Plan)",
+          "explanation": "Incorrect. Lincoln’s December 1863 Ten Percent Plan aimed to detach white Southerners from the Confederacy mid-war (preceding Sherman’s January 1865 land order), whereas Johnson’s late-1865 pardons directly stripped Sea Island homesteads away."
+        }
+      ],
+      "keyTakeaway": "Despite Radical Republican Thaddeus Stevens’s call to break up rebel estates (‘forty acres and a mule’) and Sherman’s wartime Special Field Order No. 15, Andrew Johnson’s pardons restored plantation land to ex-Confederates in 1865—leaving most freedpeople landless and economically vulnerable.",
+      "testTip": "Remember the core economic tragedy of Reconstruction: Congressional Republicans ultimately guaranteed *civil and voting rights* on paper (14th & 15th Amendments), but Northern devotion to private property rights prevented broad *land redistribution*."
+    },
+    {
+      "id": "q_u5_30",
+      "unit": 5,
+      "topic": "5.10",
+      "topicTitle": "Reconstruction (Presidential vs. Radical & 13th–15th Amendments)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u5_6",
+      "stem": "Enactment of Southern state statutes like the November 1865 Mississippi law in the excerpt—alongside deadly 1866 racial massacres in Memphis and New Orleans and President Johnson’s vetoes of moderate Republican bills—most directly led to which federal response in 1866–1867?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passage of the 1871 Ku Klux Klan Act empowering President Ulysses S. Grant to deploy federal cavalry and suspend habeas corpus across nine South Carolina counties",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (1870–1871 Enforcement Acts During Grant’s Presidency)",
+          "explanation": "Incorrect. Congress passed the Enforcement Acts and Ku Klux Klan Act in 1870–1871 under President Grant to combat paramilitary terror *against* already-established biracial Republican state governments, four years after the 1866–1867 break with Johnson."
+        },
+        {
+          "id": "B",
+          "text": "Overriding Johnson’s vetoes, framing the Fourteenth Amendment, and imposing Military Reconstruction",
+          "isCorrect": true,
+          "explanation": "Correct. Outraged that Johnson-approved legislatures seated ex-Confederate leaders (like Alexander Stephens) while passing Black Codes (`stim_u5_6`) to re-subordinate freedpeople, moderate and Radical Republicans united to override Johnson’s vetoes of the Freedmen’s Bureau and Civil Rights Act of 1866, send the Fourteenth Amendment to the states, and pass the Reconstruction Acts of 1867 dividing ten Southern states into five military districts."
+        },
+        {
+          "id": "C",
+          "text": "Negotiation of the informal Compromise of 1877 withdrawing remaining federal soldiers from statehouses in Columbia and New Orleans after a disputed presidential election count",
+          "isCorrect": false,
+          "distractorType": "Chronological Inversion (1877 End of Reconstruction)",
+          "explanation": "Incorrect. The Compromise of 1877 marked the final federal *retreat* from Reconstruction eleven years later, whereas the 1865 Black Codes and 1866 riots triggered Congress’s *takeover* of Reconstruction."
+        },
+        {
+          "id": "D",
+          "text": "Enactment of Charles Sumner’s Civil Rights Act of 1875 banning racial discrimination in inns, streetcars, and theaters before the Supreme Court invalidated it",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (1875 Lame-Duck Finale of Congressional Reconstruction)",
+          "explanation": "Incorrect. The Civil Rights Act of 1875 was the final legislative gasp of Congressional Reconstruction (passed just before Democrats took control of the House in 1875 and invalidated in the 1883 Civil Rights Cases), not the 1866–1867 response to the Black Codes."
+        }
+      ],
+      "keyTakeaway": "Presidential Reconstruction collapsed because Southern white elites overplayed their hand (electing ex-Confederates, enacting coercive 1865–1866 Black Codes, and perpetrating the Memphis and New Orleans massacres) while Andrew Johnson vetoed moderate Republican bills—driving moderate Republicans into an alliance with Radicals to launch Congressional (Military) Reconstruction.",
+      "testTip": "Do NOT confuse 1865–1866 **Black Codes** (Presidential Reconstruction laws restricting labor mobility, vagrancy, and land leasing—overturned by the Civil Rights Act of 1866 & 14th Amendment) with post-1877/1890s **Jim Crow segregation laws** (upheld in Plessy v. Ferguson, 1896)!"
+    },
+    {
+      "id": "q_u5_31",
+      "unit": 5,
+      "topic": "5.10",
+      "topicTitle": "Reconstruction (Presidential vs. Radical & 13th–15th Amendments)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u5_6",
+      "stem": "After overriding President Johnson’s veto to enact the Civil Rights Act of 1866 (invalidating discriminatory Black Codes like the excerpt), why did Congressional Republicans immediately proceed to frame and submit the Fourteenth Amendment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "In the 1873 Slaughterhouse Cases, the Supreme Court narrowly construed the Privileges or Immunities Clause as protecting only national rights such as access to ports and navigable waterways.",
+          "isCorrect": false,
+          "distractorType": "Chronological Inversion (Slaughterhouse Cases Decided in 1873, Five Years AFTER 14th Amendment Ratification)",
+          "explanation": "Incorrect. The Supreme Court decided the Slaughterhouse Cases in 1873, narrowing the already-ratified Fourteenth Amendment’s Privileges or Immunities Clause rather than motivating its drafting in 1866."
+        },
+        {
+          "id": "B",
+          "text": "Ratified in 1870, the Fifteenth Amendment barred race-based voting denials nationwide while leaving states able to devise poll taxes and literacy tests.",
+          "isCorrect": false,
+          "distractorType": "Chronological Inversion (Fifteenth Amendment Proposed in 1869, Ratified in 1870)",
+          "explanation": "Incorrect. Congress drafted the Fifteenth Amendment three years *after* the Fourteenth Amendment (1869–1870) once border and Northern election anxieties underscored the need to protect Black male suffrage nationwide."
+        },
+        {
+          "id": "C",
+          "text": "An ordinary congressional statute risked future Democratic repeal or judicial invalidation under Dred Scott.",
+          "isCorrect": true,
+          "explanation": "Correct. Republicans recognized two vulnerabilities in the Civil Rights Act of 1866: (1) if Democrats regained a simple majority in Congress once Southern states returned, they could repeal a mere statute overnight; and (2) courts citing Taney’s 1857 Dred Scott ruling could strike down statutory Black citizenship unless birthright citizenship, due process, and equal protection were embedded in the Constitution itself."
+        },
+        {
+          "id": "D",
+          "text": "Enacted in March 1867 after ten Southern states rejected the amendment, the Reconstruction Acts divided the South into five military districts and mandated Black male suffrage.",
+          "isCorrect": false,
+          "distractorType": "Reversed Causal Chain (March 1867 Reconstruction Acts Followed Southern Rejection of the 14th Amendment)",
+          "explanation": "Incorrect. Congress passed the Military Reconstruction Acts in March 1867 *because* ten former Confederate states refused to ratify the Fourteenth Amendment in 1866, rather than prior to framing the amendment."
+        }
+      ],
+      "keyTakeaway": "The Fourteenth Amendment (proposed 1866, ratified 1868) constitutionalized the Civil Rights Act of 1866 so no future simple congressional majority could repeal it and permanently overturned Dred Scott by establishing birthright national citizenship, due process, and equal protection of the laws.",
+      "testTip": "Know the exact three-step sequence of 1866–1867: (1) Civil Rights Act of 1866 passed over Johnson’s veto -> (2) 14th Amendment sent to states -> (3) Southern states (except Tennessee) reject the 14th Amendment, prompting the Military Reconstruction Acts of March 1867 requiring ratification + Black male suffrage for readmission."
+    },
+    {
+      "id": "q_u5_32",
+      "unit": 5,
+      "topic": "5.10",
+      "topicTitle": "Reconstruction (Presidential vs. Radical & 13th–15th Amendments)",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Why did longtime abolitionist allies fracture into two rival organizations—the National Woman Suffrage Association (NWSA) and the American Woman Suffrage Association (AWSA)—in 1869 during ratification debates over the Reconstruction Amendments?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The U.S. Supreme Court ruled unanimously in Minor v. Happersett that although Virginia Minor was a U.S. citizen under the Fourteenth Amendment, national citizenship did not automatically confer the right to vote.",
+          "isCorrect": false,
+          "distractorType": "Chronological Inversion (1875 Supreme Court Ruling Tested NWSA’s ‘New Departure’ Strategy)",
+          "explanation": "Incorrect. Minor v. Happersett was decided in 1875—six years *after* the 1869 split—closing off suffragists’ ‘New Departure’ courtroom strategy of trying to vote directly under the Fourteenth Amendment."
+        },
+        {
+          "id": "B",
+          "text": "The Wyoming Territory legislature enacted the nation’s first permanent unrestricted woman suffrage statute in December 1869 to attract female teachers and family settlers to the trans-Mississippi frontier.",
+          "isCorrect": false,
+          "distractorType": "Concurrent Western Milestone Mismatch (Did Not Cause the 1869 Abolitionist-Feminist Schism)",
+          "explanation": "Incorrect. While Wyoming Territory’s pioneering 1869 suffrage law (followed by Utah in 1870) demonstrated state/territorial breakthroughs in the West, it did not cause the bitter Eastern schism between Stanton/Anthony and Douglass/Stone."
+        },
+        {
+          "id": "C",
+          "text": "Delegates at the 1848 Seneca Falls Convention had narrowly approved Elizabeth Cady Stanton’s controversial ninth resolution demanding the elective franchise only after Frederick Douglass spoke forcefully in its defense.",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (1848 Antebellum Alliance Preceding the 1869 Split)",
+          "explanation": "Incorrect. Frederick Douglass’s crucial 1848 endorsement of Stanton’s suffrage resolution at Seneca Falls forged the antebellum abolitionist-feminist alliance that shattered twenty-one years later in 1869."
+        },
+        {
+          "id": "D",
+          "text": "Section 2 of the Fourteenth Amendment introduced the word ‘male’ into the U.S. Constitution for the first time, and the Fifteenth Amendment barred voting discrimination by race without including sex—leading Elizabeth Cady Stanton and Susan B. Anthony to oppose ratification while Lucy Stone and Frederick Douglass prioritized Black male enfranchisement during ‘the Negro’s hour.’",
+          "isCorrect": true,
+          "explanation": "Correct. Feeling betrayed after suspending women’s rights campaigns during the Civil War to collect 400,000 signatures for the Thirteenth Amendment, Stanton and Anthony (NWSA) refused to back the Fifteenth Amendment unless it included women, whereas Douglass and Lucy Stone (AWSA) argued that violent Southern terror made securing Black men’s ballot an urgent matter of life and death while pursuing woman suffrage state-by-state."
+        }
+      ],
+      "keyTakeaway": "The Fourteenth Amendment (which penalized states only for denying *male* suffrage in Section 2) and the Fifteenth Amendment (omitting ‘sex’) split the women’s rights movement in 1869 into the radical NWSA (Stanton & Anthony, opposing the 15th Amendment and demanding a federal woman suffrage amendment) and the moderate AWSA (Lucy Stone & Henry Blackwell, supporting the 15th Amendment and working at the state level) until they reunited as NAWSA in 1890.",
+      "testTip": "This 1869 NWSA vs. AWSA split over the 14th and 15th Amendments is explicitly singled out in the College Board APUSH Course and Exam Description (Topic 5.10)—expect it on both MCQs and LEQs on women’s rights or Reconstruction!"
+    },
+    {
+      "id": "q_u5_33",
+      "unit": 5,
+      "topic": "5.11",
+      "topicTitle": "Failure of Reconstruction, Sharecropping & Compromise of 1877",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u5_5",
+      "stem": "Which of the following historical developments between 1867 and 1875 would a historian most effectively cite as direct evidence supporting the interpretation in Excerpt 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Black Union Leagues, independent churches, public school systems, and two thousand Black officeholders",
+          "isCorrect": true,
+          "explanation": "Correct. Excerpt 1 (reflecting Eric Foner’s revisionist synthesis) highlights Black self-mobilization and biracial democracy—directly evidenced by Union League voter drives, autonomous AME/AMEZ and Baptist churches, Southern Republican legislatures creating the region’s first tax-funded public school systems, and ~2,000 African American officials including U.S. Senators Hiram Revels and Blanche K. Bruce."
+        },
+        {
+          "id": "B",
+          "text": "The Panic of 1873 plunging Northern industry into a six-year depression alongside Grant-era scandals such as the Crédit Mobilier and Whiskey Ring affairs",
+          "isCorrect": false,
+          "distractorType": "Paired-Excerpt Inversion (Supports Excerpt 2’s Focus on Northern Fiscal & Political Retreat)",
+          "explanation": "Incorrect. Economic depression after 1873 and Liberal Republican disgust over corruption scandals explain why Northern voters turned away from Southern enforcement, corroborating Excerpt 2 rather than Excerpt 1."
+        },
+        {
+          "id": "C",
+          "text": "White League and Red Shirt paramilitary rifle clubs carrying out the 1873 Colfax Massacre in Louisiana and seizing polling places under the 1875 Mississippi Plan",
+          "isCorrect": false,
+          "distractorType": "Paired-Excerpt Inversion (Corroborates Excerpt 2’s Account of Paramilitary Overthrow)",
+          "explanation": "Incorrect. Organized Democratic paramilitary terror (the White League in Louisiana and Red Shirts in Mississippi and South Carolina) directly illustrates Excerpt 2’s thesis about how biracial governments were violently toppled."
+        },
+        {
+          "id": "D",
+          "text": "Southern furnishing merchants charging exorbitant interest rates under crop-lien contracts that forced cash-poor tenant families to plant cotton exclusively instead of food crops",
+          "isCorrect": false,
+          "distractorType": "Economic Coercion Mismatch (Illustrates Limits of Free-Labor Autonomy Rather Than Democratic Mobilization)",
+          "explanation": "Incorrect. The debt trap of the crop-lien and sharecropping systems underscores the post-emancipation economic subordination highlighted by critics of free-labor limits, not Excerpt 1’s argument about grassroots democratic agency."
+        }
+      ],
+      "keyTakeaway": "Modern Reconstruction historiography (led by W. E. B. Du Bois and Eric Foner) overturned the racist early-20th-century ‘Dunning School’ myth by demonstrating that biracial Reconstruction governments established the South’s first public school systems, expanded civil rights, and brought ~2,000 Black leaders (including Senators Hiram Revels and Blanche K. Bruce) into office before being overthrown by organized violence.",
+      "testTip": "On paired secondary-source questions (`stim_u5_5`), ALL four options will be historically true facts from the period! Always check *which* historian’s specific causal claim each piece of evidence supports."
+    },
+    {
+      "id": "q_u5_34",
+      "unit": 5,
+      "topic": "5.11",
+      "topicTitle": "Failure of Reconstruction, Sharecropping & Compromise of 1877",
+      "skill": "Claims & Evidence",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u5_5",
+      "stem": "Which combination of developments during the 1870s best corroborates Excerpt 2’s explanation for why Northern Republicans abandoned sustained federal intervention in the South?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Congressional passage of the Enforcement Acts of 1870–1871 and Attorney General Amos Akerman’s federal prosecutions that temporarily dismantled the first Ku Klux Klan in the Carolinas.",
+          "isCorrect": false,
+          "distractorType": "Contradictory Evidence (Represents Peak Federal Enforcement Rather Than Northern Retreat)",
+          "explanation": "Incorrect. Grant and Attorney General Akerman’s vigorous 1871 crackdown on the Ku Klux Klan represents the high-water mark of federal military and judicial intervention, *before* the post-1872 retreat analyzed in Excerpt 2."
+        },
+        {
+          "id": "B",
+          "text": "The establishment of historically Black colleges and universities—including Howard, Fisk, Hampton, Morehouse, and Atlanta University—through partnerships between the Freedmen’s Bureau and Northern missionary associations.",
+          "isCorrect": false,
+          "distractorType": "Topical Mismatch (Enduring Educational Legacy Rather Than Cause of Political Retreat)",
+          "explanation": "Incorrect. The founding of Black colleges and normal schools to train Black teachers and ministers was one of Reconstruction’s most enduring institutional successes, unrelated to Excerpt 2’s thesis on free-labor orthodoxy and waning Northern resolve."
+        },
+        {
+          "id": "C",
+          "text": "The 1872 Liberal Republican revolt against federal ‘bayonet rule’ and taxes, the severe Panic of 1873 and Northern labor unrest, and Democratic capture of the House in 1874 amid unpunished White League terror.",
+          "isCorrect": true,
+          "explanation": "Correct. Excerpt 2 links free-labor ideology, fiscal/labor anxieties, and paramilitary impunity: Liberal Republicans (Horace Greeley, 1872) attacked Southern tax/spending policies and corruption, the Panic of 1873 shifted Northern concern to hard money and industrial strikes, Democrats swept the 1874 midterms, and Grant refused troops for Mississippi in 1875 for fear of losing Ohio."
+        },
+        {
+          "id": "D",
+          "text": "Ratification of the Fifteenth Amendment in 1870 extending constitutional protection against race-based disenfranchisement to Northern and Western states that had previously barred Black men from voting.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Directional Mismatch (1870 Expansion of Rights Rather Than Post-1873 Waning)",
+          "explanation": "Incorrect. Ratification of the Fifteenth Amendment in March 1870 expanded Black male voting rights into the North and West (though tragically prompting some Republicans to declare the slavery/Reconstruction issue ‘settled’)."
+        }
+      ],
+      "keyTakeaway": "Reconstruction ended because of a pincer movement from South and North: organized Southern white supremacist paramilitaries (KKK, White League, Red Shirts) violently suppressed Republican turnout while Northern will collapsed amid Grant-era scandals, the 1872 Liberal Republican split, the Panic of 1873 depression, and Supreme Court retrenchment.",
+      "testTip": "Memorize the turning-point year **1873–1874** in Northern politics: the Panic of 1873 + Colfax Massacre (1873) + Democratic landslide in the 1874 House midterms effectively doomed Reconstruction even before the formal Compromise of 1877!"
+    },
+    {
+      "id": "q_u5_35",
+      "unit": 5,
+      "topic": "5.11",
+      "topicTitle": "Failure of Reconstruction, Sharecropping & Compromise of 1877",
+      "skill": "Continuity & Change",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following developments between 1868 and 1877 directly undermined the economic independence and federal civil-rights protections of emancipated African Americans across the South?<br><br>I. The spread of sharecropping and the crop-lien credit system, which bound landless families in recurring debt to landlords and local furnishing merchants.<br>II. Enactment of the Dawes Severalty Act dividing communal tribal reservations into individual family allotments.<br>III. The Supreme Court’s ruling in Plessy v. Ferguson upholding state racial segregation statutes under the ‘separate but equal’ doctrine.<br>IV. Supreme Court decisions in the Slaughterhouse Cases (1873) and United States v. Cruikshank (1876) narrowly construing the Fourteenth Amendment and restricting federal prosecution of private mob violence.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Period 6 Policy Mismatch (Statement II Is the 1887 Dawes Severalty Act)",
+          "explanation": "Incorrect. Statement II refers to the Dawes Severalty Act of 1887 (Period 6), which targeted Western Native American tribal land tenure ten years after Reconstruction ended."
+        },
+        {
+          "id": "B",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Period 6 Chronological Traps (Includes 1887 Dawes Act & 1896 Plessy Ruling)",
+          "explanation": "Incorrect. Both the Dawes Act of 1887 (II) and Plessy v. Ferguson in 1896 (III) occurred during the Gilded Age in Period 6, whereas sharecropping/crop-lien debt (I) is erroneously omitted."
+        },
+        {
+          "id": "C",
+          "text": "I only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits 1870s Supreme Court Retreat)",
+          "explanation": "Incorrect. Sharecropping and crop-lien debt peonage (I) crippled economic mobility, but the Waite/Chase Court’s decisions in the Slaughterhouse Cases (1873) and U.S. v. Cruikshank (1876) (IV) simultaneously gutted Fourteenth Amendment enforcement during the 1870s."
+        },
+        {
+          "id": "D",
+          "text": "I and IV only",
+          "isCorrect": true,
+          "explanation": "Correct. Between 1868 and 1877, sharecropping (initially preferred by freed families over supervised gang labor) combined with high-interest crop-lien loans to trap farmers in cotton debt (I), while the Slaughterhouse Cases (1873) gutted the Privileges or Immunities Clause and United States v. Cruikshank (1876)—arising from the Colfax Massacre—ruled that the Fourteenth Amendment constrained only state actions, not private white mobs (IV)."
+        }
+      ],
+      "keyTakeaway": "Two structures hollowed out emancipation before 1877: (1) economically, sharecropping + the crop-lien system trapped landless Black (and poor white) farmers in debt peonage; (2) judicially, the Slaughterhouse Cases (1873) and U.S. v. Cruikshank (1876) crippled federal civil-rights enforcement under the Fourteenth Amendment.",
+      "testTip": "Keep the Supreme Court timeline straight: **1873** Slaughterhouse Cases & **1876** U.S. v. Cruikshank (Period 5 Reconstruction judicial retreat) -> **1883** Civil Rights Cases -> **1896** Plessy v. Ferguson (Period 6 Jim Crow ‘separate but equal’)."
+    },
+    {
+      "id": "q_u5_36",
+      "unit": 5,
+      "topic": "5.11",
+      "topicTitle": "Failure of Reconstruction, Sharecropping & Compromise of 1877",
+      "skill": "Continuity & Change",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which political outcome resulted directly from the informal Compromise of 1877 that resolved the disputed 1876 presidential election between Democrat Samuel J. Tilden and Republican Rutherford B. Hayes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The House of Representatives resolved the deadlocked 1824 presidential election in favor of John Quincy Adams after Speaker Henry Clay endorsed Adams in the ‘Corrupt Bargain.’",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (Disputed Election of 1824)",
+          "explanation": "Incorrect. The House decision electing John Quincy Adams over Andrew Jackson (‘Corrupt Bargain’) resolved the four-way deadlock of 1824, whereas the 1876–1877 dispute over 20 contested electoral votes (FL, LA, SC, OR) was settled by an 8–7 bipartisan Electoral Commission and backroom assurances."
+        },
+        {
+          "id": "B",
+          "text": "Hayes took office as federal troops vacated the last Republican statehouses, consolidating ‘Redeemer’ rule.",
+          "isCorrect": true,
+          "explanation": "Correct. In exchange for Southern Democrats declining to filibuster the Electoral Commission’s 8–7 award of all 20 disputed electoral votes to Hayes (plus pledges of Southern patronage and federal internal-improvement aid), Hayes ordered remaining federal soldiers back to their barracks away from statehouses in Columbia, South Carolina, and New Orleans, Louisiana—completing white Democratic ‘Redemption’ across the South."
+        },
+        {
+          "id": "C",
+          "text": "Congress enacted the 1883 Pendleton Civil Service Reform Act after President James A. Garfield’s assassination to replace partisan spoils with merit examinations.",
+          "isCorrect": false,
+          "distractorType": "Chronological Misattribution (1883 Gilded Age Reform After Garfield’s Assassination)",
+          "explanation": "Incorrect. Congress passed the Pendleton Act in 1883 after a disappointed office-seeker assassinated President James A. Garfield, six years after the Compromise of 1877."
+        },
+        {
+          "id": "D",
+          "text": "Thousands of African American ‘Exodusters’ led by Benjamin ‘Pap’ Singleton migrated from the Deep South to Kansas homesteads in 1879 to escape Redeemer rule and debt.",
+          "isCorrect": false,
+          "distractorType": "Downstream Consequence Mismatch (1879 Grassroots Black Migration Following Redemption)",
+          "explanation": "Incorrect. The 1879 ‘Exoduster’ migration of Southern Black families to Kansas was a grassroots response to the violent consolidation of Redeemer rule and sharecropping debt, rather than the 1877 political bargain itself."
+        }
+      ],
+      "keyTakeaway": "The Compromise of 1877 settled the deadlocked 1876 election (185–184 for Republican Rutherford B. Hayes) at the expense of Southern Black citizens: withdrawing federal military protection from the last biracial Republican state governments in South Carolina and Louisiana and ushering in decades of ‘Redeemer’ one-party rule.",
+      "testTip": "Note a subtle nuance on the Compromise of 1877: Hayes did not withdraw *all* U.S. soldiers from the South, nor did Black voting vanish overnight in every district in 1877—rather, troops stopped protecting Republican statehouses, allowing Redeemer Democrats to consolidate control and later impose systematic disenfranchisement (poll taxes, literacy tests) in the 1890s."
+    },
+    {
+      "id": "q_u6_01",
+      "unit": 6,
+      "topic": "6.2",
+      "topicTitle": "Westward Expansion: Economic Development & Railroads",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following most accurately contrasts how federal legislation promoted trans-Mississippi railroad construction with how agricultural settlement actually unfolded under the Homestead Act between 1862 and 1890?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Congress granted vast checkerboard public lands and construction loans directly to private rail corporations, whereas most western farmers ultimately purchased parcels near rail lines from speculators or railroads because 160-acre unirrigated homesteads proved poorly suited to the arid Great Plains.",
+          "isCorrect": true,
+          "explanation": "Correct. Under the Pacific Railway Acts (1862, 1864), Washington subsidized private corporations like the Union Pacific and Central Pacific with roughly 175 million acres in total federal/state land grants plus generous per-mile bond loans. Meanwhile, although the Homestead Act of 1862 promised 160 free acres after five years' cultivation, 160 unirrigated acres west of the 100th meridian were often too dry and isolated for a family farm, while railroads and speculators engrossed the prime land closest to transportation—forcing a majority of western settlers to purchase their farms rather than homestead them."
+        },
+        {
+          "id": "B",
+          "text": "Federal engineers financed and constructed massive multipurpose hydroelectric dams and irrigation canals across arid western river basins under the Newlands Reclamation Act, turning dry desert valleys into federally subsidized smallholdings.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 7 — Newlands Reclamation Act of 1902)",
+          "explanation": "Incorrect. Large-scale federal irrigation dams and western water projects began in Period 7 under President Theodore Roosevelt's Newlands Reclamation Act of 1902, not during the initial 1862–1890 railroad and Homestead era."
+        },
+        {
+          "id": "C",
+          "text": "Presidential vetoes blocked congressional appropriations for internal improvements wholly within a single state while Treasury directives required gold or silver specie for all western public land purchases.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 4 — Maysville Road Veto 1830 & Specie Circular 1836)",
+          "explanation": "Incorrect. This describes Andrew Jackson's 1830 Maysville Road veto and 1836 Specie Circular during Period 4, whereas Civil War and Gilded Age Republican Congresses aggressively subsidized western railroads and distributed public domain land."
+        },
+        {
+          "id": "D",
+          "text": "Washington nationalized transcontinental rail networks under the United States Railroad Administration to standardize union wages and coordinate priority grain shipments to Atlantic ports.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 7 — WWI US Railroad Administration, 1917–1920)",
+          "explanation": "Incorrect. Federal nationalization of the railroads under the United States Railroad Administration occurred temporarily during World War I (1917–1920) under Woodrow Wilson, whereas Gilded Age railroads remained privately owned corporations."
+        }
+      ],
+      "keyTakeaway": "While Republican Civil War legislation promoted both corporate railroads (Pacific Railway Acts) and yeoman farmers (Homestead Act of 1862), railroad corporations and speculators secured the best land near transit lines while 160-acre free plots proved inadequate on the semi-arid Great Plains.",
+      "testTip": "Reject laissez-faire myths about Gilded Age westward expansion: the federal government massively subsidized private corporate infrastructure (175+ million acres to railroads, protective tariffs, military removal of Indigenous nations) even while rejecting aid to impoverished workers or farmers."
+    },
+    {
+      "id": "q_u6_02",
+      "unit": 6,
+      "topic": "6.2",
+      "topicTitle": "Westward Expansion: Economic Development & Railroads",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Between 1866 and the mid-1880s, Texas cattlemen drove millions of longhorns northward across unfenced public grasslands to Kansas railheads such as Abilene and Dodge City. Which combination of developments most directly ended this open-range 'Long Drive' cattle frontier by 1890?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Congressional exposure of the Crédit Mobilier construction company scandal in 1872, in which Union Pacific executives distributed discounted shares to influential lawmakers to block federal audits of inflated rail-building contracts",
+          "isCorrect": false,
+          "distractorType": "True Period 6 Scandal / Irrelevant Causal Mechanism",
+          "explanation": "Incorrect. Although the 1872 Crédit Mobilier scandal was a major Gilded Age corruption exposé involving Union Pacific insiders and congressmen, it tarnished Republican politicians rather than halting open-range cattle drives on the Great Plains."
+        },
+        {
+          "id": "B",
+          "text": "Widespread stringing of Joseph Glidden's barbed-wire fencing across prairie trails, railroad branch lines reaching into Texas, severe pasture overgrazing, and the catastrophic blizzards of 1886–1887",
+          "isCorrect": true,
+          "explanation": "Correct. The open-range cattle boom collapsed in the mid-to-late 1880s due to four converging forces: homesteaders and corporate ranchers stringing Joseph Glidden's cheap barbed wire (patented 1874) across water sources and trails, railroad spurs reaching directly into Texas (eliminating the need to walk herds to Kansas), ecological overstocking that stripped prairie grasses and depressed beef prices, and the catastrophic 'Big Die-Up' blizzards and drought of 1885–1887."
+        },
+        {
+          "id": "C",
+          "text": "Passage of the Timber and Stone Act of 1878, under which corporate lumber and mining syndicates hired 'dummy' entrymen to purchase millions of acres of non-arable Pacific Northwest forestlands at $2.50 per acre",
+          "isCorrect": false,
+          "distractorType": "True Period 6 Land Law / Geographic Misattribution",
+          "explanation": "Incorrect. The Timber and Stone Act of 1878 applied to forested and mineral lands in California, Oregon, Nevada, and Washington Territory—enabling corporate timber consolidation in the Far West—not Great Plains cattle drives."
+        },
+        {
+          "id": "D",
+          "text": "Enactment of the Morrill Land-Grant College Act of 1862, which transferred federal public-domain scrip to state governments to endow public agricultural and mechanical universities across the North and Midwest",
+          "isCorrect": false,
+          "distractorType": "True Civil War/Period 6 Statute / Indirect Factor",
+          "explanation": "Incorrect. While the 1862 Morrill Act created land-grant universities that advanced dry-farming agronomy over the long run, it accompanied the start of the cattle boom rather than directly terminating the open-range Long Drive in the late 1880s."
+        }
+      ],
+      "keyTakeaway": "Technological innovation (barbed wire and railroad branch lines), ecological strain (overgrazing), and extreme climate shocks (the 1886–1887 blizzards) transformed Plains ranching from open-range cattle drives into fenced, capital-intensive corporate ranching.",
+      "testTip": "APUSH frequently tests environmental and technological causation on the Great Plains: pair barbed wire (Joseph Glidden), steel plows (John Deere), deep-well windmills, and dry farming with the closing of the open range."
+    },
+    {
+      "id": "q_u6_03",
+      "unit": 6,
+      "topic": "6.2",
+      "topicTitle": "Westward Expansion: Economic Development & Railroads",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following accurately describe federal or state railroad policies and Supreme Court jurisprudence between 1862 and 1887?\n\nI. Under the Pacific Railway Acts, Congress granted alternating sections of public land and thirty-year federal bonds per mile of track laid to the Union Pacific and Central Pacific corporations.\nII. In Munn v. Illinois (1877), the Supreme Court upheld state 'Granger laws' regulating maximum storage and freight charges on the principle that grain elevators and railroads were private property 'affected with a public interest.'\nIII. In Wabash, St. Louis & Pacific Railway Co. v. Illinois (1886), the Supreme Court invalidated state regulation of rail traffic crossing state borders under the Commerce Clause, spurring Congress to pass the Interstate Commerce Act of 1887.\nIV. Congress enacted the Hepburn Act empowering the Interstate Commerce Commission to unilaterally prescribe binding maximum railroad rates and inspect corporate financial ledgers without awaiting a federal court order.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits Statement III — Wabash 1886 & ICA 1887)",
+          "explanation": "Incorrect. While Statements I and II are accurate, Statement III also occurred within the 1862–1887 window: the Supreme Court's 1886 Wabash decision struck down state regulation of interstate rail rates and directly catalyzed the Interstate Commerce Act of February 1887."
+        },
+        {
+          "id": "B",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits Statement I — Pacific Railway Acts 1862/1864)",
+          "explanation": "Incorrect. Statement I accurately describes the Pacific Railway Acts of 1862 and 1864, which provided federal land grants and per-mile construction bonds to build the first transcontinental railroad completed at Promontory Summit in 1869."
+        },
+        {
+          "id": "C",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Includes 1906 Progressive Era Hepburn Act)",
+          "explanation": "Incorrect. Statement IV describes the Hepburn Act of 1906 enacted during Theodore Roosevelt's Progressive Era presidency (Period 7). By contrast, the original 1887 Interstate Commerce Act lacked direct rate-fixing power and required the ICC to sue railroads in hostile federal courts."
+        },
+        {
+          "id": "D",
+          "text": "I, II, and III only",
+          "isCorrect": true,
+          "explanation": "Correct. Statements I, II, and III trace the exact arc of railroad promotion and regulation from 1862 to 1887: (I) the Pacific Railway Acts of 1862–1864 subsidized transcontinental lines; (II) Munn v. Illinois (1877) initially upheld Midwestern Granger laws regulating grain elevators and intrastate rates; and (III) Wabash v. Illinois (1886) barred states from regulating interstate rail shipments, prompting Congress to pass the Interstate Commerce Act of 1887 creating the ICC (America's first federal regulatory agency). Statement IV describes the 1906 Hepburn Act (Period 7), which finally gave the toothless Gilded Age ICC real rate-setting authority."
+        }
+      ],
+      "keyTakeaway": "Know the three-step Gilded Age railroad regulation sequence: Munn v. Illinois (1877, upholds state Granger regulation) -> Wabash v. Illinois (1886, strikes down state regulation of interstate rail lines) -> Interstate Commerce Act (1887, creates the ICC, though initially weak until the 1906 Hepburn Act).",
+      "testTip": "Do not confuse the 1887 Interstate Commerce Act (symbolic precedent: banned pools, rebates, and short-haul/long-haul gouging, but lacked teeth in federal court) with the 1906 Hepburn Act under Theodore Roosevelt (gave the ICC real power to set maximum rates)."
+    },
+    {
+      "id": "q_u6_04",
+      "unit": 6,
+      "topic": "6.2",
+      "topicTitle": "Westward Expansion: Economic Development & Railroads",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "In 1893, historian Frederick Jackson Turner delivered his influential address 'The Significance of the Frontier in American History' after the Superintendent of the 1890 Census declared that a contiguous frontier line of settlement no longer existed. How did Turner's 'Frontier Thesis' intersect with broader American political and strategic debates during the 1890s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It galvanized preservationists led by John Muir and the Sierra Club to campaign against damming Yosemite's Hetch Hetchy Valley to supply municipal water for San Francisco.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 7 — Hetch Hetchy Controversy, 1908–1913)",
+          "explanation": "Incorrect. Although John Muir founded the Sierra Club in 1892, the national battle between Muir's preservationists and Gifford Pinchot's utilitarian conservationists over damming Hetch Hetchy Valley occurred in Period 7 (1908–1913) and did not stem from Turner's democratic-safety-valve thesis."
+        },
+        {
+          "id": "B",
+          "text": "It triggered the collapse of the Second Party System as Northern Free-Soilers mobilized to prevent Southern slaveholders from extending plantation agriculture into Kansas and Nebraska.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 5 — Kansas-Nebraska Act of 1854)",
+          "explanation": "Incorrect. The collapse of the Second Party System over the Kansas-Nebraska Act occurred nearly forty years earlier in 1854 (Period 5), whereas Turner presented his Frontier Thesis at the 1893 World's Columbian Exposition in Chicago."
+        },
+        {
+          "id": "C",
+          "text": "It reinforced elite arguments that the disappearance of 'free' continental land threatened social stability and required overseas commercial markets and naval expansion across the Pacific and Caribbean.",
+          "isCorrect": true,
+          "explanation": "Correct. Turner argued that three centuries of westward expansion into 'free land' had acted as a social 'safety valve' nurturing American individualism, democracy, and egalitarianism. Amid the severe Depression of 1893 and violent labor unrest, expansionists such as Theodore Roosevelt, Henry Cabot Lodge, Brooks Adams, and Alfred Thayer Mahan drew on anxieties over the 'closed' continental frontier to argue that industrial America now needed overseas markets, coaling stations, and sea power to avert domestic stagnation and class conflict."
+        },
+        {
+          "id": "D",
+          "text": "It persuaded Congress to establish the federal Resettlement Administration to buy out and relocate bankrupt Great Plains tenant farmers off eroded, wind-scoured grasslands onto planned cooperative communities.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 7 — New Deal Dust Bowl Policy, 1935)",
+          "explanation": "Incorrect. The Resettlement Administration (later the Farm Security Administration) was a 1935 New Deal agency created by Franklin D. Roosevelt in response to the Great Depression and the 1930s Dust Bowl."
+        }
+      ],
+      "keyTakeaway": "Frederick Jackson Turner's 1893 Frontier Thesis both romanticized westward settlement (erasing Indigenous presence while crediting the frontier for American democracy) and fed 1890s imperialist arguments (Unit 7.2) that overseas markets and empire must replace the vanished continental 'safety valve.'",
+      "testTip": "Notice how 1890–1898 serves as the hinge between Period 6 and Period 7: the 1890 Census ('closing' of the frontier) + Wounded Knee (1890) + Panic of 1893 + Turner's Frontier Thesis (1893) directly bridge continental Manifest Destiny to 1898 overseas imperialism."
+    },
+    {
+      "id": "q_u6_05",
+      "unit": 6,
+      "topic": "6.3",
+      "topicTitle": "Westward Expansion: Native American Resistance & Dawes Act",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following accurately identifies both the immediate catalyst for the Great Sioux War culminating at the Little Bighorn in 1876 and the nature of the Lakota movement violently suppressed by the U.S. Seventh Cavalry at Wounded Knee in December 1890?",
+      "options": [
+        {
+          "id": "A",
+          "text": "White settlers' discovery of gold on Cherokee lands in northern Georgia triggered military removal despite Supreme Court protection, whereas Wounded Knee suppressed an armed Pan-Indian alliance organized with British fur traders in Canada.",
+          "isCorrect": false,
+          "distractorType": "Chronological Confusion (Period 4 Cherokee Removal & Period 4 Tecumseh)",
+          "explanation": "Incorrect. Georgia's gold rush and defiance of Worcester v. Georgia led to the Cherokee Trail of Tears in the 1830s, and British-backed Pan-Indian confederacies reflect Tecumseh's movement around the War of 1812—neither describes Lakota conflicts in 1876 and 1890."
+        },
+        {
+          "id": "B",
+          "text": "Prospectors' invasion of the sacred Black Hills in violation of the 1868 Fort Laramie Treaty sparked Lakota and Cheyenne armed resistance in 1876, whereas reservation hunger and bison loss fueled Wovoka's spiritual Ghost Dance before the 1890 Wounded Knee massacre.",
+          "isCorrect": true,
+          "explanation": "Correct. Under the Second Treaty of Fort Laramie (1868), the federal government guaranteed the Great Sioux Reservation—including the sacred Black Hills (Paha Sapa)—to the Lakota in perpetuity. After George Armstrong Custer's 1874 expedition confirmed gold in the Black Hills and prospectors flooded in, Lakota and Cheyenne warriors annihilated Custer's detachment at the Little Bighorn (June 1876) before relentless U.S. Army winter campaigns forced their surrender. Fourteen years later, amid ration cuts, drought, and the breakup of the Great Sioux Reservation, desperate Lakota embraced Wovoka's millenarian Ghost Dance promising the return of the buffalo and ancestors—prompting U.S. troops to massacre roughly 250–300 Lakota men, women, and children at Wounded Knee Creek."
+        },
+        {
+          "id": "C",
+          "text": "Colorado territorial militia under Colonel John Chivington massacred peaceful Cheyenne and Arapaho villagers flying the United States flag at Sand Creek, whereas Wounded Knee ended Chief Joseph's 1,170-mile Nez Perce retreat toward the Canadian border.",
+          "isCorrect": false,
+          "distractorType": "Event Conflation (Sand Creek 1864 & Nez Perce War 1877)",
+          "explanation": "Incorrect. Both events mentioned are real Western Indian Wars episodes—Chivington's Sand Creek Massacre in Colorado occurred in November 1864, and Chief Joseph's Nez Perce retreat ended at Bear Paw Mountain, Montana, in October 1877—but neither explains Little Bighorn (1876) or Wounded Knee (1890)."
+        },
+        {
+          "id": "D",
+          "text": "Federal enforcement of the Wheeler-Howard Indian Reorganization Act provoked armed uprisings among traditionalist Lakota elders, whereas Wounded Knee resulted from Apache guerrilla raids led by Geronimo across the Arizona-Mexico borderlands.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Regional Misattribution (1934 IRA & 1886 Geronimo)",
+          "explanation": "Incorrect. The Wheeler-Howard Act (1934) was a New Deal reform reversing allotment, and Geronimo's Chiricahua Apache resistance in the desert Southwest ended with his surrender in 1886, four years before the Lakota tragedy at Wounded Knee in South Dakota."
+        }
+      ],
+      "keyTakeaway": "The Lakota conflicts bookend post-Civil War Plains warfare: treaty violations after the 1874 Black Hills gold discovery sparked Little Bighorn (1876), while bison extermination, reservation breakup, and military panic over the Ghost Dance culminated in the Wounded Knee Massacre (1890).",
+      "testTip": "Keep the key Western Indigenous conflicts distinct by region and date: Sand Creek (1864, Cheyenne/Arapaho in CO), Little Bighorn (1876, Lakota/Cheyenne in MT over Black Hills gold), Chief Joseph/Nez Perce (1877, OR/ID/MT), Geronimo/Apache (surrendered 1886, AZ/NM), and Ghost Dance/Wounded Knee (1890, Lakota in SD)."
+    },
+    {
+      "id": "q_u6_06",
+      "unit": 6,
+      "topic": "6.3",
+      "topicTitle": "Westward Expansion: Native American Resistance & Dawes Act",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_1",
+      "stem": "Why did Eastern Protestant humanitarian reformers—who gathered annually at the Lake Mohonk Conference as self-styled 'Friends of the Indian' and publicized broken treaties in works like Helen Hunt Jackson's A Century of Dishonor (1881)—enthusiastically join western land speculators in supporting the 1887 statute excerpted above?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reformers believed that dividing communal reservations into private family farms—paired with federal boarding schools like Carlisle—was the only humane way to assimilate Native peoples as individualistic citizens and avert their physical extinction.",
+          "isCorrect": true,
+          "explanation": "Correct. Although Helen Hunt Jackson's A Century of Dishonor (1881) exposed federal treaty-breaking, mainstream 1880s white reformers viewed Indigenous communal landholding and tribal culture as 'savagery' doomed to vanish before industrial civilization. Guided by Richard Henry Pratt's motto ('Kill the Indian in him, and save the man'), reformers backed the Dawes Severalty Act of 1887 believing that private 160-acre property ownership, Christian nuclear-family farming, and English-only vocational boarding schools would rapidly turn Native people into self-reliant American yeomen—inadvertently aligning with western railroads and speculators eager to buy 'surplus' reservation lands."
+        },
+        {
+          "id": "B",
+          "text": "Congress had already enacted the Snyder Indian Citizenship Act granting unconditional birthright U.S. citizenship to all Native Americans while preserving communal tribal jurisdiction over reservation mineral and timber leases.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 7 — Indian Citizenship Act of 1924)",
+          "explanation": "Incorrect. Universal statutory U.S. citizenship for Native Americans without requiring severing tribal ties was not enacted until the Snyder Indian Citizenship Act of 1924 (following Native military service in World War I); as shown in the 1887 statute, citizenship under the Dawes Act was tied to individual allotment and adopting 'the habits of civilized life' apart from the tribe."
+        },
+        {
+          "id": "C",
+          "text": "Federal peace commissioners at Medicine Lodge and Fort Laramie had recently persuaded Congress to create two permanent, self-governing Indigenous buffer states in Indian Territory and the Dakotas closed to all white railroad construction and settlement.",
+          "isCorrect": false,
+          "distractorType": "Earlier Policy Superseded (1867–1868 Reservation Concentration Policy)",
+          "explanation": "Incorrect. The 1867 Indian Peace Commission treaties at Medicine Lodge and Fort Laramie concentrated Plains tribes onto two large reservations *away* from transcontinental rail corridors rather than blocking railroads, and the 1887 Dawes Act was specifically designed to *dismantle* those communal reservations."
+        },
+        {
+          "id": "D",
+          "text": "The Indian Appropriations Act of 1871 had reaffirmed the sovereign treaty-making status of Indigenous nations under Chief Justice John Marshall's 'domestic dependent nations' doctrine, requiring tribal referenda before Congress could legislate.",
+          "isCorrect": false,
+          "distractorType": "Statutory Inversion (1871 Indian Appropriations Act Ended Treaties)",
+          "explanation": "Incorrect. In reality, a rider to the Indian Appropriations Act of March 1871 *terminated* federal recognition of Native tribes as independent nations with whom the United States contracted treaties, subjecting Native peoples to unilateral congressional statutes like the 1887 Dawes Act."
+        }
+      ],
+      "keyTakeaway": "The Dawes Severalty Act of 1887 united sincere but ethnocentric Eastern assimilationist reformers (who wanted to 'civilize' Native people through private property and boarding schools) with western land-grabbers (who coveted 'surplus' reservation acreage).",
+      "testTip": "Do not mistake Helen Hunt Jackson or 1880s 'Friends of the Indian' for modern cultural pluralists: in the 1880s, 'humanitarian' Indian reform meant forced cultural assimilation and private property allotment, not preserving tribal sovereignty (which came later with the 1934 Indian Reorganization Act)."
+    },
+    {
+      "id": "q_u6_07",
+      "unit": 6,
+      "topic": "6.3",
+      "topicTitle": "Westward Expansion: Native American Resistance & Dawes Act",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_1",
+      "stem": "Between the enactment of the statute excerpted above in 1887 and its partial repeal in 1934, what was the most direct demographic and economic consequence of its allotment and 'surplus' land provisions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chief Joseph led non-treaty Nez Perce bands on a 1,170-mile fighting retreat across Idaho and Montana toward Canada before surrendering to federal forces.",
+          "isCorrect": false,
+          "distractorType": "Chronological Inversion (Nez Perce War Occurred in 1877)",
+          "explanation": "Incorrect. Chief Joseph's Nez Perce War occurred in 1877—ten years *before* the Dawes Severalty Act of 1887—triggered by federal efforts to force Wallowa Valley bands onto a shrunken Idaho reservation."
+        },
+        {
+          "id": "B",
+          "text": "Following the Supreme Court's ruling in Ex parte Crow Dog (1883), Congress enacted the Major Crimes Act subjecting reservation felonies to federal courts rather than tribal law.",
+          "isCorrect": false,
+          "distractorType": "Earlier Statute (Major Crimes Act of 1885 — Criminal Jurisdiction)",
+          "explanation": "Incorrect. Ex parte Crow Dog (1883) and the Major Crimes Act (1885) preceded the 1887 Dawes Act and stripped tribes of criminal jurisdiction over seven major felonies, rather than addressing land allotment and surplus sales."
+        },
+        {
+          "id": "C",
+          "text": "Indigenous landholdings fell from 138 million to 48 million acres as unallotted 'surplus' tracts and tax-foreclosed plots passed to white buyers.",
+          "isCorrect": true,
+          "explanation": "Correct. Under the Dawes Act (and subsequent amendments like the 1898 Curtis Act and 1906 Burke Act), Native American landholdings plunged by nearly two-thirds—from roughly 138 million acres in 1887 to 48 million acres (much of it arid desert) by 1934—as the Interior Department sold tens of millions of 'surplus' reservation acres to non-Indigenous homesteaders, ranchers, and corporations, while many individual allottees lost their fee-simple plots to tax foreclosures and fraud."
+        },
+        {
+          "id": "D",
+          "text": "Commercial hide hunters encouraged by U.S. Army commanders slaughtered the Great Plains bison herds from fifteen million animals down to fewer than a thousand survivors.",
+          "isCorrect": false,
+          "distractorType": "Chronological Inversion (Bison Extermination Peaked in 1870s–1883)",
+          "explanation": "Incorrect. The commercial slaughter of the southern and northern Plains buffalo herds occurred primarily between 1871 and 1883—*prior* to the 1887 Dawes Act—destroying the material foundation of nomadic Plains life and forcing tribes onto reservations."
+        }
+      ],
+      "keyTakeaway": "Far from creating prosperous Native yeoman farms, the Dawes Act of 1887 functioned as a massive engine of dispossession, stripping Indigenous peoples of roughly 90 million acres (two-thirds of their 1887 land base) by 1934.",
+      "testTip": "Remember the mechanism behind that 90-million-acre loss: (1) after assigning 160/80-acre plots, the government sold 'surplus' reservation land (e.g., the 1889 Oklahoma Land Rush), and (2) once the 25-year federal trust ended (shortened by the 1906 Burke Act), impoverished allottees lost plots to state property taxes and speculators."
+    },
+    {
+      "id": "q_u6_08",
+      "unit": 6,
+      "topic": "6.3",
+      "topicTitle": "Westward Expansion: Native American Resistance & Dawes Act",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_1",
+      "stem": "Which twentieth-century federal measure most directly repudiated both the individual land-allotment mechanism and the forced-assimilation philosophy established by the 1887 statute in the excerpt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "House Concurrent Resolution 108 of 1953, which initiated federal 'termination' of tribal treaty recognition alongside Bureau of Indian Affairs relocation of Native workers to industrial cities",
+          "isCorrect": false,
+          "distractorType": "Opposite Policy Direction (Period 8 Termination Revived Assimilation)",
+          "explanation": "Incorrect. Rather than repudiating assimilation, Eisenhower-era 'termination' and urban relocation in 1953 revived the assimilationist impulse by ending federal trust recognition for targeted tribes like the Menominee and Klamath."
+        },
+        {
+          "id": "B",
+          "text": "The Burke Act of 1906, which empowered the Secretary of the Interior to issue immediate fee-simple land titles to 'competent' Native allottees prior to the expiration of the twenty-five-year trust period",
+          "isCorrect": false,
+          "distractorType": "Intensification of Allotment (Accelerated Native Land Loss)",
+          "explanation": "Incorrect. The Burke Act of 1906 accelerated Dawes Act land loss rather than reversing it: by prematurely removing federal trust protection for 'competent' allottees, it subjected Native parcels to state taxation and rapid sale to white buyers."
+        },
+        {
+          "id": "C",
+          "text": "The Curtis Act of 1898, which dissolved tribal courts and governments in Indian Territory and extended mandatory individual land allotment to the Cherokees, Choctaws, Creeks, Chickasaws, and Seminoles",
+          "isCorrect": false,
+          "distractorType": "Expansion of Allotment (Extended Dawes Act to Five Civilized Tribes)",
+          "explanation": "Incorrect. The Five Civilized Tribes in Indian Territory had originally been exempted from the 1887 Dawes Act; the Curtis Act of 1898 *extended* forced allotment and abolished their tribal governments to pave the way for Oklahoma statehood in 1907."
+        },
+        {
+          "id": "D",
+          "text": "The Indian Reorganization Act (Wheeler-Howard Act) of 1934, which halted land allotment, returned unsold 'surplus' lands to tribal ownership, and encouraged tribal constitutions and cultural renewal",
+          "isCorrect": true,
+          "explanation": "Correct. Spearheaded by Commissioner of Indian Affairs John Collier during Franklin D. Roosevelt's New Deal (following the 1928 Meriam Report's devastating critique of allotment and boarding schools), the Indian Reorganization Act of 1934 ('Indian New Deal') formally ended Dawes Act severalty allotments, restored remaining unsold surplus lands to communal tribal holdings, provided federal credit for tribal economic development, and promoted tribal self-government and cultural pluralism."
+        }
+      ],
+      "keyTakeaway": "Federal Indigenous policy swung like a pendulum across APUSH periods: Removal (1830s) -> Reservation Concentration (1850s–1870s) -> Forced Assimilation & Allotment under the Dawes Act (1887–1934) -> Cultural Pluralism & Tribal Self-Rule under the Indian Reorganization Act (1934) -> Termination (1953) -> Self-Determination (1970s).",
+      "testTip": "On Continuity and Change questions, pair the 1887 Dawes Severalty Act directly with its 1934 New Deal reversal—the Indian Reorganization Act (Wheeler-Howard Act)."
+    },
+    {
+      "id": "q_u6_09",
+      "unit": 6,
+      "topic": "6.4",
+      "topicTitle": "The 'New South' & Jim Crow Segregation",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following legal or political developments actually took place between 1877 and 1898 as Southern 'Redeemer' and Bourbon Democratic governments consolidated the Jim Crow order?\n\nI. In the Civil Rights Cases (1883), the Supreme Court invalidated the public-accommodations provisions of the Civil Rights Act of 1875 by holding that the Fourteenth Amendment barred only state-sponsored discrimination, not racial exclusion by private businesses.\nII. W. E. B. Du Bois and William Monroe Trotter convened the Niagara Movement and co-founded the National Association for the Advancement of Colored People (NAACP) to mount systematic federal lawsuits against segregation.\nIII. Beginning with Mississippi's 1890 constitutional convention, Southern states circumvented the Fifteenth Amendment using poll taxes and subjective literacy 'understanding' clauses, a framework upheld by the Supreme Court in Williams v. Mississippi (1898).\nIV. The Supreme Court issued Guinn v. United States invalidating state grandfather clauses under the Fifteenth Amendment and Buchanan v. Warley striking down municipal residential segregation ordinances.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Includes 1905 Niagara Movement & 1909 NAACP)",
+          "explanation": "Incorrect. While Statement I occurred in 1883, Statement II occurred in Period 7: the Niagara Movement met in 1905 and the NAACP was founded in 1909 following the 1908 Springfield, Illinois race riot."
+        },
+        {
+          "id": "B",
+          "text": "I and III only",
+          "isCorrect": true,
+          "explanation": "Correct. Statements I and III both occurred within the 1877–1898 Period 6 window and laid the constitutional cornerstones of Jim Crow alongside Plessy v. Ferguson (1896): in the Civil Rights Cases (1883), an 8–1 Supreme Court struck down the 1875 Civil Rights Act's ban on discrimination in inns, theaters, and trains by distinguishing 'state action' from 'private' discrimination; and in 1890, the 'Mississippi Plan' pioneered facially race-neutral poll taxes and arbitrary constitutional 'understanding' tests to gut Black voter registration, which the Supreme Court upheld unanimously in Williams v. Mississippi (1898). Statements II (1905/1909) and IV (1915/1917) are real NAACP-era events from Period 7."
+        },
+        {
+          "id": "C",
+          "text": "I, II, and III only",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Includes Period 7 Founding of Niagara Movement/NAACP)",
+          "explanation": "Incorrect. Although Statements I (1883) and III (1890–1898) belong to Period 6, the Niagara Movement (1905) and the founding of the NAACP (1909) in Statement II occurred during the early twentieth century (Period 7)."
+        },
+        {
+          "id": "D",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Includes 1905–1917 Progressive Era Civil Rights Milestones)",
+          "explanation": "Incorrect. Statement IV describes early NAACP Supreme Court victories during Woodrow Wilson's presidency in Period 7—Guinn v. United States (1915) and Buchanan v. Warley (1917)—while omitting the pivotal 1883 Civil Rights Cases (Statement I)."
+        }
+      ],
+      "keyTakeaway": "Between 1883 and 1898, an accommodating Supreme Court dismantled Reconstruction civil rights protections through three landmark rulings: the Civil Rights Cases (1883, allowing private discrimination), Plessy v. Ferguson (1896, upholding state 'separate but equal' segregation), and Williams v. Mississippi (1898, upholding poll taxes and literacy tests).",
+      "testTip": "Pay strict attention to date boundaries on APUSH MCQs: Period 6 ends in 1898 (Plessy 1896, Williams v. Mississippi 1898, Wilmington Coup 1898), whereas the Niagara Movement (1905), NAACP (1909), and Guinn v. United States (1915) belong to Period 7."
+    },
+    {
+      "id": "q_u6_10",
+      "unit": 6,
+      "topic": "6.4",
+      "topicTitle": "The 'New South' & Jim Crow Segregation",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_3",
+      "stem": "The contrasting philosophies articulated in Excerpt 1 (1895) and Excerpt 2 (1903) were most directly institutionalized through which of the following pairs of organizations or initiatives?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Benjamin 'Pap' Singleton's 1879 Exoduster homesteading migration of formerly enslaved families to Kansas, contrasted with Marcus Garvey's Universal Negro Improvement Association promoting Black-owned steamship lines and Pan-African separatism in the 1920s",
+          "isCorrect": false,
+          "distractorType": "Movement Misattribution (Exodusters & Garveyite Black Nationalism)",
+          "explanation": "Incorrect. Far from urging Black Southerners to emigrate to Kansas, Excerpt 1 explicitly urged African Americans to stay in the South ('Cast down your bucket where you are'); meanwhile, Excerpt 2 demanded full civic integration and voting rights within the United States rather than Marcus Garvey's 1920s Pan-African separatism."
+        },
+        {
+          "id": "B",
+          "text": "The Colored Farmers' National Alliance's 1891 cotton-pickers' strike across the Mississippi Delta, contrasted with A. Philip Randolph's Brotherhood of Sleeping Car Porters threatening a March on Washington against defense-plant discrimination in 1941",
+          "isCorrect": false,
+          "distractorType": "Movement Misattribution (Agrarian Populism & WWII Labor Militancy)",
+          "explanation": "Incorrect. Booker T. Washington (Excerpt 1) distrusted labor unions and strikes while cultivating alliances with white industrial employers, and W. E. B. Du Bois's 1903 essay (Excerpt 2) launched early-twentieth-century civil rights organizations forty years before Randolph's 1941 March on Washington Movement."
+        },
+        {
+          "id": "C",
+          "text": "The Tuskegee Institute's program of agricultural and vocational training backed by Northern philanthropists, contrasted with the Niagara Movement (1905) and the NAACP (1909), which pursued litigation and agitation for voting rights, civil equality, and higher education",
+          "isCorrect": true,
+          "explanation": "Correct. Excerpt 1 is Booker T. Washington's 1895 'Atlanta Compromise' address, reflecting the model of Tuskegee Normal and Industrial Institute in Alabama (founded 1881), which received major funding from Northern industrialists like Andrew Carnegie and Julius Rosenwald to train Black teachers, farmers, and artisans while accommodating white political dominance publicly. Excerpt 2 is W. E. B. Du Bois's critique in The Souls of Black Folk (1903), which championed a university-educated 'Talented Tenth' and directly catalyzed the Niagara Movement (1905) and the biracial founding of the NAACP (1909) to fight disfranchisement and Jim Crow in federal courts and the press (The Crisis)."
+        },
+        {
+          "id": "D",
+          "text": "Oliver O. Howard's Freedmen's Bureau schools and labor-contract courts during Congressional Reconstruction, contrasted with Hiram Revels and Blanche K. Bruce's service as Republican United States Senators from Mississippi during the 1870s",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 5 Reconstruction Institutions, 1865–1877)",
+          "explanation": "Incorrect. Both the Freedmen's Bureau (1865–1872) and Mississippi's Reconstruction Black U.S. Senators preceded the post-Redemption Jim Crow crisis addressed in the 1895 and 1903 excerpts."
+        }
+      ],
+      "keyTakeaway": "Booker T. Washington (Tuskegee Institute, 1895 Atlanta Compromise) emphasized grassroots economic self-help and vocational skills within the constraints of the violent Jim Crow South, whereas Massachusetts-born Harvard Ph.D. W. E. B. Du Bois (The Souls of Black Folk, Niagara Movement, NAACP) insisted that economic security was impossible without immediate voting rights, civil equality, and higher liberal education.",
+      "testTip": "Consider historical context and audience when comparing Washington and Du Bois: Washington spoke as the head of a Black institution in rural Alabama amid peak Southern lynching and disfranchisement (secretly funding anti-Jim Crow lawsuits behind the scenes), whereas Du Bois wrote from a Northern academic base demanding uncompromising constitutional confrontation."
+    },
+    {
+      "id": "q_u6_11",
+      "unit": 6,
+      "topic": "6.4",
+      "topicTitle": "The 'New South' & Jim Crow Segregation",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_3",
+      "stem": "Which landmark Supreme Court decision—handed down eight months after Excerpt 1 was delivered—most directly codified what Excerpt 2 condemned as 'the legal creation of a distinct status of civil inferiority'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plessy v. Ferguson (1896), in which the Court ruled that Louisiana's Separate Car Act mandating segregated railway coaches did not violate the Fourteenth Amendment's Equal Protection Clause so long as facilities were 'equal'",
+          "isCorrect": true,
+          "explanation": "Correct. Delivered in May 1896—just eight months after Washington's September 1895 'separate as the fingers' speech in Atlanta—Justice Henry Billings Brown's 7–1 majority opinion in Plessy v. Ferguson rejected Homer Plessy's Thirteenth and Fourteenth Amendment challenge to Louisiana's Separate Car Act, enshrining the 'separate but equal' doctrine (over Justice John Marshall Harlan's lone dissent declaring 'Our Constitution is color-blind') that legitimized statutory segregation across schools, streetcars, and public spaces for nearly sixty years."
+        },
+        {
+          "id": "B",
+          "text": "Dred Scott v. Sandford (1857), in which Chief Justice Roger B. Taney held that African Americans could never hold federal citizenship and invalidated Congress's ban on slavery in the northern Louisiana Purchase",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 5 Antebellum Ruling Superseded by 14th Amendment)",
+          "explanation": "Incorrect. Dred Scott (1857) preceded the Civil War and was constitutionally overturned by the Thirteenth and Fourteenth Amendments (1865, 1868); Jim Crow operated not by denying formal federal citizenship on paper, but by hollowing out Fourteenth and Fifteenth Amendment protections."
+        },
+        {
+          "id": "C",
+          "text": "The Slaughter-House Cases (1873), in which a 5–4 Court narrowly construed the Fourteenth Amendment's Privileges or Immunities Clause in a lawsuit brought by white New Orleans butchers challenging a state-chartered slaughterhouse monopoly",
+          "isCorrect": false,
+          "distractorType": "Earlier Reconstruction Precedent (1873, Not Post-1895 Jim Crow Codification)",
+          "explanation": "Incorrect. Although the Slaughter-House Cases (1873) weakened federal civil rights enforcement by narrowing the Privileges or Immunities Clause to purely 'national' rights, it occurred twenty-two years *before* Excerpt 1 (1895) and involved white butchers rather than racial segregation statutes."
+        },
+        {
+          "id": "D",
+          "text": "Yick Wo v. Hopkins (1886), in which the Court held that San Francisco officials violated the Fourteenth Amendment's Equal Protection Clause by enforcing a facially neutral wooden-laundry licensing ordinance almost exclusively against Chinese operators",
+          "isCorrect": false,
+          "distractorType": "True Period 6 Equal Protection Ruling / Opposite Outcome & Context",
+          "explanation": "Incorrect. Yick Wo v. Hopkins (1886) occurred nine years *before* 1895 and actually *enforced* the Fourteenth Amendment against discriminatory municipal administration in California—a precedent the Supreme Court glaringly refused to apply when upholding Mississippi's racially targeted literacy tests in Williams v. Mississippi (1898)."
+        }
+      ],
+      "keyTakeaway": "Plessy v. Ferguson (1896) provided the federal constitutional seal of approval ('separate but equal') for the statutory Jim Crow regime spreading across the South in the 1890s.",
+      "testTip": "Notice the sharp irony between Yick Wo v. Hopkins (1886, striking down racially biased administration of a race-neutral San Francisco ordinance) and Williams v. Mississippi (1898, upholding Mississippi's facially race-neutral literacy and poll-tax scheme despite open legislative intent to disfranchise Black voters)."
+    },
+    {
+      "id": "q_u6_12",
+      "unit": 6,
+      "topic": "6.4",
+      "topicTitle": "The 'New South' & Jim Crow Segregation",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_3",
+      "stem": "During the 1880s and 1890s, Atlanta Constitution editor Henry W. Grady and the organizers of the 1895 Cotton States Exposition (where Excerpt 1 was delivered) heralded an industrialized, diversified 'New South.' Which of the following best describes the actual economic transformation of the South between 1877 and 1900?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Federal defense-aerospace contracts, interstate highways, air conditioning, and state 'right-to-work' statutes transformed Southern metropolitan corridors into a high-growth 'Sunbelt' drawing millions of Northern migrants.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 8 — Post-WWII Sunbelt Transformation)",
+          "explanation": "Incorrect. The federally subsidized defense-industrial 'Sunbelt' boom occurred after World War II (Period 8, post-1945); throughout the Gilded Age, the South remained the nation's poorest, least urbanized region with net outward migration."
+        },
+        {
+          "id": "B",
+          "text": "Federal crop-reduction payments under the Agricultural Adjustment Act paid large Southern planters to plow under cotton acreage, accelerating tractor mechanization and evicting Black and white sharecroppers into urban wage labor.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 7 — New Deal Agricultural Adjustment Act, 1933)",
+          "explanation": "Incorrect. Federal acreage-reduction subsidies and rapid tractor displacement of Southern sharecroppers occurred under the New Deal's Agricultural Adjustment Act in the 1930s (Period 7), whereas cotton acreage *expanded* steadily between 1877 and 1900."
+        },
+        {
+          "id": "C",
+          "text": "General William T. Sherman's Special Field Orders No. 15 settled forty thousand freedpeople on forty-acre coastal tracts in South Carolina and Georgia in 1865 before President Andrew Johnson restored those confiscated estates to pardoned Confederates.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 5 — 1865 Wartime/Presidential Reconstruction)",
+          "explanation": "Incorrect. Sherman's Special Field Orders No. 15 (January 1865) and Andrew Johnson's land restoration occurred immediately at the end of the Civil War—precisely explaining *why* landless freedpeople entered sharecropping—rather than describing 'New South' industrial initiatives in 1877–1900."
+        },
+        {
+          "id": "D",
+          "text": "Piedmont textile mills, Durham cigarette factories, and Birmingham ironworks expanded using cheap segregated labor, yet the region remained capital-poor, subordinated to Northern finance, and mired in cotton sharecropping and crop-lien debt.",
+          "isCorrect": true,
+          "explanation": "Correct. The 'New South' creed achieved real pockets of extractive and low-wage industrialization—Piedmont mill villages employing poor white families while barring Black operatives from machinery, Duke's American Tobacco Company in Durham, Southern railroad mileage expansion, and Birmingham's iron/steel furnaces (often exploiting predominantly Black convict-lease labor). Nevertheless, Southern per capita income lingered at roughly half the national average because Northern financiers (like U.S. Steel's 'Pittsburgh Plus' pricing) controlled profits, little value-added manufacturing stayed local, and the rural majority remained trapped in cotton monoculture, falling prices, sharecropping, and high-interest merchant crop liens."
+        }
+      ],
+      "keyTakeaway": "While 'New South' boosters built Piedmont textile mills, tobacco factories, railroads, and Birmingham iron works, the late-19th-century South remained a low-wage colonial-style economy dependent on Northern capital and anchored in cotton sharecropping, crop liens, and convict leasing.",
+      "testTip": "On Continuity and Change questions about the 'New South' (6.4), emphasize that *continuity* (cotton monoculture, debt peonage via sharecropping/crop-lien systems, white supremacy) outweighed *change* (selective low-wage industrialization in textiles, tobacco, lumber, and iron)."
+    },
+    {
+      "id": "q_u6_13",
+      "unit": 6,
+      "topic": "6.5",
+      "topicTitle": "Technological Innovation & Rise of Industrial Capitalism",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following most accurately distinguishes Andrew Carnegie's organizational strategy in the steel industry from John D. Rockefeller's strategy in building the Standard Oil Trust during the 1870s and 1880s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Investment banker J. P. Morgan placed bank partners on competing railroad and industrial boards ('interlocking directorates') and consolidated rival steelmakers into United States Steel in 1901, the world's first billion-dollar holding company.",
+          "isCorrect": false,
+          "distractorType": "Actor Misattribution (Finance Capitalism / J. P. Morgan's Holding Companies)",
+          "explanation": "Incorrect. Placing bankers on rival corporate boards ('interlocking directorates') and buying out Carnegie in 1901 to form U.S. Steel under New Jersey's holding-company law describes J. P. Morgan's 'finance capitalism,' rather than contrasting Carnegie's and Rockefeller's signature integration models."
+        },
+        {
+          "id": "B",
+          "text": "Henry Ford installed moving conveyor-belt assembly lines at his Highland Park plant in 1913 and instituted the Five-Dollar Day to curb worker turnover and enable industrial employees to purchase standardized Model T automobiles.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 7 — Fordism & Mass Consumer Production, 1913–1914)",
+          "explanation": "Incorrect. Moving assembly-line production and high-wage consumerism ('Fordism') emerged in the automobile industry on the eve of World War I (Period 7), whereas Carnegie and Rockefeller slashed labor costs in Gilded Age producer-goods and energy industries."
+        },
+        {
+          "id": "C",
+          "text": "Thomas Edison established a collaborative industrial research laboratory at Menlo Park in 1876 to commercialize incandescent filaments and Pearl Street central power stations before merging into General Electric.",
+          "isCorrect": false,
+          "distractorType": "Sector Misattribution (Corporate R&D Laboratories, Not Steel vs. Oil Consolidation)",
+          "explanation": "Incorrect. Edison's Menlo Park and West Orange laboratories pioneered systematic corporate research and electrical utilities, rather than distinguishing Carnegie's supply-chain integration from Rockefeller's market-share consolidation."
+        },
+        {
+          "id": "D",
+          "text": "Carnegie practiced vertical integration from Mesabi iron mines to Pittsburgh steel mills, whereas Rockefeller pioneered horizontal integration of rival oil refineries via the corporate trust.",
+          "isCorrect": true,
+          "explanation": "Correct. Andrew Carnegie mastered *vertical integration*—acquiring every sequential stage of production and transport from Mesabi Range iron-ore mines in Minnesota, Great Lakes ore steamers, and Connellsville coke ovens in Pennsylvania to his Bessemer and open-hearth steel mills in Pittsburgh—eliminating middlemen's profits. John D. Rockefeller pioneered *horizontal integration*—buying out or bankrupting competing oil refineries at the *same* stage of production until Standard Oil controlled roughly 90 percent of U.S. refining capacity through the legal device of the corporate trust (1882), before later adding pipelines and tankers vertically as well."
+        }
+      ],
+      "keyTakeaway": "Master the three classic Gilded Age business consolidation structures: Vertical Integration (Carnegie controlling every supply-chain step from raw iron/coke to finished steel), Horizontal Integration / Trusts (Rockefeller consolidating rival refineries at one market stage to monopolize refining), and Interlocking Directorates / Holding Companies (J. P. Morgan using finance capital and New Jersey incorporation laws to merge competitors like U.S. Steel).",
+      "testTip": "Think geometrically: *Vertical* = up and down the supply chain (mine -> railroad/steamer -> coke oven -> blast furnace); *Horizontal* = across the same industry tier (refinery + refinery + refinery = 90% monopoly)."
+    },
+    {
+      "id": "q_u6_14",
+      "unit": 6,
+      "topic": "6.5",
+      "topicTitle": "Technological Innovation & Rise of Industrial Capitalism",
+      "skill": "Argumentation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_5",
+      "stem": "Which of the following historical developments between 1865 and 1898 provides the strongest direct empirical support for Historian A's interpretation over Historian B's?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gustavus Swift's integration of ice-cooled refrigerated railroad cars, centralized Chicago disassembly plants, and urban branch cold-storage houses, which substantially lowered retail beef prices in Eastern cities during the 1880s",
+          "isCorrect": false,
+          "distractorType": "Supports Opposing Argument (Confirms Historian B's Managerial Efficiency Thesis)",
+          "explanation": "Incorrect. Swift's creation of an integrated cold-chain distribution network managed by salaried executives that slashed meatpacking waste and lowered consumer beef prices is one of Historian B's (Alfred Chandler's) classic examples of efficiency-enhancing organizational innovation."
+        },
+        {
+          "id": "B",
+          "text": "Standard Oil's use of the secret South Improvement Company cartel to extract railroad freight rebates—plus 'drawbacks' paid out of rival shippers' freight fees—to coerce independent Cleveland oil refiners into selling out",
+          "isCorrect": true,
+          "explanation": "Correct. Historian A (Matthew Josephson's 1934 'Robber Barons' thesis) argues that Gilded Age magnates amassed monopoly power by seizing commercial choke points and extracting predatory tribute rather than merely improving shop-floor efficiency. During the 1872 'Cleveland Massacre' and subsequent rail agreements, Rockefeller leveraged high-volume shipments via the secretive South Improvement Company scheme to secure steep secret rebates on Standard Oil's freight *and* cash 'drawbacks' on every barrel shipped by competing refiners—forcing over twenty Cleveland rivals to sell out within weeks."
+        },
+        {
+          "id": "C",
+          "text": "Adoption of the Bessemer converter, open-hearth steelmaking, and systematic cost accounting, which drove the market price of American steel rails down from roughly $100 per ton in 1873 to under $20 per ton by 1898",
+          "isCorrect": false,
+          "distractorType": "Supports Opposing Argument (Confirms Historian B's Throughput & Price Drop Thesis)",
+          "explanation": "Incorrect. Continuous-process steel technology paired with rigorous cost-accounting departments slashing unit prices by 80 percent directly corroborates Historian B's argument about high-throughput managerial coordination benefiting industrial buyers and consumers."
+        },
+        {
+          "id": "D",
+          "text": "Aaron Montgomery Ward and Richard Sears's development of high-volume mail-order catalogs linked to transcontinental rail hubs, allowing isolated farm families to bypass high-markup local country-store monopolies",
+          "isCorrect": false,
+          "distractorType": "Supports Opposing Argument (Confirms Historian B's Mass-Distribution Thesis)",
+          "explanation": "Incorrect. Sears, Roebuck and Montgomery Ward's administrative coordination of mass purchasing, catalog marketing, and rail fulfillment to cut rural retail prices directly exemplifies Historian B's thesis rather than Historian A's critique of predatory monopoly."
+        }
+      ],
+      "keyTakeaway": "To support the 'Robber Baron' interpretation (Matthew Josephson, 1934), cite anti-competitive and politically coercive practices: secret railroad rebates and drawbacks, watered stock, predatory local price-cutting, tariff-lobbying corruption, and violent strikebreaking.",
+      "testTip": "On paired-historian ('Historian A vs. Historian B') questions, eliminate distractors by asking *which historian* each true fact helps: three of the options here are classic evidence for Historian B ('Captains of Industry' / managerial efficiency), leaving the one fact that proves Historian A."
+    },
+    {
+      "id": "q_u6_15",
+      "unit": 6,
+      "topic": "6.5",
+      "topicTitle": "Technological Innovation & Rise of Industrial Capitalism",
+      "skill": "Argumentation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_5",
+      "stem": "Which of the following late-nineteenth-century developments would Historian B most plausibly cite to substantiate the argument in the second excerpt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trunk-line railroads' creation of salaried middle-management divisions, uniform track gauges, and four standardized time zones in 1883 to coordinate continental freight",
+          "isCorrect": true,
+          "explanation": "Correct. Historian B (Alfred D. Chandler Jr. in The Visible Hand, 1977) famously argued that America's trunk-line railroads were the nation's first 'modern business enterprises': because safely moving thousands of cars across thousands of miles required split-second scheduling, cost accounting, and statistical tracking, railroads invented hierarchical line-and-staff middle management, adopted the 4-foot-8.5-inch standard gauge by 1886, and instituted four standard North American time zones on November 18, 1883—long before Congress codified them in 1918."
+        },
+        {
+          "id": "B",
+          "text": "Jay Gould and James Fisk's 1868 'Erie War,' in which corporate raiders printed millions of dollars in fraudulent 'watered' stock and bribed New York legislators and Tammany Hall judges to retain control of the Erie Railroad",
+          "isCorrect": false,
+          "distractorType": "Supports Opposing Argument (Exemplifies Historian A's Financial Predation)",
+          "explanation": "Incorrect. Jay Gould and Jim Fisk's stock-watering and legislative bribery during the Erie Railroad battle (alongside their 1869 'Black Friday' attempt to corner the gold market) are the quintessential examples of speculative 'Robber Baron' predation emphasized by Historian A, not Historian B."
+        },
+        {
+          "id": "C",
+          "text": "Domestic steel, sugar, and textile trusts' heavy campaign contributions and lobbying of Republican lawmakers to enact the McKinley Tariff of 1890, raising average import duties to nearly fifty percent to block European competition",
+          "isCorrect": false,
+          "distractorType": "Supports Opposing Argument (Exemplifies Historian A's Political Rent-Seeking)",
+          "explanation": "Incorrect. Purchasing high protective tariff walls from compliant legislators to shield domestic cartels from foreign price competition directly confirms Historian A's claim rather than Historian B's focus on internal managerial efficiency."
+        },
+        {
+          "id": "D",
+          "text": "Henry Clay Frick's erection of a barbed-wire 'Fort Frick' stockade and hiring of three hundred armed Pinkerton detectives in 1892 to break the Amalgamated Association of Iron and Steel Workers at Homestead",
+          "isCorrect": false,
+          "distractorType": "Supports Opposing Argument (Exemplifies Historian A's Armed Suppression of Labor)",
+          "explanation": "Incorrect. Armed suppression of trade unions using private Pinkerton mercenaries and state militia troops directly illustrates Historian A's critique of coercive corporate power, not Historian B's emphasis on administrative supply-chain coordination."
+        }
+      ],
+      "keyTakeaway": "Railroad corporations pioneered modern corporate bureaucracy in the United States—creating salaried middle managers, divisional org charts, uniform track gauges, and standardized time zones (1883) that became the blueprint for industrial giants in steel, oil, meatpacking, and retail.",
+      "testTip": "Remember that the four U.S. time zones (Eastern, Central, Mountain, Pacific) were created in 1883 *not* by the federal government, but privately by railroad managers ('The Day of Two Noons') to prevent train collisions and synchronize continental commerce!"
+    },
+    {
+      "id": "q_u6_16",
+      "unit": 6,
+      "topic": "6.5",
+      "topicTitle": "Technological Innovation & Rise of Industrial Capitalism",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_5",
+      "stem": "How did the distinct twentieth-century historical contexts in which Historian A (1934) and Historian B (1977) wrote most plausibly influence their contrasting assessments of Gilded Age corporate leaders?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Turn-of-the-century muckraking exposés such as Ida Tarbell's History of the Standard Oil Company (1904) fueled Progressive trust-busting, whereas early-1950s Cold War consensus historians like Allan Nevins praised American industrial might for defeating fascism and containing Soviet communism.",
+          "isCorrect": false,
+          "distractorType": "Chronological Mismatch with Stimulus Dates (1904 & 1953 vs. 1934 & 1977)",
+          "explanation": "Incorrect. While both historiographical moments are completely real—Ida Tarbell's 1904 McClure's exposé and Allan Nevins's 1953 revisionist defense of Rockefeller during the early Cold War—neither matches the 1934 and 1977 publication contexts specified in the stimulus."
+        },
+        {
+          "id": "B",
+          "text": "Jacksonian attacks on chartered monopolies during the 1830s Bank War framed corporations as aristocratic threats to yeoman equality, whereas 1920s business publicists under Commerce Secretary Herbert Hoover celebrated trade associations and voluntary 'welfare capitalism.'",
+          "isCorrect": false,
+          "distractorType": "Chronological Mismatch with Stimulus Dates (1830s & 1920s vs. 1934 & 1977)",
+          "explanation": "Incorrect. This option accurately describes 1830s Jacksonian anti-monopolism and 1920s Hooverian 'associationalism,' both of which preceded the 1934 and 1977 studies in the excerpt."
+        },
+        {
+          "id": "C",
+          "text": "Writing amid the Great Depression and New Deal anger at 'economic royalists' in 1934, Historian A stressed financial predation and inequality, whereas Historian B wrote in 1977 through the lens of business-school organizational theory analyzing managerial corporations.",
+          "isCorrect": true,
+          "explanation": "Correct. Historiography reflects the era in which historians write: in 1934—at the depths of the Great Depression following the 1929 crash, Senate Pecora Commission revelations of Wall Street abuses, and Franklin D. Roosevelt's New Deal—Matthew Josephson coined 'Robber Barons' for Gilded Age tycoons to indict unregulated finance capitalism. By 1977, Harvard Business School historian Alfred D. Chandler Jr. drew on Weberian sociology and institutional business history to explain how professional managerial hierarchies ('the visible hand') built modern mass-production economies."
+        },
+        {
+          "id": "D",
+          "text": "Late-nineteenth-century Populist polemics such as Henry Demarest Lloyd's Wealth Against Commonwealth (1894) demanded public ownership of monopolies, whereas 1980s supply-side economists under President Ronald Reagan championed tax cuts and financial deregulation.",
+          "isCorrect": false,
+          "distractorType": "Chronological Mismatch with Stimulus Dates (1894 & 1980s vs. 1934 & 1977)",
+          "explanation": "Incorrect. Henry Demarest Lloyd's 1894 anti-Standard Oil polemic was a contemporaneous Gilded Age primary source rather than a 1934 historical study, and 1980s Reaganomics advocated market deregulation rather than Chandler's 1977 study of internal corporate bureaucracy."
+        }
+      ],
+      "keyTakeaway": "Historiography over Gilded Age industrialists evolved across the 20th century: Progressive/Great Depression critics ('Robber Barons,' Matthew Josephson 1934) emphasized monopoly predation -> 1950s Cold War revisionists ('Captains of Industry,' Allan Nevins 1953) praised productive output -> Organizational historians (Alfred Chandler 1977) analyzed bureaucratic middle management.",
+      "testTip": "Always check the publication dates in secondary-source attributions! A 1934 date screams 'Great Depression / New Deal critique of big business,' just as a 1950s date signals Cold War consensus and a 1960s–1970s date signals social or institutional history."
+    },
+    {
+      "id": "q_u6_17",
+      "unit": 6,
+      "topic": "6.6",
+      "topicTitle": "Labor in the Gilded Age (Knights of Labor, AFL & Strikes)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "By early 1886, the Noble and Holy Order of the Knights of Labor had surged past 700,000 members after winning a major strike against Jay Gould's Wabash Railroad. Why did the Haymarket Square bombing in Chicago in May 1886 trigger the rapid collapse of the Knights, even though Grand Master Workman Terence V. Powderly had neither organized the rally nor endorsed violence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mainstream newspapers and employers smeared the Knights movement as foreign anarchist subversives after a bomb killed Chicago police officers, fueling yellow-dog contracts, blacklists, failed strikes, and the defection of skilled craft unions to the American Federation of Labor.",
+          "isCorrect": true,
+          "explanation": "Correct. On May 4, 1886, Chicago anarchists held a protest rally at Haymarket Square after police killed striking McCormick Harvester workers during the nationwide eight-hour-day movement. When an unidentified person threw a dynamite bomb into police ranks—triggering gunfire, seven police deaths, civilian casualties, and the controversial conviction of eight anarchists on conspiracy charges—the press and employers lumped the inclusive, reformist Knights of Labor together with violent revolutionary anarchism. Employers launched a fierce open-shop counteroffensive using blacklists, Pinkertons, and yellow-dog contracts, while skilled tradesmen abandoned the Knights' 'mixed assemblies' in December 1886 to form the conservative, craft-exclusive American Federation of Labor (AFL)."
+        },
+        {
+          "id": "B",
+          "text": "Spontaneous walkouts by Baltimore & Ohio Railroad firemen and brakemen against a second ten-percent wage cut paralyzed rail hubs from West Virginia to Pittsburgh and Chicago, prompting President Rutherford B. Hayes to deploy federal troops against striking workers.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Earlier Event — Great Railroad Strike of July 1877)",
+          "explanation": "Incorrect. This accurately describes the Great Railroad Strike of 1877—the nation's first coast-to-coast industrial upheaval—which occurred nine years *before* Haymarket and actually spurred workers to join the Knights of Labor over the following decade."
+        },
+        {
+          "id": "C",
+          "text": "President Theodore Roosevelt broke with Gilded Age precedent by summoning coal operators and union leaders to the White House and threatening to seize and operate Pennsylvania's anthracite mines with U.S. Army troops unless management accepted impartial arbitration.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 7 — Anthracite Coal Strike of 1902)",
+          "explanation": "Incorrect. Theodore Roosevelt's 'Square Deal' intervention in the United Mine Workers' Anthracite Coal Strike occurred in 1902 (Period 7) and strengthened moderate unionism rather than destroying the Knights of Labor in 1886."
+        },
+        {
+          "id": "D",
+          "text": "Congress enacted the Clayton Antitrust Act declaring that 'the labor of a human being is not a commodity or article of commerce' and restricting federal courts from issuing ex parte injunctions against peaceful union picketing and boycotts.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 7 — Clayton Antitrust Act of 1914)",
+          "explanation": "Incorrect. The Clayton Antitrust Act (which AFL president Samuel Gompers hailed as 'Labor's Magna Carta') was passed under Woodrow Wilson in 1914 to curb anti-union Sherman Act injunctions, twenty-eight years after Haymarket."
+        }
+      ],
+      "keyTakeaway": "1886 was the great turning point of Gilded Age labor history: the May 1886 Haymarket Square bombing generated an intense anti-radical backlash ('Red Scare' avant la lettre) that destroyed the inclusive, utopian Knights of Labor and elevated Samuel Gompers's skilled-craft-only American Federation of Labor (founded December 1886).",
+      "testTip": "Memorize the 4 major Gilded Age labor flashpoints in chronological order: (1) Great Railroad Strike of 1877 (Hayes federal troops), (2) Haymarket Square 1886 (bombing dooms Knights of Labor, rises AFL), (3) Homestead Steel Strike 1892 (Frick, Pinkertons, PA militia), (4) Pullman Strike 1894 (Debs/ARU, Cleveland federal troops & In re Debs injunction)."
+    },
+    {
+      "id": "q_u6_18",
+      "unit": 6,
+      "topic": "6.6",
+      "topicTitle": "Labor in the Gilded Age (Knights of Labor, AFL & Strikes)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "In the aftermath of the 1894 Pullman Strike led by Eugene V. Debs's American Railway Union, what potent legal weapon against organized labor was validated by the unanimous U.S. Supreme Court in In re Debs (1895)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sociological 'Brandeis briefs' citing medical data to uphold state maximum-hour laws strictly for female industrial workers based on maternal health in Muller v. Oregon",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 7 — Muller v. Oregon, 1908)",
+          "explanation": "Incorrect. Louis Brandeis's sociological brief in Muller v. Oregon (1908) persuaded the Progressive Era Supreme Court to uphold a ten-hour cap for women laundry workers, whereas In re Debs (1895) armed employers and prosecutors against striking unions."
+        },
+        {
+          "id": "B",
+          "text": "Broad federal court injunctions—backed by contempt-of-court imprisonment without a jury trial—to halt strikes obstructing interstate commerce or the U.S. mails",
+          "isCorrect": true,
+          "explanation": "Correct. During the 1894 Pullman boycott, Attorney General Richard Olney (a former railroad corporate counsel) deputized thousands of marshals, persuaded President Grover Cleveland to send federal troops into Chicago over Illinois Governor John Peter Altgeld's constitutional protest, and obtained a sweeping federal blanket injunction under the Sherman Antitrust Act forbidding union leaders from communicating with or encouraging striking rail workers. When Eugene V. Debs defied the injunction, he was jailed for six months for contempt without a jury; in In re Debs (1895), the Supreme Court upheld 'government by injunction' under federal authority over interstate commerce and postal delivery."
+        },
+        {
+          "id": "C",
+          "text": "Fourteenth Amendment 'liberty of contract' review invalidating state ten-hour workday statutes for male bakery employees as arbitrary interferences with private wage bargains in Lochner v. New York",
+          "isCorrect": false,
+          "distractorType": "Judicial Case Confusion (Period 7 — Lochner v. New York, 1905)",
+          "explanation": "Incorrect. Lochner v. New York (1905) struck down state protective maximum-hour legislation under substantive due process, whereas In re Debs (1895) upheld *federal executive and judicial intervention* via sweeping labor injunctions to break strikes."
+        },
+        {
+          "id": "D",
+          "text": "Mandatory National Labor Relations Board supervision of secret-ballot union certification elections and strict bans on employer blacklisting under the 1935 Wagner Act",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 7 — New Deal Wagner Act of 1935)",
+          "explanation": "Incorrect. Federal protection of collective bargaining under the National Labor Relations (Wagner) Act did not arrive until 1935 during the Second New Deal—after the 1932 Norris-LaGuardia Act finally curbed the federal injunctions legitimized by In re Debs."
+        }
+      ],
+      "keyTakeaway": "Ironically, Gilded Age federal courts gutted the Sherman Antitrust Act of 1890 against actual corporate monopolies (U.S. v. E. C. Knight Co., 1895) while wielding federal injunctions aggressively against labor unions as 'combinations in restraint of trade' obstructing interstate commerce and U.S. mail cars (Pullman Strike 1894 / In re Debs 1895).",
+      "testTip": "Pair the two landmark 1895 Supreme Court decisions to illustrate Gilded Age conservative jurisprudence: U.S. v. E. C. Knight Co. (1895) shielded a 98% sugar refining monopoly, while In re Debs (1895) jailed union leader Eugene V. Debs (helping convert Debs to socialism while in Woodstock Jail!)."
+    },
+    {
+      "id": "q_u6_19",
+      "unit": 6,
+      "topic": "6.6",
+      "topicTitle": "Labor in the Gilded Age (Knights of Labor, AFL & Strikes)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following accurately characterizes the organizational model and strategic objectives of Samuel Gompers's American Federation of Labor (founded in 1886), as distinct from rival late-nineteenth- and early-twentieth-century labor organizations?\n\nI. Admitting both skilled artisans and unskilled factory hands—including women and African American workers—into local 'mixed assemblies' dedicated to replacing the wage system with worker-owned producer and consumer cooperatives.\nII. Federating autonomous national craft unions of skilled workers to pursue 'pure and simple' collective bargaining with employers over higher wages, eight-hour workdays, and closed-shop workplace rules within the existing capitalist system.\nIII. Uniting all railroad employees regardless of craft into a single industrial union that launched a nationwide sympathy boycott refusing to switch trains hauling Pullman palace sleeping cars in 1894.\nIV. Organizing migratory western metal miners, lumberjacks, and immigrant textile operatives into 'One Big Union' committed to revolutionary syndicalist direct action and the abolition of the wage system.",
+      "options": [
+        {
+          "id": "A",
+          "text": "II only",
+          "isCorrect": true,
+          "explanation": "Correct. Statement II alone describes Samuel Gompers's American Federation of Labor (AFL): a loose federation of autonomous *skilled craft* unions (cigar makers, carpenters, typographers, machinists) whose specialized skills made members harder for employers to replace with strikebreakers. Rejecting utopian schemes and independent third-party labor politics, Gompers practiced 'pure and simple' ('bread-and-butter') unionism accepting corporate capitalism while bargaining for better wages, hours, working conditions, and union-only ('closed') shops—largely excluding unskilled industrial operatives, women, new immigrants, and African Americans. Statement I describes the Knights of Labor; Statement III describes Eugene V. Debs's American Railway Union (ARU); and Statement IV describes the Industrial Workers of the World (IWW, 'Wobblies,' founded 1905)."
+        },
+        {
+          "id": "B",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Union Conflation (Conflates Inclusive Knights of Labor with Craft-Exclusive AFL)",
+          "explanation": "Incorrect. Statement I describes the Knights of Labor under Uriah Stephens and Terence V. Powderly, whose inclusive 'mixed assemblies' and cooperative anti-wage-system idealism were explicitly rejected by Gompers's craft-exclusive AFL."
+        },
+        {
+          "id": "C",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Union Conflation (Includes Eugene V. Debs's Industrial American Railway Union)",
+          "explanation": "Incorrect. Statement III describes Eugene V. Debs's *industrial* union—the American Railway Union (ARU)—which organized all white railroad workers across craft lines in 1893–1894; in fact, Gompers and the AFL railroad brotherhoods *refused* to join Debs's sympathy strike in 1894."
+        },
+        {
+          "id": "D",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Union Conflation (Includes Knights of Labor and 1905 Radical IWW 'Wobblies')",
+          "explanation": "Incorrect. Statement I describes the Knights of Labor and Statement IV describes the radical Industrial Workers of the World (IWW, founded in 1905 by 'Big Bill' Haywood, Debs, and Mother Jones specifically to repudiate the AFL's conservative exclusion of unskilled workers)."
+        }
+      ],
+      "keyTakeaway": "Distinguish the four major US labor union models: Knights of Labor (1870s–1886: inclusive 'mixed assemblies' of skilled + unskilled, women, and Black workers; cooperative idealism), AFL (1886+: skilled craft unions only; conservative 'bread-and-butter' wages/hours bargaining), ARU (1893–1894: industrial railroad union under Debs), and IWW (1905+: radical syndicalist 'One Big Union').",
+      "testTip": "Ask *why* the AFL survived the 1890s depression while the Knights and ARU collapsed: skilled craftsmen (printers, cigar makers, carpenters) could not easily be replaced overnight by unskilled strikebreakers, and focusing strictly on 'bread-and-butter' economic gains avoided the anti-radical political backlash of Haymarket."
+    },
+    {
+      "id": "q_u6_20",
+      "unit": 6,
+      "topic": "6.6",
+      "topicTitle": "Labor in the Gilded Age (Knights of Labor, AFL & Strikes)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following best explains why the Amalgamated Association of Iron and Steel Workers—one of the strongest skilled craft affiliates of the AFL—was decisively crushed during the 1892 Homestead Strike?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Undercover Pinkerton detective James McParland infiltrated secret Irish-American fraternal lodges known as the Molly Maguires in Pennsylvania's anthracite coalfields, providing courtroom testimony that led to twenty hangings for reprisals against mine bosses.",
+          "isCorrect": false,
+          "distractorType": "Event Confusion (1870s Molly Maguires Coal Trials, Not 1892 Homestead Steel Strike)",
+          "explanation": "Incorrect. Pinkerton infiltration and the hanging of twenty suspected Molly Maguires occurred in eastern Pennsylvania's anthracite coal region between 1873 and 1877—fifteen years before the 1892 Homestead steel lockout near Pittsburgh."
+        },
+        {
+          "id": "B",
+          "text": "Striking industrial operatives pioneered the 'sit-down' tactic of physically occupying factory floors round-the-clock so management could neither bring in strikebreakers nor ask governors to storm plants without risking destruction of costly machinery.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 7 — 1936–1937 UAW/CIO Flint Sit-Down Strike)",
+          "explanation": "Incorrect. Although Homestead townspeople temporarily defeated 300 river-borne Pinkertons on July 6, 1892, the 'sit-down strike' inside factories was pioneered over forty years later by the CIO's United Auto Workers against General Motors in Flint, Michigan (1936–1937) when Governor Frank Murphy refused to evict strikers."
+        },
+        {
+          "id": "C",
+          "text": "Young Jewish and Italian immigrant women in the International Ladies' Garment Workers' Union sustained the 'Uprising of the 20,000' in New York shirtwaist lofts before a catastrophic factory fire spurred state workplace-safety commissions.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Sector Shift (Period 7 — 1909 Shirtwaist Strike & 1911 Triangle Fire)",
+          "explanation": "Incorrect. The ILGWU's 1909 'Uprising of the 20,000' and the 1911 Triangle Shirtwaist Factory fire occurred in Progressive Era New York City's garment sector (Period 7), not 1892 Pittsburgh steelmaking."
+        },
+        {
+          "id": "D",
+          "text": "Mechanized open-hearth furnaces reduced reliance on irreplaceable iron puddlers, enabling Henry Clay Frick—once 8,500 Pennsylvania militia troops arrived after the Pinkerton clash—to reopen the mills with strikebreakers and crush steel unionism until 1937.",
+          "isCorrect": true,
+          "explanation": "Correct. Historically, skilled iron puddlers and rollers in the Amalgamated Association commanded high leverage because their artisanal judgment could not easily be replaced. By 1892, however, Carnegie's mechanized open-hearth mills deskilled much of steel production. Although armed Homestead workers and townspeople forced 300 Pinkerton river-barge guards to surrender on July 6, Pennsylvania Governor Robert Pattison dispatched 8,500 state militia troops to secure the plant for non-union strikebreakers (and public sympathy evaporated further after anarchist Alexander Berkman shot Frick), breaking unionism across basic American steel until the CIO's Steel Workers Organizing Committee in 1937."
+        }
+      ],
+      "keyTakeaway": "The 1892 Homestead Strike exposed the twin vulnerabilities of Gilded Age craft unionism: technological deskilling (mechanized open-hearth steelmaking) made skilled craftsmen replaceable, and state military power (8,500 Pennsylvania militia) protected corporate property and strikebreakers.",
+      "testTip": "Notice how BOTH industrial modernization (deskilling machinery) AND state power (governors sending militia, presidents sending federal regulars, courts issuing injunctions) combined to keep union membership below 5% of the U.S. workforce before 1900."
+    },
+    {
+      "id": "q_u6_21",
+      "unit": 6,
+      "topic": "6.7",
+      "topicTitle": "Immigration, Nativism & Urbanization (1865–1898)",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following most accurately describes both the demographic shift in European immigration to the United States that accelerated during the 1880s and 1890s and the organized nativist response it provoked among elite Northeastern Protestants?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Irish Catholic famine refugees and German 'Forty-Eighters' arrived in unprecedented numbers in Eastern ports and Midwestern cities, prompting members of the secretive American ('Know-Nothing') Party to campaign for a twenty-one-year waiting period before naturalization.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 5 — Antebellum 'Old Immigration' & Know-Nothings, 1845–1856)",
+          "explanation": "Incorrect. The Irish Potato Famine wave, German Forty-Eighters, and the Know-Nothing (American) Party belong to antebellum Period 5 (1840s–1850s), representing the 'Old Immigration' from Northern and Western Europe."
+        },
+        {
+          "id": "B",
+          "text": "Whereas earlier European arrivals came largely from Northern and Western Europe, post-1880 flows originated increasingly in Southern and Eastern Europe—including Italians, Poles, Slavs, Greeks, and Jews—prompting patricians in the Immigration Restriction League (1894) to lobby for a literacy test.",
+          "isCorrect": true,
+          "explanation": "Correct. Beginning in the 1880s and surpassing Northern/Western European arrivals by the mid-1890s, the 'New Immigration' drew millions of Southern Italians, Austro-Hungarian Slavs, Poles, Greeks, and Russian/Polish Jews fleeing land scarcity, industrial disruption, and Tsarist antisemitic pogroms via cheap steamship steerage. Alarmed by Catholic, Eastern Orthodox, and Jewish newcomers settling in industrial cities—and invoking pseudo-scientific racial hierarchies—Boston Brahmins (including Prescott Hall and Senator Henry Cabot Lodge) founded the Immigration Restriction League in 1894 to push for a literacy test in any language (passed by Congress in 1896–1897, vetoed by Grover Cleveland, and finally enacted over Woodrow Wilson's veto in 1917)."
+        },
+        {
+          "id": "C",
+          "text": "Rising Japanese agricultural migration into California prompted the San Francisco School Board to segregate Asian students, leading President Theodore Roosevelt to negotiate the 'Gentlemen's Agreement' whereby Tokyo voluntarily withheld passports for Japanese laborers.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Regional Shift (Period 7 — Gentlemen's Agreement of 1907–1908)",
+          "explanation": "Incorrect. The San Francisco school crisis and Theodore Roosevelt's Gentlemen's Agreement with Japan occurred in 1906–1908 (Period 7) on the Pacific Coast, rather than describing European 'New Immigration' and Northeastern Protestant nativism in the 1880s–1890s."
+        },
+        {
+          "id": "D",
+          "text": "Cold War humanitarian imperatives and civil rights reforms persuaded Congress to enact the Hart-Celler Immigration and Nationality Act abolishing national-origins quotas in favor of hemispheric ceilings, family reunification, and skilled-labor preferences.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 8 — Immigration and Nationality Act of 1965)",
+          "explanation": "Incorrect. The Hart-Celler Act of 1965 (Period 8) dismantled the 1924 quota system and sparked post-1965 Latin American and Asian immigration, seventy years after the Gilded Age."
+        }
+      ],
+      "keyTakeaway": "Contrast the 'Old Immigration' (pre-1880s: Britain, Ireland, Germany, Scandinavia—mostly Protestant except Irish/some German Catholics, often settling Midwestern farms as well as cities) with the 'New Immigration' (1880s–1924: Southern & Eastern Europe—Italians, Poles, Russians, Slavs, Greeks, Eastern European Jews—settling overwhelmingly in industrial Northeast/Midwest cities).",
+      "testTip": "Track the trajectory of immigration restriction across Period 6 and Period 7: Chinese Exclusion Act (1882) & Foran Contract Labor Act (1885) -> Immigration Restriction League pushes Literacy Test (1894+, vetoed by Cleveland 1897, Taft 1913, Wilson 1915, overridden 1917) -> Emergency Quota Act (1921) & National Origins Act (1924)."
+    },
+    {
+      "id": "q_u6_22",
+      "unit": 6,
+      "topic": "6.7",
+      "topicTitle": "Immigration, Nativism & Urbanization (1865–1898)",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following statutes or institutional initiatives actually took effect in the United States between 1880 and 1898 in response to overseas immigration and industrial urbanization?\n\nI. Congress enacted the Chinese Exclusion Act of 1882 suspending the entry of Chinese laborers for ten years and barring Chinese immigrants from becoming naturalized U.S. citizens.\nII. Pressured by the Knights of Labor, Congress enacted the Foran Contract Labor Act of 1885 outlawing American employers' practice of prepaying ocean passage to import foreign workers bound under low-wage contracts.\nIII. Jane Addams and Ellen Gates Starr opened Hull House on Chicago's Near West Side in 1889, launching a secular urban settlement-house movement offering English classes, nurseries, and civic advocacy.\nIV. Congress enacted the Johnson-Reed National Origins Act establishing permanent annual immigration quotas capped at two percent of each European nationality's population recorded in the 1890 federal census.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I and III only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits Statement II — 1885 Foran Contract Labor Act)",
+          "explanation": "Incorrect. While Statements I (1882) and III (1889) are accurate, Statement II is also an authentic Period 6 federal immigration restriction: in 1885 Congress passed the Foran Alien Contract Labor Law to stop corporations from importing contract strikebreakers."
+        },
+        {
+          "id": "B",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Includes 1924 Johnson-Reed National Origins Act)",
+          "explanation": "Incorrect. Don't be fooled by the reference to the '1890 federal census' in Statement IV! Congress passed the Johnson-Reed National Origins Act in *1924* (Period 7), deliberately choosing the retroactive 1890 census baseline to slash Southern and Eastern European quotas."
+        },
+        {
+          "id": "C",
+          "text": "I, II, and III only",
+          "isCorrect": true,
+          "explanation": "Correct. Statements I, II, and III all took effect during the 1880–1898 window: (I) the Chinese Exclusion Act of 1882—driven by Denis Kearney's Workingmen's Party of California and anti-Chinese racism—was the first federal law barring entry by race/nationality (renewed by the 1892 Geary Act and made indefinite in 1902 until 1943); (II) the Foran Act of 1885 banned imported contract labor (reversing the Civil War-era Contract Labor Act of 1864); and (III) Addams and Starr founded Hull House in 1889 (modeled on London's Toynbee Hall). Statement IV describes the 1924 National Origins Act (Period 7), which merely *used* the 1890 census to minimize post-1890 'New Immigrant' quotas."
+        },
+        {
+          "id": "D",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Omits 1882 Chinese Exclusion & Includes 1924 Quota Act)",
+          "explanation": "Incorrect. This option omits the landmark Chinese Exclusion Act of 1882 (Statement I) and includes the 1924 Johnson-Reed National Origins Quota Act (Statement IV) from Period 7."
+        }
+      ],
+      "keyTakeaway": "Contrary to the myth that the U.S. had completely open borders until the 1920s, Gilded Age Congresses enacted targeted federal immigration restrictions beginning in 1882—most notably the Page Act (1875), Chinese Exclusion Act (1882), Immigration Act of 1882 (barring 'lunatics,' 'idiots,' and persons likely to become a 'public charge'), and Foran Contract Labor Act (1885).",
+      "testTip": "Watch out for the classic APUSH date trap on the 1924 National Origins Act: it used the *1890 census* (2% of each nationality in 1890) as a nativist statistical trick in *1924* to discriminate against Southern and Eastern Europeans who arrived heavily between 1890 and 1914!"
+    },
+    {
+      "id": "q_u6_23",
+      "unit": 6,
+      "topic": "6.7",
+      "topicTitle": "Immigration, Nativism & Urbanization (1865–1898)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Despite repeated exposés by middle-class 'Mugwump' reformers and cartoonists like Thomas Nast documenting millions of dollars in construction kickbacks and ballot fraud, why did urban political machines such as New York's Tammany Hall retain resilient electoral support in working-class immigrant wards during the Gilded Age?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Progressive civic reformers replaced partisan ward aldermen with nonpartisan city-commission and professional city-manager charters modeled on Galveston, Texas, and Dayton, Ohio, to run municipal utilities like business corporations.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift & Opposite Effect (Period 7 Anti-Machine Municipal Reforms, 1901–1913)",
+          "explanation": "Incorrect. City-commission (Galveston, 1901) and city-manager (Staunton/Dayton, 1908–1913) reforms were Progressive Era (Period 7) middle-class devices designed to *weaken* immigrant ward bosses, not why Gilded Age machines thrived."
+        },
+        {
+          "id": "B",
+          "text": "Danish-born photojournalist Jacob Riis deployed flash-powder photography in How the Other Half Lives (1890) to shock affluent readers with images of airless 'dumbbell' tenements, spurring New York's Tenement House Act of 1901.",
+          "isCorrect": false,
+          "distractorType": "True Urban Housing Reform / Does Not Explain Machine Loyalty",
+          "explanation": "Incorrect. While Jacob Riis's 1890 photojournalism and the 1901 Tenement House Law are key urban-reform milestones, they reflect outside journalistic and legislative reform rather than explaining why immigrant voters backed Tammany precinct captains."
+        },
+        {
+          "id": "C",
+          "text": "Precinct captains and ward bosses provided informal social welfare—patronage jobs, winter coal, food baskets, and court assistance—unavailable from laissez-faire city governments.",
+          "isCorrect": true,
+          "explanation": "Correct. In rapidly swelling industrial cities lacking unemployment insurance, public relief agencies, or cultural safety nets, precinct captains and ward bosses (like Tammany Hall's George Washington Plunkitt) practiced transactional, non-judgmental retail politics: meeting newcomers at the docks, finding construction or city patronage jobs, delivering buckets of coal in winter or turkeys at Christmas, intervening with magistrates, attending ethnic weddings and wakes, and expediting naturalization—in exchange for reliable Election Day votes, whereas patrician 'good government' reformers often combined fiscal austerity with nativist temperance crusades."
+        },
+        {
+          "id": "D",
+          "text": "Landscape architect Frederick Law Olmsted designed pastoral urban retreats like Central Park while Frank Sprague's electric streetcar systems after 1888 allowed white-collar families to relocate to leafy 'streetcar suburbs.'",
+          "isCorrect": false,
+          "distractorType": "True Gilded Age Urban Spatial Development / Irrelevant to Machine Votes",
+          "explanation": "Incorrect. Electric trolleys (Richmond, 1888) and suburbanization spatially segregated affluent middle-class commuters from dense inner-city tenement districts, leaving central-city wards heavily populated by working-class immigrants rather than explaining machine services itself."
+        }
+      ],
+      "keyTakeaway": "Urban political machines (like Tammany Hall under Boss William Magear Tweed and later Richard Croker/George Washington Plunkitt) thrived not merely through graft ('honest graft' in real-estate insider tips and contractor kickbacks), but because they functioned as a shadow welfare state integrating working-class immigrants whom laissez-faire government ignored.",
+      "testTip": "Contrast machine bosses with 'Goo-Goos' (Good-Government Mugwump reformers): reformers offered civil-service exams, lower taxes, and Sunday saloon closings, whereas ward bosses offered tangible material survival (jobs, coal, rent help) without moralizing lectures."
+    },
+    {
+      "id": "q_u6_24",
+      "unit": 6,
+      "topic": "6.7",
+      "topicTitle": "Immigration, Nativism & Urbanization (1865–1898)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "How did the urban settlement-house movement—exemplified by Jane Addams's Hull House in Chicago (1889) and Lillian Wald's Henry Street Settlement in New York (1893)—depart most sharply from both Social Darwinism and older nineteenth-century moral-charity associations?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Under Frances Willard's 'Do Everything' banner in the 1880s, the Woman's Christian Temperance Union mobilized hundreds of thousands of Protestant women behind local prohibition ordinances, prison reform, and 'Home Protection' ballots.",
+          "isCorrect": false,
+          "distractorType": "Reform Movement Confusion (WCTU Evangelical Temperance vs. Secular Settlement Houses)",
+          "explanation": "Incorrect. Although the WCTU under Frances Willard was the largest 19th-century women's organization, its evangelical Protestant anti-alcohol crusade often clashed culturally with Catholic and Jewish immigrants, whereas Hull House was explicitly secular and pluralist."
+        },
+        {
+          "id": "B",
+          "text": "New York Society for the Suppression of Vice crusader Anthony Comstock persuaded Congress to pass the Comstock Act of 1873 empowering federal postal inspectors to confiscate 'obscene' literature, abortifacients, and contraceptive information.",
+          "isCorrect": false,
+          "distractorType": "Reform Movement Confusion (Moral-Purity Censorship vs. Settlement Social Work)",
+          "explanation": "Incorrect. The 1873 Comstock Act exemplified coercive Victorian moral-purity policing rather than the environmental social-reform model of urban settlement houses."
+        },
+        {
+          "id": "C",
+          "text": "Elizabeth Cady Stanton and Susan B. Anthony merged rival factions in 1890 to form the National American Woman Suffrage Association, winning full state-level voting rights for women in Wyoming, Colorado, Utah, and Idaho by 1896.",
+          "isCorrect": false,
+          "distractorType": "Reform Movement Confusion (NAWSA Western State Suffrage vs. Settlement Social Work)",
+          "explanation": "Incorrect. While Jane Addams also supported women's suffrage ('municipal housekeeping'), this option describes NAWSA's 1890 organizational merger and Rocky Mountain state suffrage victories rather than how settlement houses transformed urban poverty work."
+        },
+        {
+          "id": "D",
+          "text": "College-educated female residents lived inside immigrant wards, traced urban poverty to structural hazards like sweatshops and tenements rather than personal moral failure, and lobbied for factory-inspection and juvenile-court laws.",
+          "isCorrect": true,
+          "explanation": "Correct. Traditional nineteenth-century 'friendly visitors' and Social Darwinists blamed poverty on individual character flaws (laziness, intemperance) and feared relief bred dependency. By contrast, pioneer generations of college-educated women (like Addams, Ellen Gates Starr, Florence Kelley, Julia Lathrop, and Lillian Wald—effectively inventing professional social work and public-health nursing) moved *into* immigrant neighborhoods as neighbors, celebrated immigrant folk crafts, mapped sweatshop labor in Hull-House Maps and Papers (1895), and successfully lobbied Illinois for the 1893 Factory Inspection Act (banning child labor under 14) and America's first Juvenile Court (1899)."
+        }
+      ],
+      "keyTakeaway": "Settlement houses like Hull House bridged the Gilded Age (6.7/6.8) and the Progressive Era (7.4): they gave college-educated women a public career path ('social housekeeping'), rejected Social Darwinist victim-blaming in favor of empirical social-science research, and incubated landmark child-labor, public-health, and juvenile-justice laws.",
+      "testTip": "Connect Florence Kelley directly to Hull House: living at Hull House in the early 1890s, Kelley investigated Chicago garment sweatshops, became Illinois's Chief Factory Inspector (1893), and later led the National Consumers' League (helping prepare the data for Muller v. Oregon in 1908)."
+    },
+    {
+      "id": "q_u6_25",
+      "unit": 6,
+      "topic": "6.8",
+      "topicTitle": "Responses to Industrialism: Social Darwinism, Gospel of Wealth & Social Gospel",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_2",
+      "stem": "How did the argument in the June 1889 essay excerpted above simultaneously share core premises with—yet diverge sharply from—the strict laissez-faire Social Darwinism expounded by British philosopher Herbert Spencer and Yale sociologist William Graham Sumner in What Social Classes Owe to Each Other (1883)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both defended corporate competition and opposed handouts to the idle, yet the essayist urged millionaires to back steep estate taxes and fund institutions like libraries for upward mobility, whereas Sumner insisted social classes owed each other nothing.",
+          "isCorrect": true,
+          "explanation": "Correct. Andrew Carnegie (in his June 1889 North American Review essay 'Wealth,' soon known as 'The Gospel of Wealth') enthusiastically embraced Herbert Spencer's Social Darwinist 'law of competition' and 'survival of the fittest' to justify vast corporate concentration and reject welfare handouts. However, whereas William Graham Sumner argued that any interference with market outcomes—whether state reform or elite paternalistic uplift schemes—merely burdened 'the Forgotten Man' to coddle the unfit, Carnegie argued that accumulated fortunes carried a sacred moral obligation of *trusteeship*: the industrialist should favor heavy estate taxes on hoarded inheritances ('the man who dies thus rich dies disgraced') and spend his fortune during his lifetime funding 'ladders' for the industrious poor (over 2,500 Carnegie public libraries, universities, and concert halls)."
+        },
+        {
+          "id": "B",
+          "text": "Both attributed industrial poverty to speculative land monopolies pocketing unearned rent increments as cities grew, proposing a 100-percent 'Single Tax' on unimproved land values so government could abolish all tariffs and taxes on productive labor and capital.",
+          "isCorrect": false,
+          "distractorType": "Thinker Misattribution (Describes Henry George's Progress and Poverty, 1879)",
+          "explanation": "Incorrect. The 'Single Tax' on unearned land-value appreciation comes from radical economist Henry George's runaway 1879 bestseller Progress and Poverty, which directly *attacked* the Gilded Age wealth inequality celebrated as inevitable in Carnegie's essay."
+        },
+        {
+          "id": "C",
+          "text": "Both predicted that cutthroat private trusts would peacefully evolve by the year 2000 into a single publicly owned cooperative 'industrial army' guaranteeing every citizen an equal annual credit card from birth to retirement.",
+          "isCorrect": false,
+          "distractorType": "Thinker Misattribution (Describes Edward Bellamy's Looking Backward, 1888)",
+          "explanation": "Incorrect. This describes Edward Bellamy's 1888 utopian socialist novel Looking Backward: 2000–1887 (which inspired hundreds of 'Nationalist Clubs'), whereas Carnegie explicitly asserted in the excerpt that 'no substitutes' for private competition had been found."
+        },
+        {
+          "id": "D",
+          "text": "Both distinguished blind biological selection in nature from purposive human intelligence ('telic' social planning), arguing that democratic legislatures must regulate corporate monopolies and fund universal public education to guide human evolution.",
+          "isCorrect": false,
+          "distractorType": "Thinker Misattribution (Describes Lester Frank Ward's Reform Darwinism, 1883)",
+          "explanation": "Incorrect. Distinguishing purposive human mind/legislation ('telic' progress) from blind natural selection ('genetic' evolution) was sociologist Lester Frank Ward's *critique* of Spencer and Sumner in Dynamic Sociology (1883)—laying the intellectual foundation for Progressive state regulation rather than laissez-faire trusteeship."
+        }
+      ],
+      "keyTakeaway": "Know the four-way Gilded Age intellectual debate over wealth and evolution: (1) Strict Social Darwinism (Herbert Spencer, William Graham Sumner: pure laissez-faire), (2) Gospel of Wealth (Andrew Carnegie: laissez-faire accumulation + active private philanthropic trusteeship), (3) Reform Darwinism (Lester Frank Ward: human intelligence justifies state regulation), and (4) Radical Critiques (Henry George's Single Tax, Edward Bellamy's utopian Nationalism).",
+      "testTip": "Surprise detail worth knowing for APUSH: in 'Wealth' (1889), Carnegie actually *praised* heavy inheritance/estate taxes to penalize millionaire dynasties who hoarded fortunes for idle heirs instead of administering them for public uplift during their lifetimes!"
+    },
+    {
+      "id": "q_u6_26",
+      "unit": 6,
+      "topic": "6.8",
+      "topicTitle": "Responses to Industrialism: Social Darwinism, Gospel of Wealth & Social Gospel",
+      "skill": "Sourcing",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_2",
+      "stem": "Working-class critics and labor editors during the early 1890s pointed to which subsequent event to argue that the author's call in the 1889 essay for 'ties of brotherhood' binding rich and poor was deeply paternalistic and hypocritical?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Baptist minister Russell Conwell delivered his famous lecture 'Acres of Diamonds' six thousand times across the country, asserting that Americans had a Christian duty to get rich and blaming poverty almost entirely on personal shortcomings.",
+          "isCorrect": false,
+          "distractorType": "True Period 6 Prosperity Theology / Different Historical Actor",
+          "explanation": "Incorrect. While Russell Conwell's 'Acres of Diamonds' (which funded Temple University) and Horatio Alger's juveniles exemplified Gilded Age 'self-made man' ideology, Conwell was a Philadelphia Baptist minister, not the steel industrialist who authored the 1889 essay."
+        },
+        {
+          "id": "B",
+          "text": "Three years later, the author retreated to his Scottish estate while plant chairman Henry Clay Frick cut wages, locked out union steelworkers behind barbed wire, and hired armed Pinkerton guards at the Homestead Works in 1892.",
+          "isCorrect": true,
+          "explanation": "Correct. The essay's author was steel magnate Andrew Carnegie. Just three years after publishing 'Wealth' (1889), Carnegie traveled to his castle in Scotland while giving his hard-line partner Henry Clay Frick carte blanche to break the Amalgamated Association of Iron and Steel Workers at Carnegie's flagship Homestead, Pennsylvania mill in July 1892—imposing 12-hour days and lower wages. Many steel towns subsequently refused or protested 'blood-stained' Carnegie libraries built with profits squeezed from non-union twelve-hour shifts."
+        },
+        {
+          "id": "C",
+          "text": "Sleeping-car magnate George Pullman required employees to rent homes in his company town south of Chicago and refused to cut high company rents after slashing factory wages by twenty-five percent in 1894.",
+          "isCorrect": false,
+          "distractorType": "Actor Misattribution (George Pullman's 1894 Strike, Not Andrew Carnegie)",
+          "explanation": "Incorrect. Although George Pullman's coercive company town also exposed the dark side of Gilded Age corporate paternalism during the 1894 Pullman Strike, Pullman manufactured palace railcars in Illinois, whereas the 1889 essayist was Pittsburgh steelmaker Andrew Carnegie."
+        },
+        {
+          "id": "D",
+          "text": "Wall Street banker J. P. Morgan organized an international banking syndicate in 1895 to bail out the U.S. Treasury's depleted gold reserve with $65 million in gold coin in return for discounted thirty-year government bonds resold at a steep profit.",
+          "isCorrect": false,
+          "distractorType": "Actor Misattribution (J. P. Morgan's 1895 Treasury Bailout, Not Carnegie)",
+          "explanation": "Incorrect. The 1895 gold bond syndicate involved financier J. P. Morgan and President Grover Cleveland (infuriating Populists and silver Democrats), not the steel industrialist who authored the 1889 philanthropy essay."
+        }
+      ],
+      "keyTakeaway": "Sourcing Andrew Carnegie's 'Gospel of Wealth' (1889) requires weighing his genuine philanthropy ($350+ million for libraries, universities, and peace endowments) against how that surplus was generated: long twelve-hour workdays, tariff protection, and the violent crushing of steel unionism at Homestead (1892).",
+      "testTip": "On APUSH Sourcing (HIPP: Historical Context, Intended Audience, Purpose, Point of View) questions, ask *why* a billionaire steelmaker in 1889—just three years after Haymarket and amid rising socialist/Populist critiques—wanted to persuade educated readers that concentrated wealth could serve the public good without labor unions or state redistribution."
+    },
+    {
+      "id": "q_u6_27",
+      "unit": 6,
+      "topic": "6.8",
+      "topicTitle": "Responses to Industrialism: Social Darwinism, Gospel of Wealth & Social Gospel",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_2",
+      "stem": "How did urban Protestant 'Social Gospel' ministers—such as Washington Gladden and Walter Rauschenbusch—challenge both the 'Gospel of Wealth' in the 1889 excerpt and traditional nineteenth-century evangelical revivalism?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urban evangelist Dwight L. Moody and hymn-leader Ira Sankey staged non-denominational mass revivals across industrial cities in the 1870s and 1880s, preaching that earth was a 'wrecked vessel' from which preachers must rescue individual souls before Christ's return.",
+          "isCorrect": false,
+          "distractorType": "Theological Contrast (Describes Moody's Premillennial Individualism, Not Social Gospel)",
+          "explanation": "Incorrect. Dwight L. Moody's conservative urban revivalism focused on individual conversion and personal morality rather than structural economic reform—representing the exact traditional evangelical stance that Social Gospel ministers sought to move beyond."
+        },
+        {
+          "id": "B",
+          "text": "Conservative Protestant Fundamentalists organized Bible conferences defending scriptural inerrancy against German 'higher criticism' and lobbied Southern legislatures to outlaw the teaching of Darwinian human evolution in public high schools.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Theological Shift (Period 7 — 1920s Fundamentalism / Scopes Trial)",
+          "explanation": "Incorrect. The Fundamentalist-Modernist anti-evolution campaign (culminating in Tennessee's 1925 Butler Act and Scopes Trial) peaked in the 1920s (Period 7); by contrast, Social Gospel ministers were theological *modernists* who accepted evolutionary science while rejecting Social Darwinist ethics."
+        },
+        {
+          "id": "C",
+          "text": "Social Gospel theologians contended that building the Kingdom of God on earth required Christians to confront systemic corporate sin rather than await elite philanthropy, endorsing labor unions, living wages, abolition of child labor, and municipal tenement regulation.",
+          "isCorrect": true,
+          "explanation": "Correct. Do not confuse Carnegie's 'Gospel of Wealth' (millionaire philanthropy after laissez-faire accumulation) with the Protestant 'Social Gospel'! Ministers like Washington Gladden (Applied Christianity, 1886—one of the first prominent clergymen to defend workers' right to unionize and strike), Charles Sheldon (In His Steps: 'What Would Jesus Do?', 1896), and Walter Rauschenbusch (working in Manhattan's impoverished 'Hell's Kitchen' in the 1890s) argued that salvation was social as well as individual: unbridled capitalism bred institutional sin, obligating Christians and the state to enact living wages, eight-hour days, child-labor bans, and safe housing—directly inspiring Progressive reformers and the Salvation Army's urban social ministries."
+        },
+        {
+          "id": "D",
+          "text": "Antebellum evangelist Charles Grandison Finney preached across upstate New York's 'Burned-Over District' during the 1830s that free moral agents could choose salvation and achieve Christian perfection through voluntary temperance and immediate abolitionism.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 4 — Second Great Awakening Perfectionism, 1830s)",
+          "explanation": "Incorrect. Although Finney's antebellum Second Great Awakening served as an earlier ancestor of Protestant social reform, it occurred in Period 4 (1830s) around chattel slavery and temperance rather than addressing Gilded Age corporate industrialism and labor unions."
+        }
+      ],
+      "keyTakeaway": "Never confuse the **Gospel of Wealth** (Andrew Carnegie's secular business essay defending laissez-faire competition + private billionaire philanthropy for libraries/universities) with the **Social Gospel** (Protestant ministers like Washington Gladden and Walter Rauschenbusch applying Christian ethics to fight poverty, child labor, slums, and anti-union exploitation).",
+      "testTip": "'Gospel of Wealth' vs. 'Social Gospel' is one of the top 5 look-alike vocabulary traps on the entire APUSH exam—anchor 'Gospel of Wealth' = Carnegie (libraries) and 'Social Gospel' = Gladden/Rauschenbusch (Christian support for unions & Progressive labor laws)."
+    },
+    {
+      "id": "q_u6_28",
+      "unit": 6,
+      "topic": "6.8",
+      "topicTitle": "Responses to Industrialism: Social Darwinism, Gospel of Wealth & Social Gospel",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "How did the U.S. Supreme Court translate laissez-faire economic orthodoxy into binding federal constitutional law during the 1880s and 1890s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Under Chief Justice John Marshall in Dartmouth College v. Woodward, the Court invoked the Article I Contract Clause to shield private corporate charters from unilateral alteration by state legislatures.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 4 — Marshall Court Contract Clause, 1819)",
+          "explanation": "Incorrect. Dartmouth College v. Woodward was decided in 1819 (Period 4) under the Article I Contract Clause, whereas Gilded Age conservative jurisprudence relied primarily on the Fourteenth Amendment, narrow Commerce Clause readings, and limits on federal direct taxation."
+        },
+        {
+          "id": "B",
+          "text": "In Munn v. Illinois, Chief Justice Morrison Waite upheld Midwestern Granger laws capping grain-elevator storage fees on the common-law doctrine that private property 'clothed with a public interest' remained subject to state police regulation.",
+          "isCorrect": false,
+          "distractorType": "Opposite Judicial Direction (1877 Ruling Upheld Regulation Before Conservative Shift)",
+          "explanation": "Incorrect. Munn v. Illinois (1877) *rejected* railroad and elevator owners' laissez-faire Fourteenth Amendment claims and *upheld* state economic regulation—a permissive stance from which the increasingly conservative Fuller Court retreated in the late 1880s and 1890s."
+        },
+        {
+          "id": "C",
+          "text": "In West Coast Hotel Co. v. Parrish, a 5–4 majority abandoned economic 'freedom of contract' dogma by upholding Washington State's minimum-wage statute for women workers amid the Great Depression.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift & Reversal (Period 7 — 1937 New Deal 'Switch in Time')",
+          "explanation": "Incorrect. West Coast Hotel v. Parrish (1937) *ended* the laissez-faire substantive due process era during the New Deal, more than forty years after the 1890s."
+        },
+        {
+          "id": "D",
+          "text": "Conservative justices shielded corporate 'persons' under Fourteenth Amendment substantive due process, gutted Sherman Antitrust prosecution of manufacturing trusts in United States v. E. C. Knight Co. (1895), and struck down the federal income tax in Pollock (1895).",
+          "isCorrect": true,
+          "explanation": "Correct. Beginning with Santa Clara County v. Southern Pacific Railroad (1886) and Chicago, Milwaukee & St. Paul Railway v. Minnesota (1890), the Court repurposed the Fourteenth Amendment—originally ratified in 1868 to protect formerly enslaved African Americans—into a shield for corporate 'persons' against 'unreasonable' state rate and labor regulations ('substantive due process'). In 1895 alone, Chief Justice Melville Fuller's Court issued a conservative trifecta: U.S. v. E. C. Knight Co. (holding that refining 98% of the nation's sugar was intrastate 'manufacturing,' not interstate 'commerce' reachable by the Sherman Antitrust Act), Pollock v. Farmers' Loan & Trust Co. (striking down the 2% income tax on high earners in the 1894 Wilson-Gorman Tariff, later overturned by the 16th Amendment in 1913), and In re Debs (upholding anti-union injunctions)."
+        }
+      ],
+      "keyTakeaway": "During the Gilded Age, the Fourteenth Amendment was simultaneously gutted as a shield for African American civil rights (Civil Rights Cases 1883, Plessy 1896, Williams 1898) and expanded as a shield for corporate property ('corporate personhood' & substantive due process), climaxing in the 1895 conservative Court trifecta (E. C. Knight, Pollock, In re Debs).",
+      "testTip": "Remember why Progressives later had to ratify the **Sixteenth Amendment (1913)** for a federal income tax: in *Pollock v. Farmers' Loan & Trust Co.* (1895), the Gilded Age Supreme Court struck down Congress's 1894 modest 2% income tax as an unapportioned 'direct tax'!"
+    },
+    {
+      "id": "q_u6_29",
+      "unit": 6,
+      "topic": "6.9",
+      "topicTitle": "Gilded Age Politics, Agrarian Revolt & the Populist Party",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_4",
+      "stem": "Why did the Western and Southern farmers who adopted the 1892 platform excerpted above place such urgent emphasis on 'the free and unlimited coinage of silver and gold at the present legal ratio of 16 to 1'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Post-Civil War deflation under the de facto gold standard ('Crime of '73') forced farmers to repay fixed mortgages with scarcer, higher-valued dollars while crop prices plunged, so 16-to-1 bimetallism promised inflation and debt relief.",
+          "isCorrect": true,
+          "explanation": "Correct. Between 1865 and 1896, global mechanization and newly farmed lands in the American West, Argentina, Russia, and Canada flooded world grain and cotton markets, driving wheat and cotton prices down by roughly two-thirds while the U.S. population and output outpaced the stagnant supply of gold coin (after Congress halted silver dollar coinage in the Coinage Act of 1873—dubbed the 'Crime of '73'—and resumed gold specie payments in 1879). Chronic *deflation* enriched Eastern creditors holding gold-backed bonds and mortgages while crushing indebted farmers (who had to harvest twice as many bushels of wheat or bales of cotton to pay off the same $1,000 mortgage). Unlimited coinage of abundant western silver at 16 ounces of silver to 1 ounce of gold would expand the money supply, raise farm commodity prices, and ease real debt burdens."
+        },
+        {
+          "id": "B",
+          "text": "High protective schedules under the McKinley Tariff of 1890 forced commercial farmers to purchase domestic twine, barbed wire, and harvesters at artificially inflated prices from protected industrial trusts while selling cotton and wheat in competitive global markets.",
+          "isCorrect": false,
+          "distractorType": "True Agrarian Grievance / Wrong Policy Mechanism (Tariffs vs. 16:1 Silver Coinage)",
+          "explanation": "Incorrect. Although high protective tariffs (like the 1890 McKinley Tariff) were a completely real farmer grievance, tariff gouging explained agrarian support for lower import duties and a graduated income tax—*not* the monetary mechanics of 16-to-1 silver coinage."
+        },
+        {
+          "id": "C",
+          "text": "Twelve regional Federal Reserve Banks established under the Owen-Glass Act tightened seasonal rediscount interest rates and restricted Federal Reserve Notes during autumn harvest months across the Cotton Belt and Great Plains.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 7 — Federal Reserve Act of 1913)",
+          "explanation": "Incorrect. The Federal Reserve System was created twenty-one years *later* under Woodrow Wilson's Owen-Glass Federal Reserve Act of 1913 (specifically to create the 'elastic' currency credit system Gilded Age banking lacked); in 1892, the U.S. operated under the inflexible National Banking System created during the Civil War."
+        },
+        {
+          "id": "D",
+          "text": "Southern Farmers' Alliance economist Charles Macune's 'Subtreasury Plan' proposed building federal county warehouses where farmers could store nonperishable crops at harvest and borrow low-interest Treasury notes worth eighty percent of market value.",
+          "isCorrect": false,
+          "distractorType": "Distinct Populist Plank (Describes Warehouse Crop-Loan Plan, Not 16:1 Silver Coinage)",
+          "explanation": "Incorrect. Charles Macune's innovative Subtreasury Plan (1889)—allowing farmers to hold crops off glutted autumn markets while borrowing 1%–2% federal paper notes against stored grain and cotton—was a distinct credit/warehouse plank rather than explaining why farmers demanded 16-to-1 bimetallic silver coinage."
+        }
+      ],
+      "keyTakeaway": "Understand Gilded Age monetary politics in one rule: **Creditors/Bankers** wanted 'sound money' / **Gold Standard** (deflation increases the purchasing power of dollars repaid to lenders), whereas **Indebted Farmers & Western Silver Miners** wanted **Greenbacks & 16:1 Free Silver** (inflation raises crop prices and lets debtors repay fixed loans in cheaper, more abundant dollars).",
+      "testTip": "Track the silver statutes leading up to 1896: Coinage Act of 1873 ('Crime of '73' drops silver dollar) -> Bland-Allison Act of 1878 (limited Treasury silver purchases) -> Sherman Silver Purchase Act of 1890 (larger silver purchases, repealed under Grover Cleveland after the Panic of 1893, igniting the 1896 Bryan revolt!)."
+    },
+    {
+      "id": "q_u6_30",
+      "unit": 6,
+      "topic": "6.9",
+      "topicTitle": "Gilded Age Politics, Agrarian Revolt & the Populist Party",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_4",
+      "stem": "Although James B. Weaver won over one million popular votes and twenty-two electoral votes on the 1892 platform excerpted above before the third party collapsed nationally after 1896, what was the long-term legacy of its specific non-monetary demands between 1900 and 1920?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Congress enacted the Gold Standard Act of 1900 after Klondike, Australian, and South African gold discoveries expanded global bullion supplies, committing the United States dollar exclusively to gold redemption until 1933.",
+          "isCorrect": false,
+          "distractorType": "Monetary Defeat (Describes Rejection of Free Silver, Not Fate of Non-Monetary Planks)",
+          "explanation": "Incorrect. While the Gold Standard Act of 1900 (paired with new cyanide-process gold discoveries in Alaska and South Africa that naturally eased deflation) accurately describes how the *monetary* battle ended, the prompt specifically asks about the legacy of the 1892 platform's *non-monetary* institutional planks."
+        },
+        {
+          "id": "B",
+          "text": "Ohio quarry owner Jacob Coxey led an 'army' of unemployed workers on a march to Washington demanding $500 million in federal legal-tender greenbacks for municipal road-building jobs before Capitol police arrested him for walking on the grass.",
+          "isCorrect": false,
+          "distractorType": "Chronological Mismatch (Coxey's Army Occurred in 1894, Not 1900–1920)",
+          "explanation": "Incorrect. Coxey's Army marched on Washington in the spring of *1894* during the depths of the Panic of 1893 depression, rather than representing the 1900–1920 legislative legacy of the Omaha Platform."
+        },
+        {
+          "id": "C",
+          "text": "Major-party Progressives enacted core 1892 planks—including the graduated federal income tax (Sixteenth Amendment), direct election of U.S. Senators (Seventeenth Amendment), postal savings banks, and stronger railroad regulation.",
+          "isCorrect": true,
+          "explanation": "Correct. As historian Richard Hofstadter and subsequent scholars noted, Populism lost the battle of 1896 yet won much of the legislative war over the next twenty-five years once middle-class Progressives adopted what had seemed 'radical' in Omaha in 1892: the graduated federal income tax (16th Amendment & 1913 Revenue Act), direct election of U.S. Senators (17th Amendment, 1913—an Omaha Platform resolution), Postal Savings Banks (1910 under Taft), effective federal railroad rate regulation (Elkins Act 1903, Hepburn Act 1906, Mann-Elkins Act 1910), Australian secret ballots, initiative/referendum, and even a version of Macune's Subtreasury agricultural credit system in Woodrow Wilson's Warehouse Act and Federal Farm Loan Act of 1916!"
+        },
+        {
+          "id": "D",
+          "text": "Agriculture Department clerk Oliver Hudson Kelley founded the Patrons of Husbandry (the Grange) as an educational and social fraternity for isolated farm families before Midwestern chapters organized cooperative grain elevators in the 1870s.",
+          "isCorrect": false,
+          "distractorType": "Chronological Inversion (1867–1870s Grange Preceded 1892 Populists)",
+          "explanation": "Incorrect. Oliver Hudson Kelley founded the Grange in *1867*—serving as the organizational forerunner to the 1880s Farmers' Alliances and the 1892 Populist Party—not its post-1900 legacy."
+        }
+      ],
+      "keyTakeaway": "The 1892 Populist Omaha Platform served as the radical blueprint for early-20th-century Progressivism (Unit 7.4) and the New Deal: nearly every major Omaha plank *except* permanent nationalization of railroads/telegraphs and 16:1 free silver became federal law by 1916!",
+      "testTip": "Keep the three stages of late-19th-century agrarian organization in strict order: **The Grange** (1867–1870s: social clubs -> co-ops -> state Granger railroad laws) -> **Farmers' Alliances** (1880s: Southern, Northwestern, and Colored Farmers' Alliances; Macune's Subtreasury Plan) -> **People's / Populist Party** (1892 Omaha Platform: national third-party politics)."
+    },
+    {
+      "id": "q_u6_31",
+      "unit": 6,
+      "topic": "6.9",
+      "topicTitle": "Gilded Age Politics, Agrarian Revolt & the Populist Party",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u6_4",
+      "stem": "In 1896, the Democratic National Convention repudiated incumbent President Grover Cleveland, adopted the free-silver plank of the 1892 platform above, and nominated William Jennings Bryan—prompting the third party to endorse 'fusion' behind Bryan. Which factor was most decisive in Republican William McKinley's victory over Bryan in November 1896?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Independent Republican 'Mugwumps' bolted their party's ticket over Mulligan Letters railroad-graft revelations, swinging New York State after a Protestant minister insulted Democratic voters with the phrase 'Rum, Romanism, and Rebellion.'",
+          "isCorrect": false,
+          "distractorType": "Election Confusion (Describes Grover Cleveland's Narrow Victory Over Blaine in 1884)",
+          "explanation": "Incorrect. The Mugwump bolt against James G. Blaine and Rev. Samuel Burchard's 'Rum, Romanism, and Rebellion' gaffe decided the razor-thin *1884* presidential election in favor of Grover Cleveland, twelve years before 1896."
+        },
+        {
+          "id": "B",
+          "text": "Republican challenger Benjamin Harrison captured the Electoral College despite losing the national popular vote by outspending Democrats in swing states like Indiana and New York to defend high protective manufacturing tariffs.",
+          "isCorrect": false,
+          "distractorType": "Election Confusion (Describes Harrison's Defeat of Cleveland in 1888)",
+          "explanation": "Incorrect. This describes the *1888* election (in which Benjamin Harrison won the Electoral College while trailing Cleveland in popular votes); in 1896, William McKinley defeated Bryan decisively in *both* the popular vote (51% to 46.7%) and the Electoral College (271 to 176)."
+        },
+        {
+          "id": "C",
+          "text": "A bitter split between Progressive insurgents and conservative party regulars produced a competing third-party ticket that divided the Republican vote and allowed a minority plurality winner to sweep the Electoral College.",
+          "isCorrect": false,
+          "distractorType": "Election Confusion (Period 7 — 1912 Taft-Roosevelt 'Bull Moose' Split)",
+          "explanation": "Incorrect. The Republican Taft-Roosevelt schism handing victory to Woodrow Wilson occurred in *1912* (Period 7); in 1896 it was the *Democrats* who split ('Gold Democrats' vs. Bryan silverites) while Mark Hanna kept the GOP unified."
+        },
+        {
+          "id": "D",
+          "text": "Northeastern and Midwestern urban industrial wage workers feared silver inflation would raise food prices and rallied behind McKinley's gold standard and protective 'Full Dinner Pail' tariffs.",
+          "isCorrect": true,
+          "explanation": "Correct. To win the presidency, Populists and Bryanite Democrats needed a 'producer alliance' uniting Western/Southern farmers with Northern industrial workers. Instead, Bryan failed to carry a *single* state north of Virginia and east of the Mississippi (losing the entire urban-industrial core from Illinois and Ohio to New York and Massachusetts): factory wage-earners feared 16:1 silver inflation would shrink the purchasing power of their paychecks and raise bread prices, Catholic/liturgical 'wet' immigrants were alienated by Bryan's evangelical pietism, and GOP strategist Marcus Hanna raised an unprecedented $3.5+ million corporate war chest to promote McKinley's protective tariffs and 'Full Dinner Pail' prosperity—inaugurating a Fourth Party System of Republican national dominance lasting until 1932."
+        }
+      ],
+      "keyTakeaway": "The Election of 1896 was a watershed realigning election: Bryan swept the agrarian South and silver-mining/Great Plains West, while McKinley and campaign manager Mark Hanna forged a dominant urban-industrial Republican majority across the Northeast and Midwest by winning over urban workers and immigrants with 'sound money' (gold) and protective tariffs ('A Full Dinner Pail').",
+      "testTip": "Ask *why* urban factory workers rejected Bryan's 'Cross of Gold' appeal in 1896: inflation helps *debtors who sell crops* (farmers get higher prices for wheat), but hurts *urban wage earners who buy food* (groceries cost more before wages catch up)!"
+    },
+    {
+      "id": "q_u6_32",
+      "unit": 6,
+      "topic": "6.9",
+      "topicTitle": "Gilded Age Politics, Agrarian Revolt & the Populist Party",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following accurately describe the political consequences or implementation of major federal legislation during the Gilded Age between 1883 and 1895?\n\nI. Enacted after a disappointed office-seeker assassinated President James A. Garfield, the Pendleton Civil Service Reform Act of 1883 instituted competitive merit exams for covered federal posts and barred mandatory campaign kickbacks from civil servants, pushing party managers to rely more heavily on corporate campaign donors.\nII. Although the Sherman Antitrust Act of 1890 outlawed 'every contract, combination in the form of trust or otherwise, or conspiracy, in restraint of trade,' weak executive prosecution and the Supreme Court's narrow definition of commerce in United States v. E. C. Knight Co. (1895) left industrial mergers surging.\nIII. Amid the severe Panic of 1893 and a dangerous run on federal gold reserves, President Grover Cleveland pushed Congress to repeal the Sherman Silver Purchase Act of 1890, splitting the Democratic Party between Eastern 'Gold Bugs' and Western and Southern silverites.\nIV. Congress ratified the Sixteenth Amendment and enacted the Underwood-Simmons Act slashing protective tariff rates to their lowest levels since 1857 while replacing lost customs revenue with a constitutional graduated federal income tax.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits Statement III — 1893 Repeal of Sherman Silver Purchase Act)",
+          "explanation": "Incorrect. While Statements I (1883 Pendleton Act) and II (1890 Sherman Antitrust Act / 1895 E. C. Knight) are accurate, Statement III also occurred in 1893 and directly triggered the Democratic silver revolt of 1896."
+        },
+        {
+          "id": "B",
+          "text": "I, II, and III only",
+          "isCorrect": true,
+          "explanation": "Correct. Statements I, II, and III capture the central legislative dynamics of Gilded Age national politics (1883–1895): (I) Charles Guiteau's 1881 assassination of Garfield ('I am a Stalwart of the Stalwarts!') broke Stalwart-Half-Breed patronage deadlock and produced the 1883 Pendleton Act—which curtailed civil-service spoils while inadvertently deepening parties' financial dependence on big business; (II) the 1890 Sherman Antitrust Act proved largely symbolic against industrial trusts in the 1890s after U.S. v. E. C. Knight (1895); and (III) Cleveland's 1893 repeal of the 1890 Sherman Silver Purchase Act alienated agrarian Democrats and paved the way for Bryan's 1896 takeover. Statement IV describes Woodrow Wilson's 1913 'New Freedom' tariff and tax reforms in Period 7."
+        },
+        {
+          "id": "C",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Includes 1913 Sixteenth Amendment & Underwood-Simmons Tariff)",
+          "explanation": "Incorrect. Statement IV occurred in *1913* under President Woodrow Wilson (Period 7); during Period 6, tariffs remained high (McKinley Tariff 1890, Wilson-Gorman Tariff 1894, Dingley Tariff 1897) and the Supreme Court *invalidated* the 1894 income tax in Pollock (1895)."
+        },
+        {
+          "id": "D",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Omits 1883 Pendleton Act & Includes 1913 Underwood Tariff)",
+          "explanation": "Incorrect. This option omits the landmark Pendleton Civil Service Act of 1883 (Statement I) and includes the 1913 Sixteenth Amendment and Underwood-Simmons Tariff (Statement IV) from Period 7."
+        }
+      ],
+      "keyTakeaway": "Remember the 'Billion-Dollar Congress' of 1890 under Republican President Benjamin Harrison: in a single legislative logroll, Republicans passed the **McKinley Tariff of 1890** (ultra-high tariffs for Eastern manufacturers), the **Sherman Silver Purchase Act of 1890** (appeasing Western silver states), and the **Sherman Antitrust Act of 1890** (symbolic gesture to anti-monopoly voters)—triggering a massive Democratic midterm wave in 1890 and Populist surge in 1892!",
+      "testTip": "Do not confuse the **Sherman Antitrust Act (1890)** (banned combinations in restraint of trade) with the **Sherman Silver Purchase Act (1890)** (required Treasury monthly silver purchases paid in Treasury notes redeemable in gold OR silver, draining gold reserves during the Panic of 1893 until Cleveland repealed it)—both were named after Ohio Senator John Sherman!"
+    },
+    {
+      "id": "q_u7_01",
+      "unit": 7,
+      "topic": "7.2",
+      "topicTitle": "Imperialism Debates & the Spanish–American War (1898)",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_1",
+      "stem": "How did the United States federal government resolve the constitutional dilemma raised by the authors of the 1899 platform regarding the governance of newly acquired overseas populations?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Congress enacted the Teller Amendment of 1898 to prohibit permanent military administration over all former Spanish island possessions in the Pacific.",
+          "isCorrect": false,
+          "distractorType": "Geographic & Statutory Misattribution",
+          "explanation": "Incorrect. While the Teller Amendment (April 1898) was a real statutory provision, it applied exclusively to Cuba—disclaiming any U.S. intention to annex that Caribbean island—and did not bar the annexation or military governance of the Philippines, Guam, or Puerto Rico."
+        },
+        {
+          "id": "B",
+          "text": "In the Insular Cases (1901–1904), the Supreme Court ruled that full constitutional rights did not automatically extend to inhabitants of unincorporated territories.",
+          "isCorrect": true,
+          "explanation": "Correct. Addressing the exact conflict raised by the American Anti-Imperialist League—whether a constitutional republic could rule overseas subjects without their consent or full citizenship—the Supreme Court held in the Insular Cases (such as Downes v. Bidwell) that 'the Constitution does not automatically follow the flag' into unincorporated territories, leaving Congress broad discretion over territorial rights."
+        },
+        {
+          "id": "C",
+          "text": "Through the Open Door Notes of 1899–1900, the State Department placed former Spanish Pacific islands under a multilateral international trusteeship.",
+          "isCorrect": false,
+          "distractorType": "Policy Misapplication",
+          "explanation": "Incorrect. Secretary of State John Hay's Open Door Notes (1899–1900) requested equal commercial access and preservation of Chinese territorial integrity amid European and Japanese spheres of influence in China; the United States governed the Philippines unilaterally rather than under an international trusteeship."
+        },
+        {
+          "id": "D",
+          "text": "In Guinn v. United States (1915), the Supreme Court struck down statutory suffrage restrictions imposed by territorial governors in overseas dependencies.",
+          "isCorrect": false,
+          "distractorType": "Case Misattribution",
+          "explanation": "Incorrect. Guinn v. United States (1915) was a landmark NAACP-backed Supreme Court decision that invalidated Oklahoma's discriminatory 'grandfather clause' under the Fifteenth Amendment, not colonial voting restrictions in Pacific territories."
+        }
+      ],
+      "keyTakeaway": "While the American Anti-Imperialist League argued that ruling overseas subjects without their consent violated republican constitutionalism, the Supreme Court's Insular Cases (1901–1904) created the doctrine of 'unincorporated territories,' ruling that full constitutional protections did not automatically extend to inhabitants of newly annexed overseas possessions.",
+      "testTip": "Whenever an APUSH question asks whether 'the Constitution follows the flag' after 1898, connect the debate directly to the Insular Cases (1901–1904)."
+    },
+    {
+      "id": "q_u7_02",
+      "unit": 7,
+      "topic": "7.2",
+      "topicTitle": "Imperialism Debates & the Spanish–American War (1898)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_1",
+      "stem": "In addition to the republican principles emphasized in the 1899 platform, which pragmatic concern united prominent labor and Southern Democratic members of the coalition opposing annexation of the Pacific archipelago?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fear that annexing Pacific islands would violate the Rush–Bagot Demilitarization Treaty's limits on American naval tonnage in foreign waters.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Geographic Misattribution",
+          "explanation": "Incorrect. The Rush–Bagot Agreement (1817) demilitarized naval forces between the United States and British North America strictly on the Great Lakes and Lake Champlain, having no bearing on turn-of-the-century Pacific naval expansion."
+        },
+        {
+          "id": "B",
+          "text": "Concern that formal territorial acquisition would force the United States to abrogate the reciprocal tariff schedules of the Underwood Act.",
+          "isCorrect": false,
+          "distractorType": "Anachronism (1913 vs. 1899)",
+          "explanation": "Incorrect. The Underwood–Simmons Tariff was enacted fourteen years later under President Woodrow Wilson in 1913 to lower general tariff rates and institute a graduated federal income tax; in 1899, high protectionism prevailed under the Dingley Tariff of 1897."
+        },
+        {
+          "id": "C",
+          "text": "Anxiety that seizing former Spanish colonies would trigger automatic European military intervention under the 1904 Roosevelt Corollary.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Conceptual Inversion",
+          "explanation": "Incorrect. Issued five years later in 1904, the Roosevelt Corollary asserted unilateral U.S. 'international police power' in Latin America precisely to preempt European debt-collection interventions, not a European alliance to defend Spanish colonies."
+        },
+        {
+          "id": "D",
+          "text": "Opposition to incorporating large nonwhite populations whose cheap labor and tropical crops might undercut domestic workers and growers.",
+          "isCorrect": true,
+          "explanation": "Correct. Alongside idealists like Jane Addams, Mark Twain, and William James who invoked 'consent of the governed,' the Anti-Imperialist League drew support from AFL leader Samuel Gompers—who feared competition from cheap Filipino labor—and Southern Democrats like Benjamin Tillman, who opposed incorporating millions of nonwhite Asians into the American polity."
+        }
+      ],
+      "keyTakeaway": "The American Anti-Imperialist League forged an ideologically diverse coalition: while civic reformers argued that empire betrayed the Declaration of Independence, labor leaders feared low-wage immigrant competition and many Southern Democrats opposed incorporating nonwhite populations.",
+      "testTip": "Do not assume all anti-imperialists held egalitarian racial views; APUSH frequently tests how racial exclusion and labor protectionism coexisted alongside republican idealism inside the anti-imperialist coalition."
+    },
+    {
+      "id": "q_u7_03",
+      "unit": 7,
+      "topic": "7.2",
+      "topicTitle": "Imperialism Debates & the Spanish–American War (1898)",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_1",
+      "stem": "How did United States policy toward Cuba between 1898 and 1903 differ from the policy in the Pacific archipelago condemned by the authors of the excerpt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rather than annexing Cuba outright and fighting a protracted counterinsurgency, Washington conditioned military withdrawal on the Platt Amendment's protectorate terms.",
+          "isCorrect": true,
+          "explanation": "Correct. In the Philippines, the U.S. annexed the islands via the 1898 Treaty of Paris and waged the brutal Philippine–American War (1899–1902) against Emilio Aguinaldo's independence forces. In Cuba, bound by the 1898 Teller Amendment against outright annexation, Congress instead forced Cuba in 1901 to embed the Platt Amendment into its constitution—barring foreign treaties that impaired independence, limiting debt, leasing Guantánamo Bay, and authorizing U.S. military intervention."
+        },
+        {
+          "id": "B",
+          "text": "Through the Foraker Act of 1900, Congress organized Cuba as an unincorporated territory governed by a presidentially appointed civilian executive and council.",
+          "isCorrect": false,
+          "distractorType": "Statutory Misattribution (Puerto Rico vs. Cuba)",
+          "explanation": "Incorrect. The Foraker Act of 1900 established a civilian colonial government (with a U.S.-appointed governor and executive council) for Puerto Rico, not Cuba, which became a nominal republic constrained by the Platt Amendment."
+        },
+        {
+          "id": "C",
+          "text": "Under the Hay–Bunau-Varilla Treaty of 1903, the United States annexed a ten-mile-wide strip across central Cuba in perpetuity to construct a fortified interoceanic canal.",
+          "isCorrect": false,
+          "distractorType": "Geographic Misattribution (Panama vs. Cuba)",
+          "explanation": "Incorrect. The Hay–Bunau-Varilla Treaty of 1903 granted the United States sovereign control over the ten-mile-wide Canal Zone across the newly independent Republic of Panama after Panamanian secession from Colombia, not across Cuba."
+        },
+        {
+          "id": "D",
+          "text": "Pursuant to the Good Neighbor Policy, the McKinley administration immediately withdrew all occupation troops from Havana without retaining naval base leases.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1934 vs. 1901)",
+          "explanation": "Incorrect. The Good Neighbor Policy was inaugurated more than three decades later by President Franklin D. Roosevelt, whose administration abrogated most of the Platt Amendment in 1934 while still retaining the U.S. naval lease at Guantánamo Bay."
+        }
+      ],
+      "keyTakeaway": "Whereas the United States annexed the Philippines under the Treaty of Paris (sparking the Philippine–American War), it honored the letter of the 1898 Teller Amendment by not annexing Cuba—yet converted Cuba into a de facto U.S. protectorate via the 1901 Platt Amendment.",
+      "testTip": "Keep the Cuba pair sharp: the Teller Amendment (1898, promised NOT to annex Cuba before the war) vs. the Platt Amendment (1901, restricted Cuban sovereignty, leased Guantánamo Bay, and reserved a U.S. right to intervene after the war)."
+    },
+    {
+      "id": "q_u7_04",
+      "unit": 7,
+      "topic": "7.2",
+      "topicTitle": "Imperialism Debates & the Spanish–American War (1898)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Secretary of State John Hay's Open Door Notes (1899–1900) and President Theodore Roosevelt's 1904 Corollary to the Monroe Doctrine differed in method yet shared which underlying strategic objective?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Establishing mutual collective security alliances with Great Britain and France to contain German naval expansion across both the Atlantic and Pacific oceans.",
+          "isCorrect": false,
+          "distractorType": "Anachronistic Strategy (Cold War / WWI)",
+          "explanation": "Incorrect. Both policies operated unilaterally outside formal European military alliances; neither created a collective security pact with Britain and France, which the United States avoided throughout the pre-1917 era."
+        },
+        {
+          "id": "B",
+          "text": "Dismantling European colonial empires in Asia and the Caribbean by financing nationalist independence movements and abolishing foreign customs receiverships.",
+          "isCorrect": false,
+          "distractorType": "Factual Inversion",
+          "explanation": "Incorrect. Far from abolishing customs receiverships or financing anticolonial revolts, the Roosevelt Corollary actively imposed U.S.-run customs receiverships (as in the Dominican Republic) while the Open Door Notes worked alongside European powers to suppress China's anti-foreign Boxer Rebellion (1900)."
+        },
+        {
+          "id": "C",
+          "text": "Securing American commercial and financial access abroad while preventing rival imperial powers from establishing exclusive territorial dominance.",
+          "isCorrect": true,
+          "explanation": "Correct. Although their tools differed—multilateral diplomatic notes in China where U.S. military leverage was limited versus unilateral U.S. 'police power' and customs takeovers in the Caribbean—both the Open Door Notes and the Roosevelt Corollary aimed to keep foreign markets open to U.S. trade and investment while blocking European rivals from carving out exclusive spheres or territorial footholds."
+        },
+        {
+          "id": "D",
+          "text": "Renouncing armed military intervention in foreign debt disputes in favor of compulsory arbitration before the League of Nations Permanent Court of Justice.",
+          "isCorrect": false,
+          "distractorType": "Anachronism (Post-1919 Institution)",
+          "explanation": "Incorrect. The League of Nations and its Permanent Court of International Justice were not created until after World War I (and the U.S. never joined either); moreover, the Roosevelt Corollary explicitly justified preemptive U.S. intervention in Caribbean debt crises."
+        }
+      ],
+      "keyTakeaway": "Turn-of-the-century U.S. foreign policy adapted its tactics to regional power balances—using diplomatic Open Door Notes to preserve trade access in China while asserting unilateral military and fiscal 'police power' under the Roosevelt Corollary in the Caribbean.",
+      "testTip": "Compare how the Monroe Doctrine (1823) passively warned Europe to stay out of Latin America, whereas the Roosevelt Corollary (1904) transformed that warning into an active justification for U.S. intervention across the Caribbean."
+    },
+    {
+      "id": "q_u7_05",
+      "unit": 7,
+      "topic": "7.2",
+      "topicTitle": "Imperialism Debates & the Spanish–American War (1898)",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following accurately describes United States territorial and diplomatic measures between 1898 and 1917?\n\nI. Congress extended the Teller Amendment's ban on territorial annexation to the Philippines, guaranteeing immediate island independence upon Spain's surrender.\nII. The Jones–Shafroth Act of 1917 granted statutory United States citizenship to residents of Puerto Rico just prior to American entry into World War I.\nIII. The Gentlemen's Agreement of 1907–1908 granted unrestricted naturalization rights to Japanese laborers in exchange for Japanese recognition of U.S. rule in Guam.\nIV. Under President William Howard Taft's Dollar Diplomacy, Washington encouraged private American bankers to refinance sovereign debts in Nicaragua and railroad ventures in Manchuria.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Geographic Misapplication (Teller Amendment)",
+          "explanation": "Incorrect. Statement I is false: the Teller Amendment (1898) disclaimed annexation strictly with respect to Cuba, whereas the United States annexed the Philippines under the Treaty of Paris and fought a three-year war to suppress Emilio Aguinaldo's independence republic."
+        },
+        {
+          "id": "B",
+          "text": "II and IV only",
+          "isCorrect": true,
+          "explanation": "Correct. Statement II is true (the Jones–Shafroth Act of March 1917 extended statutory U.S. citizenship to Puerto Ricans). Statement IV is true (Taft and Secretary of State Philander Knox pursued Dollar Diplomacy in Nicaragua and Manchurian railways). Statement I is false because the Teller Amendment applied exclusively to Cuba rather than the Philippines, and Statement III is false because the Gentlemen's Agreement (1907–1908) curtailed Japanese labor migration without granting naturalization rights (while the separate 1908 Root–Takahira Agreement recognized Pacific territorial possessions)."
+        },
+        {
+          "id": "C",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Geographic Misapplication (Cuba vs. Philippines)",
+          "explanation": "Incorrect. While Statements II and IV are accurate, Statement I falsely extends Cuba's Teller Amendment to the Philippines, which Washington annexed outright in 1898."
+        },
+        {
+          "id": "D",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Diplomatic Conflation (Gentlemen's vs. Root-Takahira)",
+          "explanation": "Incorrect. Although Statements II and IV are accurate, Statement III reverses the effect of the Gentlemen's Agreement of 1907–1908, which restricted Japanese labor passports while leaving Asian immigrants ineligible for naturalization."
+        }
+      ],
+      "keyTakeaway": "Between 1898 and 1917, U.S. expansion combined formal annexation (Hawaii in 1898, Puerto Rico citizenship under the 1917 Jones–Shafroth Act) with informal financial leverage under Taft's Dollar Diplomacy in Latin America and China.",
+      "testTip": "Distinguish Theodore Roosevelt's two East Asian agreements with Japan: the Gentlemen's Agreement (1907–1908, informal curb on Japanese labor immigration vs. San Francisco school segregation) and the Root–Takahira Agreement (1908, mutual respect for Pacific possessions and the Open Door in China)."
+    },
+    {
+      "id": "q_u7_06",
+      "unit": 7,
+      "topic": "7.3",
+      "topicTitle": "The Progressive Movement & Muckrakers (Roosevelt, Taft, Wilson)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "The legislative response to Upton Sinclair's 1906 novel The Jungle best illustrates which broader characteristic of national Progressive Era reform?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Middle-class reformers translated radical critiques of industrial capitalism into federal consumer-protection laws that stabilized corporate markets.",
+          "isCorrect": true,
+          "explanation": "Correct. Sinclair wrote The Jungle as a socialist exposé of wage exploitation and dangerous working conditions among immigrant meatpackers ('I aimed at the public's heart, and by accident I hit it in the stomach'). Middle-class readers and President Theodore Roosevelt responded not by socializing industry, but by passing the Meat Inspection Act and Pure Food and Drug Act (1906)—federal regulatory measures that protected consumers and actually helped major meatpackers restore export credibility."
+        },
+        {
+          "id": "B",
+          "text": "Congressional progressives bypassed federal regulatory commissions by nationalizing interstate railroad and meatpacking trusts under public ownership.",
+          "isCorrect": false,
+          "distractorType": "Ideological Misattribution (Socialism vs. Progressivism)",
+          "explanation": "Incorrect. Unlike Eugene V. Debs's Socialist Party of America, mainstream Progressive presidents (Roosevelt, Taft, and Wilson) rejected nationalizing private industries, favoring expert regulatory oversight and antitrust enforcement to preserve regulated capitalism."
+        },
+        {
+          "id": "C",
+          "text": "Investigative journalists persuaded the Supreme Court in Lochner v. New York (1905) to uphold mandatory maximum-hour statutes for all industrial workers.",
+          "isCorrect": false,
+          "distractorType": "Judicial Outcome Inversion",
+          "explanation": "Incorrect. In Lochner v. New York (1905), the conservative Supreme Court struck down—rather than upheld—a New York ten-hour workday law for bakers as an unconstitutional infringement on 'liberty of contract' under the Fourteenth Amendment (though it later upheld women's hour limits in Muller v. Oregon, 1908)."
+        },
+        {
+          "id": "D",
+          "text": "Federal labor mediators responded to muckraking exposés by enacting the Wagner Act to guarantee collective bargaining rights for immigrant packinghouse unions.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Second New Deal 1935 vs. 1906)",
+          "explanation": "Incorrect. Federal statutory protection for union organizing and collective bargaining was not enacted until the National Labor Relations (Wagner) Act of 1935 during Franklin D. Roosevelt's Second New Deal, nearly thirty years after The Jungle."
+        }
+      ],
+      "keyTakeaway": "Muckraking journalism galvanized middle-class public opinion, channeling outrage over industrial abuses into pragmatic federal regulation—such as the 1906 Meat Inspection and Pure Food and Drug Acts—rather than socialist transformation.",
+      "testTip": "Know the core Muckraker pairs: Upton Sinclair (The Jungle -> Meat Inspection & Pure Food and Drug Acts), Ida Tarbell (History of the Standard Oil Company -> antitrust action), Jacob Riis (How the Other Half Lives -> urban tenement reform), and Lincoln Steffens (The Shame of the Cities -> municipal machine corruption)."
+    },
+    {
+      "id": "q_u7_07",
+      "unit": 7,
+      "topic": "7.3",
+      "topicTitle": "The Progressive Movement & Muckrakers (Roosevelt, Taft, Wilson)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "How did Woodrow Wilson's 'New Freedom' legislative program of 1913–1914 depart most directly from Republican economic policies of the late nineteenth century?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It suspended federal antitrust prosecutions in exchange for corporate adoption of industry-wide fair-competition price and wage codes.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (NIRA 1933 vs. New Freedom)",
+          "explanation": "Incorrect. Suspending antitrust laws in favor of government-backed industry codes of fair competition was the centerpiece of the National Industrial Recovery Act (NIRA) of 1933 during FDR's First New Deal, not Wilson's 1913–1914 New Freedom."
+        },
+        {
+          "id": "B",
+          "text": "It reestablished a single privately controlled national bank in Philadelphia while restoring bimetallic free-silver coinage at a 16-to-1 ratio.",
+          "isCorrect": false,
+          "distractorType": "Statutory Mischaracterization",
+          "explanation": "Incorrect. Rather than creating a single private central bank (like the Second Bank of the U.S.) or adopting William Jennings Bryan's 1896 16-to-1 free-silver platform, the Federal Reserve Act of 1913 created twelve regional Federal Reserve Banks supervised by a presidentially appointed Federal Reserve Board to provide an elastic currency."
+        },
+        {
+          "id": "C",
+          "text": "It raised protective import duties through the Payne–Aldrich Tariff while empowering the Interstate Commerce Commission to set railroad rates.",
+          "isCorrect": false,
+          "distractorType": "Administration Conflation (Taft/TR vs. Wilson)",
+          "explanation": "Incorrect. The Payne–Aldrich Tariff (1909) was signed by Republican President William Howard Taft (splitting the GOP), and the Hepburn Act (1906) empowered the ICC to set maximum railroad rates under Theodore Roosevelt."
+        },
+        {
+          "id": "D",
+          "text": "It attacked the 'triple wall of privilege' by slashing protective tariffs, creating a decentralized Federal Reserve system, and exempting unions from antitrust prosecution.",
+          "isCorrect": true,
+          "explanation": "Correct. Reversing decades of Gilded Age GOP high tariffs (McKinley/Dingley Tariffs), rigid National Banking Act currency, and judicial use of the 1890 Sherman Antitrust Act against labor unions, Wilson's New Freedom enacted the Underwood Tariff of 1913 (sharp tariff cuts + graduated income tax), the Federal Reserve Act of 1913, and the Clayton Antitrust Act of 1914 (strengthening anti-monopoly rules while declaring that human labor was not a commodity subject to antitrust injunctions)."
+        }
+      ],
+      "keyTakeaway": "Woodrow Wilson's 'New Freedom' targeted the 'triple wall of privilege'—tariffs, banking, and trusts—via the Underwood Tariff (1913), the Federal Reserve Act (1913), the Federal Trade Commission Act (1914), and the Clayton Antitrust Act (1914).",
+      "testTip": "Contrast the Sherman Antitrust Act of 1890 (vague wording frequently used by federal courts to break labor strikes, as in the 1894 Pullman Strike) with the Clayton Antitrust Act of 1914 (which Samuel Gompers hailed as labor's 'Magna Carta' because it exempted peaceful strikes and boycotts from antitrust prosecution)."
+    },
+    {
+      "id": "q_u7_08",
+      "unit": 7,
+      "topic": "7.3",
+      "topicTitle": "The Progressive Movement & Muckrakers (Roosevelt, Taft, Wilson)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "The bitter Progressive Era controversy over damming California's Hetch Hetchy Valley (1908–1913) crystallized a fundamental ideological division between which two environmental approaches?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Western Populist advocates of unrestricted free-range grazing on public lands versus corporate timber syndicates seeking railroad land grants.",
+          "isCorrect": false,
+          "distractorType": "Misidentified Conflict",
+          "explanation": "Incorrect. Commercial ranchers and timber corporations generally opposed federal withdrawal of public lands altogether, whereas the Hetch Hetchy fight pitted two rival wings of the environmental movement—conservationists and preservationists—against each other."
+        },
+        {
+          "id": "B",
+          "text": "New Deal planners at the Tennessee Valley Authority promoting federal hydroelectric power versus private utility holding companies led by Wendell Willkie.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Regional Shift (1930s TVA)",
+          "explanation": "Incorrect. The Tennessee Valley Authority (TVA) battle against private utility companies occurred in the 1930s across the Southeast during the New Deal, twenty years after Congress authorized the Hetch Hetchy dam in Yosemite National Park via the Raker Act of 1913."
+        },
+        {
+          "id": "C",
+          "text": "Utilitarian conservationists favoring scientific, multi-use resource management versus preservationists defending unspoiled wilderness from development.",
+          "isCorrect": true,
+          "explanation": "Correct. Chief Forester Gifford Pinchot (supported by Theodore Roosevelt and Woodrow Wilson) championed utilitarian 'wise-use' conservation—managing public water and forests efficiently for 'the greatest good for the greatest number,' including damming Hetch Hetchy inside Yosemite National Park to supply San Francisco's municipal water. By contrast, Sierra Club founder John Muir led preservationists who insisted sacred natural landscapes should remain completely untouched by commercial or municipal engineering."
+        },
+        {
+          "id": "D",
+          "text": "Suburban ecological activists demanding toxic-chemical bans under the Environmental Protection Agency versus western reclamation irrigation districts.",
+          "isCorrect": false,
+          "distractorType": "Anachronism (Period 8 Environmentalism)",
+          "explanation": "Incorrect. Modern ecology activism focused on synthetic chemical pollution (inspired by Rachel Carson's 1962 Silent Spring) and the creation of the EPA (1970) emerged in Period 8, not the Progressive Era."
+        }
+      ],
+      "keyTakeaway": "Progressive Era environmentalism split into two camps: utilitarian conservationists like Gifford Pinchot and Theodore Roosevelt (who favored scientific, sustainable federal resource use under the U.S. Forest Service and Newlands Reclamation Act) and preservationists like John Muir (who fought to keep wilderness areas like Hetch Hetchy untouched).",
+      "testTip": "Never treat 'conservation' and 'preservation' as synonyms on the APUSH exam: Pinchot/TR = conservation (planned, sustainable human use); Muir/Sierra Club = preservation (protecting nature intact from human alteration)."
+    },
+    {
+      "id": "q_u7_09",
+      "unit": 7,
+      "topic": "7.3",
+      "topicTitle": "The Progressive Movement & Muckrakers (Roosevelt, Taft, Wilson)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "In founding the Niagara Movement (1905) and helping launch the NAACP (1909), W. E. B. Du Bois broke most sharply from Booker T. Washington's 1895 'Atlanta Compromise' by advocating which strategy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Organizing mass working-class emigration to West Africa alongside Black-owned steamship lines completely separate from white political institutions.",
+          "isCorrect": false,
+          "distractorType": "Leader Conflation (Marcus Garvey vs. Du Bois)",
+          "explanation": "Incorrect. Pan-African separatism, 'Back to Africa' rhetoric, and the Black Star Line steamship venture belonged to Marcus Garvey and the Universal Negro Improvement Association (UNIA) in the late 1910s and 1920s—a program Du Bois sharply criticized."
+        },
+        {
+          "id": "B",
+          "text": "Demanding immediate restoration of Fourteenth and Fifteenth Amendment civil and voting rights through litigation and higher education.",
+          "isCorrect": true,
+          "explanation": "Correct. Rejecting Booker T. Washington's accommodationist counsel to temporarily defer political agitation and social equality in favor of Tuskegee-style industrial/vocational training, Du Bois argued in The Souls of Black Folk (1903) that economic progress was impossible without the ballot and civil equality, calling on an educated 'Talented Tenth' and the NAACP's legal team to challenge Jim Crow disenfranchisement in federal court."
+        },
+        {
+          "id": "C",
+          "text": "Threatening a massive wartime march of defense workers on Washington, D.C., unless the president issued an executive order banning job bias.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Leader Shift (Randolph 1941)",
+          "explanation": "Incorrect. It was labor leader A. Philip Randolph—head of the Brotherhood of Sleeping Car Porters—who organized the threatened 1941 March on Washington Movement, pressuring President Franklin D. Roosevelt to issue Executive Order 8802."
+        },
+        {
+          "id": "D",
+          "text": "Launching coordinated nonviolent lunch-counter sit-ins and interstate 'Freedom Rides' to compel federal enforcement of bus desegregation rulings.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 8 Civil Rights, 1960–1961)",
+          "explanation": "Incorrect. Mass student sit-ins (SNCC, 1960) and CORE's Freedom Rides (1961) were direct-action tactics of the post–World War II Civil Rights Movement in Period 8, half a century after the founding of the NAACP."
+        }
+      ],
+      "keyTakeaway": "Amid Progressive Era indifference to Jim Crow segregation—including Woodrow Wilson's segregation of federal agencies—W. E. B. Du Bois and Ida B. Wells-Barnett helped found the NAACP (1909) to fight lynching and disenfranchisement directly in court, challenging Booker T. Washington's gradualist economic accommodation.",
+      "testTip": "Pair three distinct Black leadership models in Period 7: Booker T. Washington (vocational self-help & temporary political accommodation), W. E. B. Du Bois / NAACP (constitutional litigation, voting rights, 'Talented Tenth'), and Marcus Garvey / UNIA (1920s Black nationalism & economic separatism)."
+    },
+    {
+      "id": "q_u7_10",
+      "unit": 7,
+      "topic": "7.3",
+      "topicTitle": "The Progressive Movement & Muckrakers (Roosevelt, Taft, Wilson)",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following accurately describes the Progressive Era constitutional amendments ratified between 1913 and 1920?\n\nI. The Sixteenth Amendment authorized a graduated federal income tax, overcoming the Supreme Court's 1895 invalidation of peacetime income taxation in Pollock v. Farmers' Loan & Trust Co.\nII. The Seventeenth Amendment transferred the selection of United States Senators from state legislatures to direct popular vote, fulfilling a longstanding Populist and Progressive anti-corruption demand.\nIII. The Nineteenth Amendment prohibited gender-based denial of suffrage nationwide after both state-by-state NAWSA lobbying and militant White House picketing during World War I.\nIV. The Eighteenth Amendment outlawed poll taxes and literacy tests in federal primaries, dismantling Southern Democratic disenfranchisement mechanisms.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I, II, and III only",
+          "isCorrect": true,
+          "explanation": "Correct. Statements I, II, and III accurately describe the Sixteenth (1913, federal income tax), Seventeenth (1913, direct election of U.S. Senators), and Nineteenth (1920, women's suffrage following Carrie Chapman Catt's NAWSA 'Winning Plan' and Alice Paul's National Woman's Party protests) Amendments. Statement IV is false: the Eighteenth Amendment (1919) established national Prohibition of alcohol manufacture, sale, and transport; federal poll taxes were not barred until the Twenty-Fourth Amendment (1964), and white primaries were struck down in Smith v. Allwright (1944)."
+        },
+        {
+          "id": "B",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Amendment Misattribution (18th vs. 24th Amendment)",
+          "explanation": "Incorrect. Statement IV falsely attributes anti-poll-tax and voting-rights provisions to the Eighteenth Amendment (1919), which actually enacted national Prohibition of intoxicating liquors."
+        },
+        {
+          "id": "C",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits 16th Amendment)",
+          "explanation": "Incorrect. While Statements II and III are accurate, this option omits Statement I: the Sixteenth Amendment (1913) explicitly empowered Congress to levy an unapportioned income tax, overturning Pollock v. Farmers' Loan & Trust Co. (1895)."
+        },
+        {
+          "id": "D",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits 19th Amendment)",
+          "explanation": "Incorrect. In addition to the Sixteenth and Seventeenth Amendments (1913), the Nineteenth Amendment was ratified in August 1920 as the culmination of Progressive Era women's suffrage mobilization."
+        }
+      ],
+      "keyTakeaway": "The four Progressive Era Amendments—16th (income tax, 1913), 17th (direct election of Senators, 1913), 18th (Prohibition, 1919), and 19th (women's suffrage, 1920)—embedded Populist fiscal/democratic demands and moral/suffrage crusades directly into the U.S. Constitution, while leaving Southern Jim Crow disenfranchisement intact.",
+      "testTip": "Notice the continuity from Period 6 Populism to Period 7 Progressivism: both the graduated income tax (16th) and direct election of Senators (17th) originated in the 1892 Omaha Platform of the Populist Party before middle-class Progressives carried them to ratification in 1913."
+    },
+    {
+      "id": "q_u7_11",
+      "unit": 7,
+      "topic": "7.4",
+      "topicTitle": "World War I: Neutrality, Mobilization, Home Front & Versailles",
+      "skill": "Claims and Evidence in Sources",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_2",
+      "stem": "The constitutional doctrine articulated in the March 1919 opinion directly upheld federal prosecutions brought under which wartime statute?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Sedition Act of 1798, enacted by Federalists during the Quasi-War with France to punish malicious writings against the president.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1798 vs. 1917)",
+          "explanation": "Incorrect. Although the 1798 Sedition Act also criminalized anti-government speech during an international crisis, it expired in March 1801 without ever being reviewed by the U.S. Supreme Court."
+        },
+        {
+          "id": "B",
+          "text": "The Smith Alien Registration Act of 1940, making it a federal crime to advocate the violent overthrow of the United States government.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (WWII/Cold War Statute)",
+          "explanation": "Incorrect. Enacted twenty-one years later on the eve of World War II, the Smith Act of 1940 targeted fascist and Communist Party organizers (upheld in Dennis v. United States, 1951), not World War I anti-draft pamphleteers."
+        },
+        {
+          "id": "C",
+          "text": "The Espionage Act of 1917, penalizing interference with military recruitment, conscription, or the loyalty of American armed forces.",
+          "isCorrect": true,
+          "explanation": "Correct. In Schenck v. United States (March 1919), Justice Oliver Wendell Holmes Jr. formulated the 'clear and present danger' test to unanimously uphold Socialist Party secretary Charles Schenck's conviction under the Espionage Act of 1917 (later expanded by the Sedition Act of 1918) for mailing anti-draft circulars to conscripts."
+        },
+        {
+          "id": "D",
+          "text": "The McCarran Internal Security Act of 1950, requiring subversive groups to register with the Attorney General during wartime.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Second Red Scare 1950)",
+          "explanation": "Incorrect. Passed over President Harry Truman's veto during the Korean War and Second Red Scare in 1950, the McCarran Act targeted Communist-action organizations more than three decades after this 1919 ruling."
+        }
+      ],
+      "keyTakeaway": "In Schenck v. United States (1919), the Supreme Court unanimously upheld the Espionage Act of 1917, establishing that First Amendment speech protections narrow during wartime whenever words pose a 'clear and present danger' of substantive harm such as obstructing the draft.",
+      "testTip": "Connect the wartime civil-liberties arc across APUSH: 1798 Sedition Act (Early Republic) -> Lincoln's suspension of habeas corpus / Ex parte Milligan (Civil War) -> Espionage & Sedition Acts / Schenck v. U.S. (WWI) -> Executive Order 9066 / Korematsu v. U.S. (WWII)."
+    },
+    {
+      "id": "q_u7_12",
+      "unit": 7,
+      "topic": "7.4",
+      "topicTitle": "World War I: Neutrality, Mobilization, Home Front & Versailles",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_2",
+      "stem": "In the immediate aftermath of the conflict referenced in the excerpt (1919–1920), wartime curtailment of dissent carried over into peacetime most directly through which development?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Senator Joseph McCarthy's televised Senate hearings into alleged Communist espionage inside the State Department and the United States Army.",
+          "isCorrect": false,
+          "distractorType": "Red Scare Conflation (Second Red Scare 1950–1954)",
+          "explanation": "Incorrect. Senator Joseph McCarthy's anti-Communist investigations occurred during the Second Red Scare of the early 1950s following World War II and the start of the Cold War, not after World War I."
+        },
+        {
+          "id": "B",
+          "text": "Congressional creation of the House Un-American Activities Committee to subpoena suspected Hollywood screenwriters and New Deal federal relief officials.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1938/1947 HUAC)",
+          "explanation": "Incorrect. HUAC (the Dies Committee) was established in 1938 during the late New Deal and conducted its famous Hollywood blacklist hearings in 1947 during the early Cold War."
+        },
+        {
+          "id": "C",
+          "text": "President Grover Cleveland's deployment of federal troops and sweeping labor injunctions to crush the American Railway Union's nationwide boycott.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1894 Pullman Strike)",
+          "explanation": "Incorrect. President Cleveland intervened with federal troops and Sherman Act injunctions against Eugene V. Debs's American Railway Union during the Pullman Strike of 1894, twenty-five years earlier."
+        },
+        {
+          "id": "D",
+          "text": "Attorney General A. Mitchell Palmer's warrantless raids, mass arrests, and summary deportations of suspected immigrant radicals amid postwar strikes.",
+          "isCorrect": true,
+          "explanation": "Correct. Fueled by wartime '100 percent Americanism' (promoted by George Creel's Committee on Public Information), the 1917 Bolshevik Revolution, over 3,600 strikes in 1919 (Seattle General Strike, Boston Police Strike, Steel Strike), and anarchist mail bombings, the First Red Scare (1919–1920) culminated in the Palmer Raids—orchestrated by A. Mitchell Palmer and young J. Edgar Hoover—arresting thousands of suspected anarchists and Communists and deporting hundreds (such as Emma Goldman) aboard the USS Buford."
+        }
+      ],
+      "keyTakeaway": "Wartime suppression of dissent did not end with the 1918 armistice; combined with severe 1919 inflation, massive labor strikes, anarchist bombings, and fear of Bolshevism, it seamlessly fueled the First Red Scare and the 1919–1920 Palmer Raids.",
+      "testTip": "Always distinguish the First Red Scare (1919–1920: Bolshevik Revolution, 1919 strikes, anarchist bombings, A. Mitchell Palmer Raids, targeting immigrant radicals/IWW) from the Second Red Scare (late 1940s–1950s: Cold War espionage fears, Truman Loyalty Order, HUAC, McCarthyism)."
+    },
+    {
+      "id": "q_u7_13",
+      "unit": 7,
+      "topic": "7.4",
+      "topicTitle": "World War I: Neutrality, Mobilization, Home Front & Versailles",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_2",
+      "stem": "Unlike the coercive statutory penalties applied to antiwar speech in the excerpt, how did the Wilson administration primarily mobilize industrial production and civilian food conservation between 1917 and 1918?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It relied largely on business-government voluntarism, patriotic publicity campaigns, price incentives, and negotiated temporary labor truces.",
+          "isCorrect": true,
+          "explanation": "Correct. Compared with World War II's mandatory rationing and command conversion, WWI economic agencies relied heavily on voluntary cooperation backed by patriotic pressure and lucrative incentives: Bernard Baruch's War Industries Board coordinated corporate allocation voluntarily, Herbert Hoover's Food Administration promoted voluntary 'Meatless Mondays' and 'Wheatless Wednesdays' alongside high farm price guarantees rather than ration books, and the National War Labor Board traded union recognition and eight-hour days for voluntary no-strike pledges."
+        },
+        {
+          "id": "B",
+          "text": "It issued mandatory consumer ration coupon books through the Office of Price Administration while banning all civilian automobile manufacturing.",
+          "isCorrect": false,
+          "distractorType": "War Mobilization Conflation (WWII vs. WWI)",
+          "explanation": "Incorrect. The Office of Price Administration (OPA), mandatory civilian ration coupon books, and a complete ban on civilian passenger car manufacturing were hallmarks of World War II mobilization (1942–1945), not World War I."
+        },
+        {
+          "id": "C",
+          "text": "It financed nearly ninety percent of wartime military expenditures by raising protective customs duties under the Fordney–McCumber Tariff Act.",
+          "isCorrect": false,
+          "distractorType": "Fiscal & Chronological Misattribution",
+          "explanation": "Incorrect. The Wilson administration financed World War I roughly two-thirds through Liberty Bond drives and one-third through progressive income and excess-profits taxes (War Revenue Acts of 1917–1918); the Fordney–McCumber Tariff was enacted later by Republicans in 1922."
+        },
+        {
+          "id": "D",
+          "text": "It enacted the Smith–Connally Act to impose thirty-day strike cooling-off periods and permanently nationalized U.S. Steel plants.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (WWII 1943 Statute)",
+          "explanation": "Incorrect. The Smith–Connally War Labor Disputes Act was enacted over FDR's veto in 1943 during World War II following John L. Lewis's coal miners' strikes, and the federal government never permanently nationalized U.S. Steel."
+        }
+      ],
+      "keyTakeaway": "During World War I, federal agencies such as Bernard Baruch's War Industries Board, Herbert Hoover's Food Administration, and the National War Labor Board expanded executive coordination largely through voluntary corporate partnerships, patriotic persuasion, and temporary labor concessions.",
+      "testTip": "Compare WWI vs. WWII home-front economics: Hoover's WWI Food Administration used voluntary 'Meatless/Wheatless' campaigns and price supports, whereas FDR's WWII Office of Price Administration (OPA) enforced mandatory price ceilings and ration stamps."
+    },
+    {
+      "id": "q_u7_14",
+      "unit": 7,
+      "topic": "7.4",
+      "topicTitle": "World War I: Neutrality, Mobilization, Home Front & Versailles",
+      "skill": "Sourcing and Situation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_3",
+      "stem": "The constitutional and diplomatic impasse illustrated in the November 1919 exchange resulted primarily from which disagreement between the two political camps?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Senate Irreconcilables demanded that the treaty expand Article X so American troops would automatically enforce colonial self-determination across Asia.",
+          "isCorrect": false,
+          "distractorType": "Faction Position Inversion",
+          "explanation": "Incorrect. Senate 'Irreconcilables' (led by William Borah, Hiram Johnson, and Robert La Follette) opposed U.S. membership in the League of Nations under ANY terms precisely to avoid overseas military commitments, not to expand Article X."
+        },
+        {
+          "id": "B",
+          "text": "Reservationists insisted that Congress retain sole constitutional authority over military commitments rather than accept automatic collective security obligations.",
+          "isCorrect": true,
+          "explanation": "Correct. Led by Senate Foreign Relations Committee Chairman Henry Cabot Lodge, Republican 'Reservationists' did not necessarily reject a modified League outright, but insisted on Reservation 2 to protect Congress's Article I war-declaring prerogative against Article X's pledge to preserve members' territorial integrity. President Woodrow Wilson refused to compromise, instructing loyal Senate Democrats to vote against the treaty with the Lodge Reservations attached—guaranteeing its defeat."
+        },
+        {
+          "id": "C",
+          "text": "Administration Democrats refused to ratify the treaty unless Allied powers first canceled all wartime loans owed to private American commercial banks.",
+          "isCorrect": false,
+          "distractorType": "Issue Misattribution (1920s War Debts)",
+          "explanation": "Incorrect. Throughout the 1920s, the U.S. government adamantly insisted that Britain and France repay their wartime loans rather than cancel them, and loyal Wilsonian Democrats supported unamended treaty ratification."
+        },
+        {
+          "id": "D",
+          "text": "Republican senators rejected the Versailles peace treaty because it omitted reparations payments from Germany and restored the prewar imperial borders of Austria-Hungary.",
+          "isCorrect": false,
+          "distractorType": "Treaty Provision Inversion",
+          "explanation": "Incorrect. In reality, the Treaty of Versailles imposed heavy financial reparations and the 'war-guilt' clause (Article 231) on Germany while dismantling the Austro-Hungarian Empire into successor states such as Czechoslovakia and Yugoslavia."
+        }
+      ],
+      "keyTakeaway": "The U.S. Senate defeated the Treaty of Versailles in 1919–1920 because Henry Cabot Lodge's Reservationists demanded explicit protection of Congress's constitutional war power against League Covenant Article X, while an uncompromising Woodrow Wilson ordered Senate Democrats to vote down the modified treaty.",
+      "testTip": "Know all three Senate factions in the 1919–1920 Versailles fight: Wilsonian Internationalists (ratify as written), Lodge Reservationists (ratify ONLY with constitutional/Monroe Doctrine safeguards on Article X), and Borah/Johnson Irreconcilables (reject League membership unconditionally)."
+    },
+    {
+      "id": "q_u7_15",
+      "unit": 7,
+      "topic": "7.4",
+      "topicTitle": "World War I: Neutrality, Mobilization, Home Front & Versailles",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_3",
+      "stem": "Prior to the postwar debate shown in the excerpt, which sequence of events in early 1917 most directly propelled President Woodrow Wilson to ask Congress for a declaration of war?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The sinking of the British liner Lusitania off Ireland and Germany's refusal to issue any diplomatic pledge restricting submarine attacks on passenger vessels.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1915–1916 vs. 1917)",
+          "explanation": "Incorrect. The Lusitania was sunk nearly two years earlier in May 1915, and Germany temporarily defused war with the United States via the Arabic (1915) and Sussex (May 1916) Pledges promising not to sink unarmed merchant/passenger ships without warning—allowing Wilson to campaign in 1916 on 'He Kept Us Out of War.'"
+        },
+        {
+          "id": "B",
+          "text": "Austria-Hungary's assassination crisis in Sarajevo combined with British naval seizures of neutral American cotton shipments bound for Central European ports.",
+          "isCorrect": false,
+          "distractorType": "Causal & Chronological Misattribution",
+          "explanation": "Incorrect. Following Sarajevo in 1914, Wilson proclaimed strict U.S. neutrality, and although Britain's Royal Navy blockaded German ports and seized American cargoes, British interference caused property disputes rather than loss of American lives and never led the U.S. to fight Britain."
+        },
+        {
+          "id": "C",
+          "text": "Congressional enactment of 'Cash-and-Carry' arms revisions followed by an executive agreement trading fifty American destroyers for British Caribbean bases.",
+          "isCorrect": false,
+          "distractorType": "War Conflation (WWII 1939–1940 vs. WWI 1917)",
+          "explanation": "Incorrect. Both the 'Cash-and-Carry' Neutrality Act (November 1939) and the Destroyers-for-Bases deal (September 1940) were steps taken by President Franklin D. Roosevelt prior to World War II, not World War I."
+        },
+        {
+          "id": "D",
+          "text": "Germany's resumption of unrestricted submarine warfare and British interception of a secret German cable proposing a military alliance with Mexico.",
+          "isCorrect": true,
+          "explanation": "Correct. Gambling it could starve Britain before American troops arrived, Imperial Germany revoked the Sussex Pledge and resumed unrestricted U-boat warfare on February 1, 1917, sinking several U.S. merchant ships. Coupled with publication of the intercepted Zimmermann Telegram—promising Mexico recovery of Texas, New Mexico, and Arizona if it joined Germany against the U.S.—these provocations led Wilson to request a declaration of war in April 1917."
+        }
+      ],
+      "keyTakeaway": "While deep U.S. financial and commercial ties to the Allied Powers tilted American neutrality between 1914 and 1916, the immediate triggers for U.S. entry into World War I in April 1917 were Germany's resumption of unrestricted submarine warfare and the Zimmermann Telegram.",
+      "testTip": "Do not pick the Lusitania (May 1915) as the IMMEDIATE trigger for the April 1917 declaration of war! Nearly two years separated the Lusitania from U.S. entry because the 1916 Sussex Pledge temporarily paused unrestricted U-boat attacks until February 1917."
+    },
+    {
+      "id": "q_u7_16",
+      "unit": 7,
+      "topic": "7.5",
+      "topicTitle": "1920s Innovations, Consumer Culture & Great Migration / Harlem Renaissance",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "During the 1920s, how did large industrial employers deploy 'welfare capitalism' alongside mass-production innovations such as the moving assembly line?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Corporations partnered with the Congress of Industrial Organizations to institute mandatory union-shop contracts and automatic cost-of-living raises.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Late-1930s/1940s CIO)",
+          "explanation": "Incorrect. The Congress of Industrial Organizations (CIO) did not form until 1935, and 1920s corporations fiercely resisted independent unions through open-shop drives ('the American Plan') and yellow-dog contracts."
+        },
+        {
+          "id": "B",
+          "text": "Manufacturers lobbied Congress to pass the Fair Labor Standards Act establishing a national minimum wage and forty-hour workweek across factories.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Second New Deal 1938)",
+          "explanation": "Incorrect. Private employers in the 1920s opposed federal wage-and-hour mandates; the Fair Labor Standards Act was enacted in 1938 near the end of Franklin D. Roosevelt's Second New Deal."
+        },
+        {
+          "id": "C",
+          "text": "Firms offered modest company-sponsored benefits, stock plans, and internal employee councils to reduce turnover and deter independent labor unionization.",
+          "isCorrect": true,
+          "explanation": "Correct. Combining Frederick Winslow Taylor's scientific management and Henry Ford's moving assembly line with 'welfare capitalism,' major 1920s corporations offered selective fringe benefits—paid vacations, company cafeterias, recreational leagues, limited profit-sharing, and management-controlled 'company unions'—alongside aggressive 'American Plan' open-shop campaigns, contributing to a sharp drop in independent union membership during the 1920s."
+        },
+        {
+          "id": "D",
+          "text": "Automakers decentralized fabrication into rural artisan workshops to shield skilled craft guilds from the repetitive pace of scientific management.",
+          "isCorrect": false,
+          "distractorType": "Factual Inversion",
+          "explanation": "Incorrect. Ford's River Rouge complex epitomized massive vertical and horizontal centralization, subdividing production into deskilled, repetitive assembly-line tasks governed by Taylorist time-and-motion efficiency rather than artisan craft autonomy."
+        }
+      ],
+      "keyTakeaway": "In the 1920s, mass production (Fordism and Taylorism), installment credit, radio networks, and national advertising fueled a mass consumer economy, while corporate 'welfare capitalism' and open-shop 'American Plan' drives weakened independent labor unions until the Great Depression obliterated voluntary company benefits.",
+      "testTip": "Remember why union membership FELL during the prosperous 1920s: a combination of 1919 Red Scare anti-union backlash, pro-business GOP courts, the open-shop 'American Plan,' and corporate 'welfare capitalism.'"
+    },
+    {
+      "id": "q_u7_17",
+      "unit": 7,
+      "topic": "7.5",
+      "topicTitle": "1920s Innovations, Consumer Culture & Great Migration / Harlem Renaissance",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which combination of developments best explains both the rapid acceleration of the First Great Migration (1915–1929) and the eruption of the 'Red Summer' urban violence of 1919?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mechanical cotton-picker displacement of Southern tenants and Southern resistance to the Supreme Court's school desegregation mandate in Brown v. Board.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Post-1945 Second Great Migration)",
+          "explanation": "Incorrect. Widespread mechanical cotton harvesting and Brown v. Board of Education (1954) belonged to the post–World War II era (Period 8) and the Second Great Migration, not 1915–1929."
+        },
+        {
+          "id": "B",
+          "text": "Southern sharecropping hardship and wartime drops in European immigration drew Black workers north, sparking white backlash over jobs and housing as soldiers returned.",
+          "isCorrect": true,
+          "explanation": "Correct. Push factors in the Jim Crow South (disenfranchisement, racial terror/lynching, sharecropping debt, and boll weevil crop destruction) converged with powerful Northern pull factors when World War I cut off European immigration and created acute labor shortages in Chicago, Detroit, Pittsburgh, and New York factories. In 1919, demobilization of millions of troops, postwar layoffs, and white defense of segregated neighborhood boundaries triggered deadly race riots across more than two dozen cities (most notably Chicago), where Black residents—including WWI veterans—fought back in organized self-defense."
+        },
+        {
+          "id": "C",
+          "text": "Federal Homestead Act land grants in Midwestern cities and New Deal Agricultural Adjustment Act acreage reductions that evicted Black tenant farmers.",
+          "isCorrect": false,
+          "distractorType": "Chronological Conflation (1862 & 1933)",
+          "explanation": "Incorrect. The Homestead Act (1862) distributed western rural farmland rather than urban industrial jobs, and the Agricultural Adjustment Act (AAA) evictions of Southern sharecroppers occurred in the mid-1930s, fourteen years after the Red Summer of 1919."
+        },
+        {
+          "id": "D",
+          "text": "Sunbelt defense-aerospace recruitment in California and white working-class resentment against Fair Employment Practices Committee hiring quotas.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (WWII Second Great Migration)",
+          "explanation": "Incorrect. Mass Black migration to West Coast shipyards and aircraft plants (Los Angeles, Oakland, Seattle) and FDR's Fair Employment Practices Committee (FEPC, 1941) occurred during World War II's Second Great Migration, whereas the First Great Migration flowed primarily to Northern and Midwestern industrial hubs."
+        }
+      ],
+      "keyTakeaway": "Triggered by Jim Crow oppression, boll weevil devastation, and WWI Northern factory labor shortages after European immigration halted, the First Great Migration transformed African Americans into a growing urban, Northern electorate and cultural force—even amid fierce Northern housing segregation and the 1919 Red Summer riots.",
+      "testTip": "Distinguish the First Great Migration (1910s–1920s, primarily South -> Northeast/Midwest industrial cities like Chicago, New York/Harlem, Detroit) from the Second Great Migration (1940s–1960s, larger in scale, expanding heavily to West Coast/California defense cities as well as the North)."
+    },
+    {
+      "id": "q_u7_18",
+      "unit": 7,
+      "topic": "7.5",
+      "topicTitle": "1920s Innovations, Consumer Culture & Great Migration / Harlem Renaissance",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Following ratification of the Nineteenth Amendment in 1920, how did political and economic patterns among American women evolve over the course of the 1920s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "While clerical employment and social autonomy grew, women rarely voted as a monolithic bloc and split over protective labor laws versus an Equal Rights Amendment.",
+          "isCorrect": true,
+          "explanation": "Correct. Although Congress initially feared a unified female voting bloc and passed the Sheppard–Towner Maternity and Infancy Act (1921), women largely voted along existing class, regional, ethnic, and party lines (leading Congress to defund Sheppard–Towner by 1929). Meanwhile, single young women expanded into 'pink-collar' clerical, retail, and telephone jobs and challenged Victorian mores, while the feminist movement fractured between Alice Paul's National Woman's Party—proposing the 1923 Equal Rights Amendment—and social feminists (like Florence Kelley and the League of Women Voters) who feared an ERA would invalidate hard-won Muller v. Oregon state workplace protections for working-class women."
+        },
+        {
+          "id": "B",
+          "text": "Unified cross-party female voting blocs secured rapid state ratification of Alice Paul's Equal Rights Amendment and federal equal-pay laws across heavy manufacturing.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Outcome Inversion",
+          "explanation": "Incorrect. Introduced in 1923, the Equal Rights Amendment did not pass Congress until 1972 (and fell short of state ratification deadlines), nor did women win federal equal-pay legislation until the Equal Pay Act of 1963."
+        },
+        {
+          "id": "C",
+          "text": "Passage of the Nineteenth Amendment immediately enfranchised Southern Black women in state elections by superseding state poll taxes and literacy tests.",
+          "isCorrect": false,
+          "distractorType": "Legal Misinterpretation (Jim Crow Continuity)",
+          "explanation": "Incorrect. Just as Southern states circumvented the Fifteenth Amendment for Black men, Jim Crow poll taxes, literacy tests, white primaries, and intimidation systematically disenfranchised most Southern Black women after 1920 until the Voting Rights Act of 1965."
+        },
+        {
+          "id": "D",
+          "text": "Married middle-class women entered heavy industrial steel and auto assembly jobs in record numbers, permanently displacing male breadwinners before 1929.",
+          "isCorrect": false,
+          "distractorType": "Demographic & Chronological Misattribution",
+          "explanation": "Incorrect. In the 1920s, wage-earning women remained concentrated in gender-segregated 'pink-collar' clerical, teaching, nursing, textile, and domestic roles, and most middle-class white women still left paid work upon marriage; married women's surge into heavy defense manufacturing occurred during World War II."
+        }
+      ],
+      "keyTakeaway": "In the 1920s, the 'New Woman' gained formal suffrage, expanded access to white-collar clerical work, birth-control advocacy (Margaret Sanger), and urban social freedom, yet gender-segregated wages persisted, Southern Black women remained disenfranchised under Jim Crow, and feminists split over the 1923 Equal Rights Amendment.",
+      "testTip": "Remember why many Progressive female labor reformers OPPOSED Alice Paul's 1923 Equal Rights Amendment: they feared strict legal sameness would wipe out state maximum-hour and minimum-wage protections enacted specifically for female factory workers."
+    },
+    {
+      "id": "q_u7_19",
+      "unit": 7,
+      "topic": "7.5",
+      "topicTitle": "1920s Innovations, Consumer Culture & Great Migration / Harlem Renaissance",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Beneath the booming stock market and consumer output of the mid-1920s, which structural economic weakness persisted throughout the Harding and Coolidge administrations and deepened the eventual Great Depression?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Runaway double-digit consumer inflation combined with chronic crude-oil embargoes that paralyzed domestic automobile manufacturing.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1970s Stagflation)",
+          "explanation": "Incorrect. Double-digit inflation and OPEC oil embargoes characterized 1970s 'stagflation' in Period 8; consumer prices in the mid-to-late 1920s were relatively flat while domestic oil production boomed."
+        },
+        {
+          "id": "B",
+          "text": "Punitive wartime marginal income-tax rates retained by Treasury Secretary Andrew Mellon that starved corporate capital investment.",
+          "isCorrect": false,
+          "distractorType": "Policy Inversion (Mellon Revenue Acts)",
+          "explanation": "Incorrect. Treasury Secretary Andrew Mellon Persuaded Congress in the Revenue Acts of 1921, 1924, and 1926 to slash top marginal income and estate tax rates from over 70 percent down to 25 percent—fueling speculative investment among the wealthy rather than starving capital."
+        },
+        {
+          "id": "C",
+          "text": "Unilateral cancellation of Allied World War I debts alongside zero-tariff trade treaties that flooded American markets with European goods.",
+          "isCorrect": false,
+          "distractorType": "Policy Inversion (Fordney-McCumber Tariff)",
+          "explanation": "Incorrect. Far from enacting free trade or canceling war debts, Republicans passed the high-protectionist Fordney–McCumber Tariff (1922), making it harder for European Allies to earn dollars through exports to repay U.S. war loans."
+        },
+        {
+          "id": "D",
+          "text": "Chronic agricultural overproduction, falling crop prices, rural bank failures, and maldistribution of purchasing power.",
+          "isCorrect": true,
+          "explanation": "Correct. After European agriculture recovered from World War I while tractors boosted U.S. acreage yields, crop prices plummeted throughout the 1920s (and President Coolidge twice vetoed the McNary–Haugen Farm Relief Bill), causing thousands of rural bank failures. Meanwhile, productivity gains far outpaced wages, leaving consumer demand overly reliant on installment credit and margin speculation."
+        }
+      ],
+      "keyTakeaway": "American farmers experienced the Great Depression nearly a decade early: collapsing post-WWI export demand, tractor-driven overproduction, high protective tariffs (Fordney–McCumber, 1922), Coolidge's vetoes of McNary–Haugen price supports, and extreme wealth concentration left the 1920s economy brittle long before October 1929.",
+      "testTip": "If an APUSH prompt asks which sector did NOT share in 1920s 'Coolidge prosperity,' look immediately to agriculture (alongside coal mining and New England textiles)."
+    },
+    {
+      "id": "q_u7_20",
+      "unit": 7,
+      "topic": "7.5",
+      "topicTitle": "1920s Innovations, Consumer Culture & Great Migration / Harlem Renaissance",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following accurately characterizes African American cultural, labor, and political movements during the 1920s?\n\nI. Harlem Renaissance writers and artists such as Langston Hughes, Zora Neale Hurston, and Aaron Douglas celebrated vernacular Black culture and 'New Negro' self-assertion rather than genteel assimilation.\nII. Rejecting Black economic separatism, Marcus Garvey's Universal Negro Improvement Association (UNIA) merged into the NAACP to litigate Supreme Court voting-rights test cases.\nIII. A. Philip Randolph organized the Brotherhood of Sleeping Car Porters in 1925, forging a durable link between Black trade unionism and civil rights advocacy.\nIV. Following the Supreme Court's 1926 decision in Corrigan v. Buckley, Northern municipal housing authorities abolished private racially restrictive covenants.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Leader & Movement Conflation (Garvey vs. Du Bois)",
+          "explanation": "Incorrect. Statement II reverses Marcus Garvey's ideology: Garvey's UNIA championed Black economic nationalism, racial separatism, and pan-Africanism (including the Black Star Line), clashing bitterly with W. E. B. Du Bois and the integrationist, court-focused NAACP."
+        },
+        {
+          "id": "B",
+          "text": "I, II, and III only",
+          "isCorrect": false,
+          "distractorType": "Ideological Inversion (UNIA vs. NAACP)",
+          "explanation": "Incorrect. Although Statements I and III are accurate, Statement II falsely claims Marcus Garvey's UNIA rejected separatism and merged with its chief ideological rival, the NAACP."
+        },
+        {
+          "id": "C",
+          "text": "I and III only",
+          "isCorrect": true,
+          "explanation": "Correct. Statement I accurately describes the Harlem Renaissance ('New Negro' movement articulated by Alain Locke). Statement III accurately identifies A. Philip Randolph's 1925 founding of the Brotherhood of Sleeping Car Porters. Statement II is false because Marcus Garvey's UNIA promoted pan-African separatism and Black-owned business rather than merging into the integrationist NAACP, and Statement IV is false because Corrigan v. Buckley (1926) permitted private racially restrictive housing covenants (which stood until Shelley v. Kraemer in 1948)."
+        },
+        {
+          "id": "D",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Multiple Inversions (Garvey & Corrigan v. Buckley)",
+          "explanation": "Incorrect. Only Statement III is accurate here: Garvey's UNIA opposed NAACP integrationism (Statement II), and Corrigan v. Buckley upheld rather than abolished private racially restrictive covenants in 1926 (Statement IV)."
+        }
+      ],
+      "keyTakeaway": "During the 1920s, Northern urbanization catalyzed three vital African American currents simultaneously: the artistic flowering of the Harlem Renaissance, Marcus Garvey's mass pan-African nationalism (UNIA), and A. Philip Randolph's Black labor unionism (Brotherhood of Sleeping Car Porters).",
+      "testTip": "Watch out for the myth that the 1920s North lacked legal or institutional segregation: private racially restrictive housing covenants and redlining confined Black migrants to dense urban neighborhoods like Harlem and Chicago's South Side—ironically concentrating the creative audiences and political base of the Harlem Renaissance."
+    },
+    {
+      "id": "q_u7_21",
+      "unit": 7,
+      "topic": "7.6",
+      "topicTitle": "1920s Cultural & Political Controversies (Nativism, Scopes, Prohibition)",
+      "skill": "Sourcing and Situation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_4",
+      "stem": "In Section 11 of the May 1924 statute, why did Congress deliberately shift the census baseline backward to 1890 rather than retaining the 1910 census baseline used in the Emergency Quota Act of 1921?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To drastically curtail immigration from Southern and Eastern Europe while favoring Northern and Western Europeans.",
+          "isCorrect": true,
+          "explanation": "Correct. Because the massive wave of 'New Immigrants'—predominantly Catholic and Jewish newcomers from Italy, Poland, Russia, and Austria-Hungary—arrived largely between 1890 and 1914, shifting the baseline backward from 3% of the 1910 Census (Emergency Quota Act of 1921) to 2% of the 1890 Census in the National Origins (Johnson–Reed) Act of 1924 intentionally slashed Southern and Eastern European quotas by over 80 percent while allocating most slots to Great Britain, Ireland, and Germany."
+        },
+        {
+          "id": "B",
+          "text": "To repeal the Chinese Exclusion Act of 1882 by establishing equal numeric quotas for East Asian wartime allies across the Pacific.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1943 Magnuson Act vs. 1924)",
+          "explanation": "Incorrect. Rather than repealing Asian exclusion, Section 13(c) of the 1924 Act ('no alien ineligible to citizenship') tightened it by completely barring Japanese immigration as well; Congress did not repeal the Chinese Exclusion Act until the Magnuson Act of 1943 when China was a World War II ally."
+        },
+        {
+          "id": "C",
+          "text": "To prioritize refugee admissions for displaced victims of totalitarian persecution under the Displaced Persons Act framework.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Post-WWII 1948 Statute)",
+          "explanation": "Incorrect. The 1924 Act contained no humanitarian refugee category—a rigidity that later trapped European Jewish refugees fleeing Nazi Germany in the 1930s; Congress did not pass the Displaced Persons Act until 1948 after World War II."
+        },
+        {
+          "id": "D",
+          "text": "To abolish national-origin quotas altogether in favor of family reunification preferences and skilled occupational categories.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1965 Hart-Celler Act)",
+          "explanation": "Incorrect. Abolishing the discriminatory national-origins quota system in favor of family reunification and occupational skills was the landmark achievement of Lyndon B. Johnson's Immigration and Nationality (Hart–Celler) Act of 1965."
+        }
+      ],
+      "keyTakeaway": "The National Origins (Johnson–Reed) Act of 1924 weaponized demographic statistics—lowering quotas from 3% of the 1910 Census to 2% of the 1890 Census—specifically to choke off 'New Immigration' from Southern and Eastern Europe while completely excluding Asian immigrants.",
+      "testTip": "Always ask WHY 1890 appears in the 1924 National Origins Act: 1890 was the last U.S. census taken BEFORE Southern and Eastern European 'New Immigration' surpassed 'Old Immigration' from Northern and Western Europe."
+    },
+    {
+      "id": "q_u7_22",
+      "unit": 7,
+      "topic": "7.6",
+      "topicTitle": "1920s Cultural & Political Controversies (Nativism, Scopes, Prohibition)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_4",
+      "stem": "What best accounts for Congress's decision in Section 4(c) of the 1924 statute to classify immigrants born in Mexico and other Western Hemisphere nations as 'non-quota immigrants'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bilateral commitments signed under the wartime Bracero Program obligating the federal government to subsidize Mexican contract farmworkers.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1942 WWII Bracero Program)",
+          "explanation": "Incorrect. The U.S.–Mexico Bracero Program was negotiated eighteen years later in 1942 to alleviate acute World War II agricultural labor shortages, not in 1924."
+        },
+        {
+          "id": "B",
+          "text": "Ratification of the Montevideo Convention under the Good Neighbor Policy abolishing passport controls across all Pan-American republics.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift & Statutory Mischaracterization",
+          "explanation": "Incorrect. FDR's Good Neighbor Policy and the Montevideo Convention (1933) renounced unilateral U.S. military intervention in Latin America nine years later, and the 1924 Act concurrently created the U.S. Border Patrol along with visa fees and medical inspections."
+        },
+        {
+          "id": "C",
+          "text": "Supreme Court precedent in Ozawa v. United States (1922) mandating unrestricted hemispherical mobility under the Fourteenth Amendment.",
+          "isCorrect": false,
+          "distractorType": "Case Misattribution",
+          "explanation": "Incorrect. Takao Ozawa v. United States (1922) ruled that Japanese immigrants were ineligible for naturalized U.S. citizenship under the Naturalization Act—the exact legal hook Congress used in Section 13(c) of the 1924 Act to ban Japanese entry."
+        },
+        {
+          "id": "D",
+          "text": "Intense lobbying by Southwestern agribusiness, railroad, and mining employers who depended on low-wage Mexican labor after European immigration fell.",
+          "isCorrect": true,
+          "explanation": "Correct. Even as nativists clamored for global restriction, powerful California, Texas, and Arizona commercial growers, railroads, and copper mines argued that cutting off European labor made seasonal Mexican workers indispensable. Consequently, Congress exempted Western Hemisphere nations from numerical quotas in 1924—fueling major growth of Mexican American communities in the 1920s before local and federal officials reversed course via coercive 'Mexican Repatriation' drives during the Great Depression."
+        }
+      ],
+      "keyTakeaway": "While the 1924 National Origins Act slammed the door on Southern/Eastern Europe and Asia, it exempted Western Hemisphere nations from numerical quotas at the behest of Southwestern agribusiness and railroads—making Mexico one of the largest sources of U.S. immigration during the 1920s.",
+      "testTip": "Memorize the three distinct regional treatments in the 1924 National Origins Act: (1) Southern/Eastern Europe = severely cut via 1890 census quotas; (2) East/South Asia = completely barred as 'aliens ineligible to citizenship'; (3) Western Hemisphere (Mexico/Latin America/Canada) = exempt from numerical quotas due to agribusiness lobbying."
+    },
+    {
+      "id": "q_u7_23",
+      "unit": 7,
+      "topic": "7.6",
+      "topicTitle": "1920s Cultural & Political Controversies (Nativism, Scopes, Prohibition)",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_4",
+      "stem": "The nativist climate that produced the May 1924 immigration statute was also reflected most clearly during the 1920s in which domestic controversy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The conviction and execution of Julius and Ethel Rosenberg on federal charges of transmitting atomic-weapons secrets to Soviet intelligence agents.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Cold War 1951–1953)",
+          "explanation": "Incorrect. The trial (1951) and execution (1953) of Julius and Ethel Rosenberg occurred during the Cold War's Second Red Scare following Soviet atomic testing, nearly three decades after the 1920s."
+        },
+        {
+          "id": "B",
+          "text": "The trial and 1927 execution of Italian-born anarchists Nicola Sacco and Bartolomeo Vanzetti amid intense anti-immigrant and antiradical bias.",
+          "isCorrect": true,
+          "explanation": "Correct. Arrested in 1920 for a Massachusetts payroll robbery and murder, Italian-born shoemaker Nicola Sacco and fish peddler Bartolomeo Vanzetti—both avowed anarchists and draft resisters—were convicted before an openly prejudiced judge amid intense anti-Italian and antiradical sentiment. Their 1927 execution sparked international protests and symbolized the fusion of ethnic nativism and antiradicalism that defined the 1920s alongside the 1924 National Origins Act and the Second Ku Klux Klan."
+        },
+        {
+          "id": "C",
+          "text": "The pardon of German-born labor radicals convicted in Chicago's Haymarket Affair after state investigators exposed perjured prosecution testimony.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Period 6, 1886–1893)",
+          "explanation": "Incorrect. The Haymarket Square bombing occurred in 1886, and Illinois Governor John Peter Altgeld pardoned the surviving defendants in 1893 during the Gilded Age."
+        },
+        {
+          "id": "D",
+          "text": "The passage of the Alien Enemies Act authorizing summary wartime detention of French nationals suspected of Jacobin revolutionary subversion.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1798 Quasi-War)",
+          "explanation": "Incorrect. The Alien Friends and Alien Enemies Acts were enacted by the Federalist Congress under President John Adams in 1798 during the Quasi-War with Revolutionary France."
+        }
+      ],
+      "keyTakeaway": "The 1927 execution of Sacco and Vanzetti, the mass resurgence of the Second Ku Klux Klan across the Midwest and South, and the 1921/1924 Quota Acts all stemmed from the same 1920s synthesis of ethnic nativism, anti-Catholic/anti-Jewish prejudice, and post-WWI antiradicalism.",
+      "testTip": "Pair Sacco and Vanzetti (1920s: Italian immigrants + anarchism + First Red Scare/nativist legacy) with the Rosenbergs (1950s: Cold War nuclear espionage + Second Red Scare) so you never swap them on chronology questions."
+    },
+    {
+      "id": "q_u7_24",
+      "unit": 7,
+      "topic": "7.6",
+      "topicTitle": "1920s Cultural & Political Controversies (Nativism, Scopes, Prohibition)",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Taken together, the 1925 Scopes trial in Dayton, Tennessee, and the enforcement struggles surrounding the Volstead Act (1919) best illustrate which central tension of the 1920s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sectional conflict between Western free-silver agrarians and Eastern gold-standard bankers over Federal Reserve interest-rate policy.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1890s Populism)",
+          "explanation": "Incorrect. Although William Jennings Bryan led the prosecution at the 1925 Scopes trial, the bimetallic free-silver versus gold-standard clash belonged to his 1896 presidential campaign, not the cultural battles of 1925."
+        },
+        {
+          "id": "B",
+          "text": "Constitutional deadlock between Senate isolationists and executive internationalists over American adherence to the World Court.",
+          "isCorrect": false,
+          "distractorType": "Thematic Misattribution (Foreign vs. Cultural)",
+          "explanation": "Incorrect. Neither Tennessee's Butler Act (barring the teaching of human evolution in public schools) nor the Volstead Act (enforcing Eighteenth Amendment Prohibition) involved foreign treaties or the World Court."
+        },
+        {
+          "id": "C",
+          "text": "Deepening cultural polarization between rural evangelical Protestant traditionalists and a secularizing, pluralistic urban society.",
+          "isCorrect": true,
+          "explanation": "Correct. The 1920 Census revealed for the first time that more Americans lived in urban than rural areas. Both the Scopes 'Monkey' Trial—pitting rural Protestant fundamentalists (defended by Bryan) against urban modernist science and ACLU civil libertarians (Clarence Darrow)—and Prohibition enforcement under the Volstead Act—championed by rural evangelical 'drys' but openly defied in immigrant/cosmopolitan urban speakeasies—exposed a sharp cultural divide between traditional small-town Protestantism and modern urban pluralism."
+        },
+        {
+          "id": "D",
+          "text": "Partisan rivalry between New Nationalism progressives and laissez-faire conservatives over federal railroad rate regulation.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Thematic Misattribution",
+          "explanation": "Incorrect. Railroad rate regulation (such as the Hepburn Act of 1906 and Esch–Cummins Transportation Act of 1920) was an economic regulatory question unrelated to biblical literalism or Prohibition."
+        }
+      ],
+      "keyTakeaway": "As the 1920 Census marked America's transition to a majority-urban nation, cultural flashpoints like the 1925 Scopes trial (fundamentalism vs. evolutionary modernism) and Prohibition under the Volstead Act pitted rural evangelical defenders of traditional morality against cosmopolitan, ethnically diverse cities.",
+      "testTip": "Know BOTH the narrow courtroom outcome and the broader cultural impact of the 1925 Scopes Trial: legally, John Scopes was convicted and fined $100 (and state anti-evolution laws remained on the books for decades), but culturally, Clarence Darrow's cross-examination of William Jennings Bryan discredited fundamentalism in national urban media."
+    },
+    {
+      "id": "q_u7_25",
+      "unit": 7,
+      "topic": "7.6",
+      "topicTitle": "1920s Cultural & Political Controversies (Nativism, Scopes, Prohibition)",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following accurately describes political and social developments of the 1920s?\n\nI. Unlike the Reconstruction-era Ku Klux Klan, the revived Second Klan of the 1920s expanded heavily into Midwestern and Western states and targeted Catholics, Jews, and immigrants in addition to African Americans.\nII. Although Democrat Al Smith lost the 1928 presidential election in a landslide, his strong vote totals in major Northern cities foreshadowed the urban ethnic coalition that later backed Franklin D. Roosevelt.\nIII. Underfunded federal enforcement of the Volstead Act failed to prevent widespread urban bootlegging, which enriched organized crime syndicates before repeal via the Twenty-First Amendment in 1933.\nIV. Following the Teapot Dome bribery scandal, Congress impeached and removed President Warren G. Harding from office in 1923.",
+      "options": [
+        {
+          "id": "A",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Factual Error on Teapot Dome / Harding",
+          "explanation": "Incorrect. Statement IV is false: President Warren G. Harding died of a heart attack in August 1923 before the full extent of Interior Secretary Albert Fall's Teapot Dome oil-reserve bribery scandal came to light; Harding was never impeached, though Albert Fall became the first Cabinet member imprisoned for a felony in office."
+        },
+        {
+          "id": "B",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Factual Error on Harding + Omits III",
+          "explanation": "Incorrect. Statement IV falsely claims Harding was impeached and removed, while omitting Statement III's accurate account of Volstead Act bootlegging and the Twenty-First Amendment (1933)."
+        },
+        {
+          "id": "C",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits Second KKK)",
+          "explanation": "Incorrect. While Statements II and III are accurate, this choice omits Statement I, which accurately contrasts the 1920s Second KKK's nationwide '100 percent American' anti-Catholic/anti-Jewish/anti-immigrant reach (e.g., Indiana) with the Southern Reconstruction Klan."
+        },
+        {
+          "id": "D",
+          "text": "I, II, and III",
+          "isCorrect": true,
+          "explanation": "Correct. Statement I accurately captures how the Second KKK (inspired by The Birth of a Nation, 1915) grew to millions of members across Indiana, Ohio, Oregon, and the South by targeting Catholics, Jews, immigrants, and bootleggers alongside Black Americans. Statement II accurately notes how New York Governor Al Smith—the first Catholic major-party nominee—flipped the country's twelve largest cities Democratic in 1928, foreshadowing the 1932 New Deal Coalition. Statement III accurately describes Volstead Act bootlegging (Al Capone) and 1933 repeal via the 21st Amendment. Statement IV is false because Harding died in office in 1923 without impeachment."
+        }
+      ],
+      "keyTakeaway": "The 1920s combined Republican 'return to normalcy' scandals (Teapot Dome), nationwide nativist moral policing (the Second KKK), unenforceable urban Prohibition (Volstead Act), and the quiet demographic emergence of urban Catholic and Jewish voters who first rallied behind Al Smith in 1928.",
+      "testTip": "Compare the FIRST Ku Klux Klan (1866–1870s: confined to the Reconstruction South, aimed at overthrowing Republican governments and Black suffrage) with the SECOND Ku Klux Klan (1915–1920s: nationwide, especially strong in the Midwest like Indiana, preaching '100% American' white Protestant nativism against Catholics, Jews, immigrants, and Black Americans)."
+    },
+    {
+      "id": "q_u7_26",
+      "unit": 7,
+      "topic": "7.7",
+      "topicTitle": "The Great Depression & FDR's New Deal (Relief, Recovery, Reform)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_5",
+      "stem": "Which pair of Supreme Court decisions directly prompted the president to propose the judicial reorganization defended in the March 1937 radio broadcast?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hammer v. Dagenhart (1918) invalidating federal child-labor restrictions and Adkins v. Children's Hospital (1923) striking down minimum-wage laws.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Pre-New Deal Rulings)",
+          "explanation": "Incorrect. While both Hammer v. Dagenhart and Adkins v. Children's Hospital exemplified conservative laissez-faire jurisprudence, they were decided over a decade before Franklin D. Roosevelt took office rather than striking down his First New Deal statutes in 1935–1936."
+        },
+        {
+          "id": "B",
+          "text": "Schechter Poultry Corp. v. United States (1935) invalidating industrial recovery codes and United States v. Butler (1936) striking down farm-subsidy taxes.",
+          "isCorrect": true,
+          "explanation": "Correct. In 1935–1936, a conservative Supreme Court bloc invalidated the two recovery pillars of FDR's First New Deal: Schechter Poultry ('the sick chicken case,' 1935) struck down the National Industrial Recovery Act (NIRA) as an unconstitutional delegation of legislative power and overreach of the Commerce Clause, while United States v. Butler (1936) struck down the Agricultural Adjustment Act's (AAA) processor tax. Fearing the Court would next strike down the Social Security and Wagner Acts after his 1936 landslide reelection, FDR unveiled his February/March 1937 'court-packing' plan."
+        },
+        {
+          "id": "C",
+          "text": "West Coast Hotel Co. v. Parrish (1937) upholding state minimum wages and NLRB v. Jones & Laughlin Steel Corp. (1937) sustaining federal labor boards.",
+          "isCorrect": false,
+          "distractorType": "Outcome Inversion (Pro-New Deal Rulings)",
+          "explanation": "Incorrect. Handed down AFTER FDR announced his court-packing bill ('the switch in time that saved nine' as Justice Owen Roberts joined the liberals), West Coast Hotel and Jones & Laughlin Steel UPHELD minimum-wage laws and the Wagner Act, helping defuse rather than provoke the court-packing plan."
+        },
+        {
+          "id": "D",
+          "text": "Youngstown Sheet & Tube Co. v. Sawyer (1952) barring executive seizure of steel mills and Humphrey's Executor v. United States (1935) curbing agency removals.",
+          "isCorrect": false,
+          "distractorType": "Chronological Conflation (Truman 1952 Ruling)",
+          "explanation": "Incorrect. Youngstown Sheet & Tube Co. v. Sawyer was decided fifteen years later in 1952, invalidating President Harry Truman's Korean War seizure of private steel mills."
+        }
+      ],
+      "keyTakeaway": "After the Supreme Court struck down both the NIRA (Schechter Poultry, 1935) and the AAA (United States v. Butler, 1936), FDR proposed his 1937 Judicial Procedures Reform ('court-packing') Bill to add up to six new justices—one for every sitting justice over age seventy—to protect the Second New Deal.",
+      "testTip": "Lock in the two anti–New Deal Court cases that triggered the 1937 court-packing fight: Schechter Poultry v. U.S. (1935 -> killed NIRA/NRA) and U.S. v. Butler (1936 -> killed the first AAA)."
+    },
+    {
+      "id": "q_u7_27",
+      "unit": 7,
+      "topic": "7.7",
+      "topicTitle": "The Great Depression & FDR's New Deal (Relief, Recovery, Reform)",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_5",
+      "stem": "What was the paradoxical political and constitutional outcome of the 1937 judicial reform proposal outlined in the broadcast?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Congress defeated the bill and forged a bipartisan Conservative Coalition that stalled new reforms, yet the Court pivoted to uphold Second New Deal laws.",
+          "isCorrect": true,
+          "explanation": "Correct. Politically, the 'court-packing' scheme was FDR's worst domestic miscalculation: seen as an assault on constitutional checks and balances, it died in Congress and united conservative Southern Democrats with Midwestern Republicans into a powerful 'Conservative Coalition' (strengthened after the 1937–1938 'Roosevelt Recession') that largely halted major new New Deal legislation after 1938. Constitutionally, however, FDR won the war: Justice Owen Roberts shifted in spring 1937 to uphold the Wagner Act and Social Security Act, and subsequent retirements allowed FDR to appoint eight pro–New Deal justices."
+        },
+        {
+          "id": "B",
+          "text": "The Senate narrowly enacted the six-justice expansion, enabling the expanded Court to reinstate the National Recovery Administration's Blue Eagle codes.",
+          "isCorrect": false,
+          "distractorType": "Legislative Outcome Inversion",
+          "explanation": "Incorrect. The Senate Judiciary Committee issued a scathing report against the Judicial Procedures Reform Bill and buried it in July 1937; the statutory size of the Supreme Court remained fixed at nine justices, and the NRA was never revived."
+        },
+        {
+          "id": "C",
+          "text": "Outrage over the broadcast fractured the urban New Deal voter coalition, allowing Republican Alf Landon to capture both houses of Congress in 1938.",
+          "isCorrect": false,
+          "distractorType": "Electoral Misattribution",
+          "explanation": "Incorrect. Alf Landon was the defeated 1936 Republican presidential nominee (who carried only Maine and Vermont), and although Republicans gained seats in the 1938 midterms, Democrats retained majorities in both chambers of Congress."
+        },
+        {
+          "id": "D",
+          "text": "The Supreme Court retaliated against executive pressure by invalidating both the Social Security Act and the Fair Labor Standards Act within two years.",
+          "isCorrect": false,
+          "distractorType": "Judicial Outcome Inversion",
+          "explanation": "Incorrect. Far from striking them down, the post-1937 Supreme Court upheld the Social Security Act in Steward Machine Co. v. Davis and Helvering v. Davis (1937) and unanimously upheld the Fair Labor Standards Act in United States v. Darby (1941)."
+        }
+      ],
+      "keyTakeaway": "FDR lost the legislative battle over 'court-packing'—galvanizing a Conservative Coalition of Southern Democrats and Republicans that blocked major domestic expansion after 1938—but won the constitutional war as the Supreme Court permanently embraced a broad reading of federal Commerce Clause and welfare powers.",
+      "testTip": "Explain why New Deal reform momentum slowed sharply by 1938–1939: (1) backlash to the 1937 court-packing plan, (2) the 1937–1938 'Roosevelt Recession' and sit-down strike anxieties, (3) FDR's failed 1938 attempt to 'purge' conservative Southern Democrats, and (4) growing urgency of European/Asian war clouds."
+    },
+    {
+      "id": "q_u7_28",
+      "unit": 7,
+      "topic": "7.7",
+      "topicTitle": "The Great Depression & FDR's New Deal (Relief, Recovery, Reform)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_5",
+      "stem": "How did President Herbert Hoover's Reconstruction Finance Corporation (1932) differ most fundamentally from Franklin D. Roosevelt's First Hundred Days relief agencies (1933)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hoover's agency guaranteed individual commercial bank deposits up to five thousand dollars while separating investment banking from commercial lending.",
+          "isCorrect": false,
+          "distractorType": "Statutory Conflation (Glass-Steagall Act 1933)",
+          "explanation": "Incorrect. Federal deposit insurance (the FDIC) and the separation of commercial and speculative investment banking were enacted under FDR via the Banking Act of 1933 (Glass–Steagall Act), which Hoover had opposed as moral hazard."
+        },
+        {
+          "id": "B",
+          "text": "Hoover's corporation hired unemployed young men directly onto federal payrolls for reforestation, soil conservation, and national park construction.",
+          "isCorrect": false,
+          "distractorType": "Agency Conflation (CCC 1933 vs. RFC 1932)",
+          "explanation": "Incorrect. Hiring unemployed young men (ages 18–25) directly for conservation projects and sending most of their paychecks home to families was the mission of FDR's Civilian Conservation Corps (CCC, March 1933)."
+        },
+        {
+          "id": "C",
+          "text": "Hoover's RFC lent emergency federal credit to banks, railroads, and insurers rather than funding direct grants or jobs for the unemployed.",
+          "isCorrect": true,
+          "explanation": "Correct. While Hoover was not purely passive—creating the Reconstruction Finance Corporation (RFC) in early 1932—he feared direct federal relief ('the dole') would corrupt individual self-reliance and local charity. Thus, the RFC lent federal credit only to large financial institutions, railroads, and corporations in hopes credit would 'trickle down,' whereas FDR's FERA, CCC, and CWA (1933) immediately sent direct federal grants and public-works paychecks to millions of jobless families."
+        },
+        {
+          "id": "D",
+          "text": "Hoover's program financed immediate cash payment of World War I veterans' adjusted service certificates to stimulate grassroots consumer spending.",
+          "isCorrect": false,
+          "distractorType": "Factual Inversion (1932 Bonus Army)",
+          "explanation": "Incorrect. Hoover steadfastly opposed early cash payment of the 1945 WWI veterans' bonuses and ordered General Douglas MacArthur's federal troops to evict the 'Bonus Expeditionary Force' from Washington, D.C., in July 1932—devastating Hoover's reelection bid."
+        }
+      ],
+      "keyTakeaway": "Herbert Hoover moved beyond strict laissez-faire by establishing the Reconstruction Finance Corporation (1932), yet his refusal to fund direct federal relief to unemployed citizens—combined with the Hawley–Smoot Tariff (1930) and the 1932 Bonus Army eviction—contrasted starkly with FDR's immediate federal relief and banking reforms in 1933.",
+      "testTip": "Do not fall for simplistic claims that Hoover 'did nothing' during the Great Depression; APUSH tests the precise distinction between Hoover's voluntarism + top-down institutional loans (RFC) and FDR's direct federal relief, work programs, and systemic financial regulation (FDIC, SEC)."
+    },
+    {
+      "id": "q_u7_29",
+      "unit": 7,
+      "topic": "7.7",
+      "topicTitle": "The Great Depression & FDR's New Deal (Relief, Recovery, Reform)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Between 1934 and 1935, mass movements led by Senator Huey Long, Dr. Francis Townsend, and Father Charles Coughlin influenced the trajectory of the New Deal primarily by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Persuading the Roosevelt administration to join the conservative American Liberty League in repealing progressive corporate and estate taxes.",
+          "isCorrect": false,
+          "distractorType": "Ideological Inversion (Right vs. Populist Critics)",
+          "explanation": "Incorrect. Founded by wealthy executives (such as Du Pont and General Motors leaders) and conservative Democrats like Al Smith, the American Liberty League attacked FDR from the right as a 'socialist' dictator; by contrast, Long ('Share Our Wealth') demanded confiscatory wealth redistribution, pushing FDR toward the Revenue ('Wealth Tax') Act of 1935."
+        },
+        {
+          "id": "B",
+          "text": "Convincing Congress to balance the federal budget in 1935 by terminating public-works employment and returning welfare to private charities.",
+          "isCorrect": false,
+          "distractorType": "Policy Inversion",
+          "explanation": "Incorrect. Rather than shrinking federal relief in 1935, populist demands for jobs and income security prompted Congress to launch the massive Works Progress Administration (WPA) under Harry Hopkins."
+        },
+        {
+          "id": "C",
+          "text": "Forcing the Treasury Department to restore the orthodox international gold standard to curb inflationary currency expansion.",
+          "isCorrect": false,
+          "distractorType": "Policy Inversion",
+          "explanation": "Incorrect. Father Coughlin and agrarian populists agitated for inflationary silver coinage and nationalized central banking, not a deflationary gold standard (which FDR had already taken the U.S. off domestically in 1933–1934)."
+        },
+        {
+          "id": "D",
+          "text": "Pressuring Roosevelt leftward toward the Second New Deal's Social Security Act, Works Progress Administration, and steeper taxes on wealth.",
+          "isCorrect": true,
+          "explanation": "Correct. Fearing that populist demagogues and grassroots movements—Huey Long's 'Share Our Wealth' clubs promising guaranteed family homesteads/incomes, Francis Townsend's $200/month pension movement for seniors, and Father Coughlin's radio crusade—might fracture his 1936 reelection coalition from the left, FDR pivoted in 1935 to enact the Second New Deal: the Social Security Act (co-opting Townsend's elderly pension appeal), the WPA, the Wagner Act, and the Revenue ('Soak the Rich') Act of 1935."
+        }
+      ],
+      "keyTakeaway": "Critics on the populist left (Huey Long, Francis Townsend, Father Coughlin) argued the First New Deal did too little for ordinary citizens, helping push FDR toward the Second New Deal (1935)—which shifted emphasis from temporary business recovery to permanent social-insurance reform and labor rights.",
+      "testTip": "Connect each major populist critic directly to the Second New Deal response: Dr. Francis Townsend ($200/month old-age pension plan) -> Social Security Act of 1935; Huey Long ('Share Our Wealth') -> WPA & Revenue ('Wealth Tax') Act of 1935."
+    },
+    {
+      "id": "q_u7_30",
+      "unit": 7,
+      "topic": "7.7",
+      "topicTitle": "The Great Depression & FDR's New Deal (Relief, Recovery, Reform)",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following accurately describes the social, labor, and racial impacts of New Deal policies during the 1930s?\n\nI. By guaranteeing collective bargaining and outlawing unfair employer labor practices, the 1935 Wagner Act catalyzed rapid industrial unionization under the Congress of Industrial Organizations (CIO).\nII. To secure votes from powerful Southern committee chairmen, both the Social Security Act (1935) and Fair Labor Standards Act (1938) excluded agricultural and domestic workers, leaving out a majority of Black and Mexican American laborers.\nIII. Under Commissioner John Collier, the Indian Reorganization Act of 1934 ended Dawes Act land allotment and restored limited tribal self-governance.\nIV. At Eleanor Roosevelt's urging, President Roosevelt signed the Dyer Federal Anti-Lynching Act into law in 1937 over a Southern Senate filibuster.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Factual Inversion on Anti-Lynching Legislation",
+          "explanation": "Incorrect. Statement IV is false: although First Lady Eleanor Roosevelt and the NAACP championed federal anti-lynching bills (Costigan–Wagner / Gavagan), FDR refused to risk losing Southern Democratic committee chairs' votes for New Deal bills, and Southern Senate filibusters killed every anti-lynching bill of the 1930s."
+        },
+        {
+          "id": "B",
+          "text": "I, II, and III",
+          "isCorrect": true,
+          "explanation": "Correct. Statement I is true (the National Labor Relations/Wagner Act created the NLRB and spurred CIO sit-down strikes in auto and steel). Statement II is true (statutory exclusion of farmworkers and domestic servants from Social Security and FLSA disproportionately excluded African American and Mexican American workers, even as Northern Black voters realigned decisively into the Democratic New Deal Coalition for WPA/relief aid). Statement III is true (the 1934 Indian Reorganization/Wheeler–Howard Act, or 'Indian New Deal,' halted Dawes Act allotment). Statement IV is false because FDR never backed anti-lynching legislation strongly enough to overcome Southern filibusters."
+        },
+        {
+          "id": "C",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits Wagner Act / CIO)",
+          "explanation": "Incorrect. While Statements II and III are accurate, this choice omits Statement I: the 1935 Wagner Act was the single most transformative labor statute of the twentieth century, fueling the rise of the CIO."
+        },
+        {
+          "id": "D",
+          "text": "I, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Factual Error on Anti-Lynching + Omits SSA Exclusions",
+          "explanation": "Incorrect. Statement IV is historically false (no federal anti-lynching bill passed in the 1930s), and this option omits the critical racial/occupational exclusions in the 1935 Social Security Act (Statement II)."
+        }
+      ],
+      "keyTakeaway": "The New Deal forged a durable Democratic coalition—uniting Northern African Americans, CIO industrial unionists, urban ethnics, and the 'Solid South'—yet reliance on Southern segregationist Democrats meant New Deal statutes excluded farm and domestic workers, FHA redlining reinforced housing segregation, and federal anti-lynching bills died in the Senate.",
+      "testTip": "High-yield APUSH Continuity/Change point: African American voters shifted overwhelmingly from the 'Party of Lincoln' (GOP) to the Democratic Party by 1936 because of WPA/CCC economic relief and Eleanor Roosevelt/'Black Cabinet' symbolic inclusion—DESPITE structural racial exclusions in AAA, FHA, and Social Security."
+    },
+    {
+      "id": "q_u7_31",
+      "unit": 7,
+      "topic": "7.8",
+      "topicTitle": "Interwar Foreign Policy (Isolationism to Lend-Lease)",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_3",
+      "stem": "Following the Senate's rejection of the treaty debated in the 1919 excerpt, how did Republican administrations conduct United States foreign policy during the 1920s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Washington severed diplomatic relations with all European powers and dismantled its oceanic battle fleet into coastal defense gunboats.",
+          "isCorrect": false,
+          "distractorType": "Exaggerated Isolationism Myth",
+          "explanation": "Incorrect. Despite rejecting the League of Nations, the United States in the 1920s was the world's leading creditor and exporter, maintaining full diplomatic missions and one of the two largest battleship fleets on earth."
+        },
+        {
+          "id": "B",
+          "text": "Congress joined the League of Nations Collective Security Council as an associate member while canceling British and French war debts.",
+          "isCorrect": false,
+          "distractorType": "Factual Inversion",
+          "explanation": "Incorrect. The United States never joined the League of Nations in any capacity, and the Harding, Coolidge, and Hoover administrations refused to cancel Allied World War I debts."
+        },
+        {
+          "id": "C",
+          "text": "Officials pursued 'independent internationalism' via naval arms-limitation treaties, private debt-reparations restructuring, and symbolic antiwar pacts.",
+          "isCorrect": true,
+          "explanation": "Correct. Rather than retreating into hermit-like isolation, 1920s Republican policymakers practiced selective, non-binding internationalism without collective-security entanglements: Secretary of State Charles Evans Hughes hosted the Washington Naval Conference (1921–1922: Five-Power battleship tonnage ratios and Nine-Power Open Door affirmation), banker Charles Dawes structured the Dawes Plan (1924: U.S. private loans to Germany -> reparations to Britain/France -> war-debt payments to Washington), and Frank Kellogg co-authored the Kellogg–Briand Pact (1928) renouncing offensive war without enforcement mechanisms."
+        },
+        {
+          "id": "D",
+          "text": "The State Department negotiated bilateral mutual-defense alliances with France and China backed by automatic military sanctions against aggressors.",
+          "isCorrect": false,
+          "distractorType": "Policy Inversion (Avoided Binding Alliances)",
+          "explanation": "Incorrect. Avoiding automatic military obligations or sanctions was the core tenet of 1920s U.S. diplomacy; the Four-Power, Nine-Power, and Kellogg–Briand treaties deliberately omitted military enforcement clauses."
+        }
+      ],
+      "keyTakeaway": "U.S. foreign policy in the 1920s is best understood not as total isolation, but as 'unilateral/independent internationalism'—expanding overseas trade and finance while relying on voluntary treaties without enforcement teeth (Washington Naval Conference 1921–1922, Dawes Plan 1924, Kellogg–Briand Pact 1928).",
+      "testTip": "Remember the circular financial flow of the 1924 Dawes Plan: Wall Street banks lent dollars to Weimar Germany -> Germany paid Versailles reparations to Britain and France -> Britain and France repaid WWI war debts to the U.S. Treasury—a fragile loop that collapsed after the 1929 crash."
+    },
+    {
+      "id": "q_u7_32",
+      "unit": 7,
+      "topic": "7.8",
+      "topicTitle": "Interwar Foreign Policy (Isolationism to Lend-Lease)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "President Franklin D. Roosevelt's 'Good Neighbor Policy' in Latin America during the 1930s broke most directly from the earlier Roosevelt Corollary (1904) by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Renouncing unilateral military intervention, withdrawing U.S. Marines from Haiti and Nicaragua, and abrogating Cuba's Platt Amendment.",
+          "isCorrect": true,
+          "explanation": "Correct. Seeking hemispheric solidarity as fascism rose abroad—and recognizing that Great Depression trade needs outweighed costly occupation—FDR's administration signed the 1933 Montevideo Convention declaring 'no state has the right to intervene in the internal or external affairs of another,' withdrew U.S. Marines from Nicaragua (1933) and Haiti (1934), repealed the Platt Amendment's intervention clause in Cuba (1934, retaining only Guantánamo Bay), and negotiated diplomatically rather than invading when Mexico nationalized U.S. oil properties in 1938."
+        },
+        {
+          "id": "B",
+          "text": "Transferring sovereignty over the Panama Canal Zone to Colombia while funding socialist land redistribution across Central America.",
+          "isCorrect": false,
+          "distractorType": "Chronological &Geographic Misattribution",
+          "explanation": "Incorrect. The United States retained control of the Panama Canal Zone until the 1977 Torrijos–Carter Treaties (returning it to Panama, not Colombia), and Washington frequently maintained cordial ties with conservative Latin American strongmen (such as Somoza, Trujillo, and Batista) during the 1930s."
+        },
+        {
+          "id": "C",
+          "text": "Creating the Alliance for Progress to finance multibillion-dollar anti-Communist development grants and CIA covert operations in Guatemala and Cuba.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Cold War 1954–1961)",
+          "explanation": "Incorrect. Both CIA covert interventions in Guatemala (1954) and Cuba (Bay of Pigs, 1961) and John F. Kennedy's Alliance for Progress (1961) were Cold War policies of Period 8."
+        },
+        {
+          "id": "D",
+          "text": "Abolishing all United States protective tariffs on Latin American agricultural imports without requiring reciprocal bilateral negotiations.",
+          "isCorrect": false,
+          "distractorType": "Statutory Mischaracterization (Reciprocal Trade Agreements Act 1934)",
+          "explanation": "Incorrect. Secretary of State Cordell Hull's Reciprocal Trade Agreements Act of 1934 authorized the president to lower U.S. tariffs by up to 50 percent specifically in exchange for RECIPROCAL bilateral tariff concessions, not unilateral abolition of all agricultural duties."
+        }
+      ],
+      "keyTakeaway": "Building on Hoover's initial troop pullbacks, FDR's Good Neighbor Policy replaced 'Big Stick' gunboat diplomacy and the Platt Amendment with formal non-intervention (Montevideo Convention, 1933) and reciprocal trade agreements (1934), cultivating Pan-American cooperation ahead of World War II.",
+      "testTip": "Contrast the two Roosevelts in Latin America: Theodore Roosevelt's 1904 Corollary = unilateral U.S. military 'police power' and occupations; Franklin D. Roosevelt's 1933 Good Neighbor Policy = formal non-intervention, Marine withdrawals, and repeal of the Platt Amendment."
+    },
+    {
+      "id": "q_u7_33",
+      "unit": 7,
+      "topic": "7.8",
+      "topicTitle": "Interwar Foreign Policy (Isolationism to Lend-Lease)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "The specific statutory restrictions enacted by Congress in the Neutrality Acts of 1935, 1936, and 1937 were designed primarily to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Empower the president to impose selective oil and steel embargoes solely against fascist aggressor states while arming victims of invasion.",
+          "isCorrect": false,
+          "distractorType": "Statutory Provision Inversion",
+          "explanation": "Incorrect. Isolationist lawmakers refused FDR's request for discretionary embargoes targeting only aggressors; the Neutrality Acts of 1935–1937 applied mandatory arms embargoes against ALL belligerents equally—inadvertently hurting victims like Ethiopia and Loyalist Spain while omitting oil and scrap metal at first."
+        },
+        {
+          "id": "B",
+          "text": "Fulfill binding collective-security sanctions mandated by the Stimson Doctrine after Japan seized Manchuria and exited the League of Nations.",
+          "isCorrect": false,
+          "distractorType": "Policy Mischaracterization (Stimson Doctrine)",
+          "explanation": "Incorrect. Issued by Secretary of State Henry Stimson in 1932, the Stimson Doctrine merely stated the U.S. would refuse diplomatic recognition of territorial conquests achieved by force (such as Japanese puppet state Manchukuo); it contained zero economic sanctions or military obligations."
+        },
+        {
+          "id": "C",
+          "text": "Authorize American merchant ships to transport Lend-Lease munitions across the North Atlantic inside armed U.S. Navy convoy zones.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1941 Lend-Lease vs. 1935–1937)",
+          "explanation": "Incorrect. The Neutrality Acts of 1935–1937 explicitly PROHIBITED arms sales and U.S. merchant delivery of munitions to belligerents; Lend-Lease and Atlantic naval escorts came later in 1941 as Congress dismantled those restrictions."
+        },
+        {
+          "id": "D",
+          "text": "Prevent a repeat of the financial loans, munitions sales, and passenger-ship incidents believed to have drawn America into World War I in 1917.",
+          "isCorrect": true,
+          "explanation": "Correct. Heavily influenced by Senator Gerald Nye's Senate investigating committee (1934–1936)—which alleged that Wall Street bankers and 'merchants of death' munitions manufacturers had maneuvered the U.S. into World War I to protect Allied loans—the Neutrality Acts of 1935–1937 outlawed arms sales to warring nations, banned private loans to belligerents, and barred U.S. citizens from sailing on belligerent passenger ships (preventing another Lusitania)."
+        }
+      ],
+      "keyTakeaway": "Driven by Great Depression domestic priorities and the Nye Committee's 'merchants of death' thesis about 1917, the Neutrality Acts of 1935–1937 tried to legislate America out of future wars by banning the exact mechanisms—munitions trade, belligerent loans, and travel on warring ships—associated with World War I entry.",
+      "testTip": "Think of the Neutrality Acts of 1935–1937 as Congress 'fighting the last war': every clause was written to prevent a repeat of 1914–1917 (Lusitania, J.P. Morgan loans, munitions exports)."
+    },
+    {
+      "id": "q_u7_34",
+      "unit": 7,
+      "topic": "7.8",
+      "topicTitle": "Interwar Foreign Policy (Isolationism to Lend-Lease)",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Between September 1939 and March 1941, how did United States policy toward the European war evolve over the objections of the America First Committee?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Congress maintained an absolute embargo on all munitions exports until Japanese carrier aircraft attacked Pearl Harbor in December 1941.",
+          "isCorrect": false,
+          "distractorType": "Chronological Error (Arms Embargo Lifted Nov 1939)",
+          "explanation": "Incorrect. Congress repealed the mandatory arms embargo two months after Germany invaded Poland via the Neutrality Act of November 1939 ('Cash-and-Carry') and authorized massive aid under Lend-Lease in March 1941—nine months BEFORE Pearl Harbor."
+        },
+        {
+          "id": "B",
+          "text": "Washington shifted incrementally from 'Cash-and-Carry' arms sales to peacetime conscription, Destroyers-for-Bases, and open Lend-Lease aid.",
+          "isCorrect": true,
+          "explanation": "Correct. Overcoming fierce isolationist lobbying by the America First Committee (featuring Charles Lindbergh), FDR guided public opinion step by step away from statutory neutrality: first persuading Congress to allow 'Cash-and-Carry' arms purchases (Nov 1939, favoring British sea power), then after France fell in June 1940 enacting the first peacetime military draft (Burke–Wadsworth Act, Sept 1940) and trading 50 old destroyers for British Western Hemisphere bases, and finally passing the Lend-Lease Act (March 1941) when Britain ran out of dollar reserves."
+        },
+        {
+          "id": "C",
+          "text": "The Senate ratified a formal tripartite military alliance with Great Britain and the Soviet Union immediately after the fall of France in June 1940.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Geopolitical Error",
+          "explanation": "Incorrect. In June 1940, the Soviet Union was still bound to Nazi Germany under the 1939 Molotov–Ribbentrop Non-Aggression Pact (Germany did not invade the USSR until June 1941), and the U.S. entered no formal military alliance until after December 1941."
+        },
+        {
+          "id": "D",
+          "text": "President Roosevelt bypassed neutrality restrictions by deploying American combat divisions to defend Northern France in spring 1940.",
+          "isCorrect": false,
+          "distractorType": "Factual Error",
+          "explanation": "Incorrect. No U.S. combat ground forces were deployed to Europe in 1940 (when FDR campaigned for a third term promising not to send American boys into 'foreign wars' unless attacked); U.S. ground forces did not land in North Africa until November 1942 or Normandy until June 1944."
+        }
+      ],
+      "keyTakeaway": "Between 1939 and 1941, the fall of France and the Battle of Britain transformed U.S. policy from strict neutrality to non-belligerent cobelligerency—moving through Cash-and-Carry (1939), the peacetime draft and Destroyers-for-Bases (1940), and the Lend-Lease 'Arsenal of Democracy' (March 1941).",
+      "testTip": "Keep the 1939–1941 sequence in exact order: Invasion of Poland (Sept 1939) -> Cash-and-Carry Neutrality Act (Nov 1939) -> Fall of France (June 1940) -> Selective Service Peacetime Draft & Destroyers-for-Bases (Sept 1940) -> Lend-Lease Act (March 1941) -> Atlantic Charter (Aug 1941) -> Pearl Harbor (Dec 1941)."
+    },
+    {
+      "id": "q_u7_35",
+      "unit": 7,
+      "topic": "7.8",
+      "topicTitle": "Interwar Foreign Policy (Isolationism to Lend-Lease)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which two developments in July and August 1941 underscored that the United States had effectively aligned against the Axis powers months before the attack on Pearl Harbor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Signing the Yalta Protocol on postwar Eastern Europe and launching the Manhattan Project's Trinity nuclear test in New Mexico.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1945 Late-WWII Events)",
+          "explanation": "Incorrect. Both the Yalta Conference (February 1945) and the Trinity atomic test at Alamogordo, New Mexico (July 1945) took place in the final months of World War II, nearly four years later."
+        },
+        {
+          "id": "B",
+          "text": "Ratifying the United Nations Charter in San Francisco and extending Marshall Plan reconstruction grants to Western European democracies.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1945–1948 Postwar Order)",
+          "explanation": "Incorrect. The United Nations Charter was signed in June 1945 and the Marshall Plan was enacted in 1948 at the outset of the Cold War."
+        },
+        {
+          "id": "C",
+          "text": "Freezing Japanese assets with an oil embargo after Indochina's occupation and issuing the Anglo-American Atlantic Charter.",
+          "isCorrect": true,
+          "explanation": "Correct. In July 1941, when Imperial Japanese troops occupied southern French Indochina—threatening Southeast Asian rubber, tin, and oil—FDR froze Japanese assets in the U.S. and imposed a crippling embargo on oil/aviation fuel (cutting off ~80% of Japan's oil supply). Weeks later in August 1941, FDR met British Prime Minister Winston Churchill off Newfoundland to issue the Atlantic Charter, proclaiming shared war aims of national self-determination, free trade, collective security, and 'the final destruction of the Nazi tyranny'—four months before the U.S. formally entered the war."
+        },
+        {
+          "id": "D",
+          "text": "Abrogating the Nine-Power Open Door Treaty to recognize Manchukuo and dispatching Flying Tigers regular U.S. Army squadrons to invade Taiwan.",
+          "isCorrect": false,
+          "distractorType": "Policy Inversion",
+          "explanation": "Incorrect. Washington steadfastly refused to recognize Japanese rule in Manchuria or China—Secretary of State Cordell Hull's insistence on Japanese withdrawal from China was the central diplomatic deadlock preceding Pearl Harbor."
+        }
+      ],
+      "keyTakeaway": "By summer 1941, the U.S. oil embargo and asset freeze against Japan (July 1941) set a ticking strategic clock toward Pearl Harbor in the Pacific, while the Atlantic Charter (August 1941) and undeclared U.S.–German naval clashes in the North Atlantic aligned Washington ideologically and militarily with Britain.",
+      "testTip": "Notice the Wilsonian continuity in the August 1941 Atlantic Charter: signed BEFORE Pearl Harbor, its pledges of self-determination, open trade, freedom of the seas, and a new international security organization echoed Wilson's Fourteen Points and laid the foundation for the United Nations."
+    },
+    {
+      "id": "q_u7_36",
+      "unit": 7,
+      "topic": "7.9",
+      "topicTitle": "World War II: Mobilization, Home Front & Wartime Strategy",
+      "skill": "Claims and Evidence in Sources",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_6",
+      "stem": "When an American-born citizen challenged the military exclusion program authorized by the February 1942 directive, how did the Supreme Court rule in December 1944?",
+      "options": [
+        {
+          "id": "A",
+          "text": "In Korematsu v. United States, a divided Court upheld West Coast exclusion of Japanese Americans as a permissible wartime 'military necessity' rather than unlawful racial animus.",
+          "isCorrect": true,
+          "explanation": "Correct. Although Executive Order 9066 never named a specific ethnic group on paper, military commanders used it to forcibly remove over 110,000 persons of Japanese ancestry—roughly two-thirds of whom were Nisei (native-born U.S. citizens)—from the Pacific Coast into War Relocation Authority internment camps. In Korematsu v. United States (1944), Justice Hugo Black's 6–3 majority deferred to Army claims of urgent wartime 'military necessity' against potential espionage, over blistering dissents from Justices Murphy, Roberts, and Jackson condemning 'legalization of racism.'"
+        },
+        {
+          "id": "B",
+          "text": "In Ex parte Milligan, the Court struck down the presidential directive, holding that civilian citizens cannot be detained by military commanders where civil courts remain open.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1866 Civil War Ruling)",
+          "explanation": "Incorrect. Ex parte Milligan (1866) invalidated military tribunal trials of civilians in Indiana after the Civil War, whereas in 1944 the Supreme Court pointedly declined to invalidate West Coast exclusion in Korematsu (though in companion case Ex parte Endo, decided the same day, it ruled unmistakably loyal citizens could no longer be detained once loyalty was conceded)."
+        },
+        {
+          "id": "C",
+          "text": "In Hirabayashi v. United States, the Court invalidated all military curfews and ordered immediate financial restitution for confiscated West Coast agricultural properties.",
+          "isCorrect": false,
+          "distractorType": "Judicial Outcome Inversion",
+          "explanation": "Incorrect. Hirabayashi v. United States (1943) unanimously UPHELD military curfews targeting Japanese Americans; formal federal apology and $20,000 restitution to surviving internees did not occur until President Ronald Reagan signed the Civil Liberties Act of 1988."
+        },
+        {
+          "id": "D",
+          "text": "In Dennis v. United States, the Court ruled that the Fifth Amendment barred mass relocation on the mainland while permitting complete internment across Hawaii.",
+          "isCorrect": false,
+          "distractorType": "Case & Geographic Inversion",
+          "explanation": "Incorrect. Dennis v. United States (1951) upheld Smith Act prosecutions of Communist Party leaders, and geographically the exact opposite occurred in WWII: mass removal happened on the West Coast mainland, whereas in Hawaii—where Japanese Americans comprised over a third of the population and vital labor force—fewer than 2,000 individuals were interned."
+        }
+      ],
+      "keyTakeaway": "Issued in February 1942 without requiring individualized proof of disloyalty, Executive Order 9066 led to the forced internment of over 110,000 West Coast Japanese Americans (two-thirds U.S. citizens) and was upheld by the Supreme Court in Korematsu v. United States (1944) on grounds of 'military necessity.'",
+      "testTip": "Remember the striking geographic irony of WWII internment: on the West Coast mainland, virtually all Japanese Americans were interned despite zero confirmed cases of Japanese American sabotage, whereas in Hawaii (site of Pearl Harbor itself!), mass internment was NOT carried out because Japanese Americans were indispensable to the islands' war economy."
+    },
+    {
+      "id": "q_u7_37",
+      "unit": 7,
+      "topic": "7.9",
+      "topicTitle": "World War II: Mobilization, Home Front & Wartime Strategy",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_6",
+      "stem": "Why was the sweeping authority of the February 1942 directive used to uproot entire Japanese American communities on the West Coast, whereas German and Italian Americans faced only selective, individualized alien detention?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Federal intelligence intercepted verified sabotage networks operated by Nisei civic leagues while uncovering no Axis espionage rings in Atlantic ports.",
+          "isCorrect": false,
+          "distractorType": "Factual Inversion",
+          "explanation": "Incorrect. Neither the FBI nor Office of Naval Intelligence found evidence of coordinated Japanese American espionage or sabotage (as the 1980s Commission on Wartime Relocation and Internment of Civilians confirmed), whereas Nazi Germany actually landed saboteurs on Long Island and Florida in 1942 (Ex parte Quirin)."
+        },
+        {
+          "id": "B",
+          "text": "Congress had granted naturalized citizenship to all first-generation Japanese Issei immigrants in 1924 while stripping voting rights from European ethnics.",
+          "isCorrect": false,
+          "distractorType": "Legal Inversion",
+          "explanation": "Incorrect. The exact opposite was true: federal naturalization law and Ozawa v. United States (1922) barred first-generation Japanese immigrants (Issei) from becoming naturalized citizens and voting, leaving them politically vulnerable compared with millions of naturalized German and Italian American voters."
+        },
+        {
+          "id": "C",
+          "text": "The United States remained formally neutral toward Nazi Germany and Fascist Italy in February 1942, fighting exclusively in the Pacific theater.",
+          "isCorrect": false,
+          "distractorType": "Chronological Error (Germany/Italy Declared War Dec 11, 1941)",
+          "explanation": "Incorrect. Germany and Italy declared war on the United States on December 11, 1941—more than two months before Executive Order 9066—and Allied grand strategy actually prioritized defeating Germany first ('Europe First')."
+        },
+        {
+          "id": "D",
+          "text": "Longstanding West Coast anti-Asian racism, white farm rivalry, and small voter numbers left Japanese Americans more vulnerable than European ethnics.",
+          "isCorrect": true,
+          "explanation": "Correct. Unlike tens of millions of German and Italian Americans who were politically influential across industrial swing states and economically indispensable nationwide, Japanese Americans numbered roughly 127,000 on the mainland, were concentrated on the Pacific Coast, faced half a century of 'Yellow Peril' racial prejudice and Alien Land Laws, and owned productive truck farms coveted by white agricultural competitors—all inflamed by post–Pearl Harbor panic."
+        }
+      ],
+      "keyTakeaway": "As the 1982 federal Commission on Wartime Relocation later concluded, mass Japanese American internment resulted not from genuine military necessity, but from 'race prejudice, war hysteria, and a failure of political leadership,' compounded by West Coast economic rivalries and Issei disenfranchisement.",
+      "testTip": "Pair the tragedy of internment with Japanese American wartime service: even while their families were confined behind barbed wire, Nisei volunteers in the segregated 442nd Regimental Combat Team became the most decorated unit for its size and length of service in U.S. military history."
+    },
+    {
+      "id": "q_u7_38",
+      "unit": 7,
+      "topic": "7.9",
+      "topicTitle": "World War II: Mobilization, Home Front & Wartime Strategy",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u7_6",
+      "stem": "Whereas New Deal programs reduced but never eliminated mass unemployment during the 1930s, which wartime federal policies finally ended the Great Depression and reshaped federal fiscal power between 1941 and 1945?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Balanced federal budgets paired with abolition of corporate income taxes and deregulation of consumer retail prices to spur private investment.",
+          "isCorrect": false,
+          "distractorType": "Fiscal & Regulatory Inversion",
+          "explanation": "Incorrect. World War II generated the largest federal budget deficits in U.S. history to that point, raised corporate and excess-profits taxes sharply, and imposed strict price controls via the Office of Price Administration (OPA)."
+        },
+        {
+          "id": "B",
+          "text": "Massive deficit-financed defense contracts coordinated by the War Production Board alongside mass income-tax withholding and OPA rationing.",
+          "isCorrect": true,
+          "explanation": "Correct. Federal spending exploded more than tenfold during World War II—proving John Maynard Keynes's countercyclical fiscal stimulus thesis on a colossal scale and driving unemployment below 2 percent. The War Production Board (WPB) used 'cost-plus' contracts to convert civilian auto plants into aircraft and tank arsenals (enriching large corporations and accelerating Sunbelt growth in the West and South), the Revenue Act of 1942 transformed the income tax from an elite levy into a mass tax via payroll withholding, and the OPA curbed inflation through price ceilings and rationing."
+        },
+        {
+          "id": "C",
+          "text": "Revival of the Works Progress Administration and Civilian Conservation Corps to employ fifteen million men in domestic municipal park construction.",
+          "isCorrect": false,
+          "distractorType": "Agency Obsolescence (New Deal Relief Ended in WWII)",
+          "explanation": "Incorrect. With wartime conscription and defense plants creating acute labor shortages rather than unemployment, Congress terminated New Deal relief agencies including the CCC (1942), WPA (1943), and NYA (1943)."
+        },
+        {
+          "id": "D",
+          "text": "Enactment of the Taft–Hartley Act banning union closed shops and transferring ownership of West Coast shipyards to employee cooperatives.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (1947 Postwar Statute)",
+          "explanation": "Incorrect. The Taft–Hartley Act was passed by a Republican Congress over President Truman's veto in 1947 after the postwar 1945–1946 strike wave, while WWII shipyards (such as Henry J. Kaiser's) were privately managed corporations operating on federal cost-plus contracts."
+        }
+      ],
+      "keyTakeaway": "World War II—not the New Deal—finally ended the Great Depression through unprecedented deficit-financed military spending, War Production Board cost-plus industrial conversion, OPA rationing/price controls, and the Revenue Act of 1942's creation of mass payroll income taxation.",
+      "testTip": "Note a major geographic shift that begins in Topic 7.9 and defines Period 8: massive WWII federal defense spending on shipyards, aircraft plants, and military bases launched the rapid demographic and economic rise of the 'Sunbelt' (especially California, Texas, the Pacific Northwest, and the South)."
+    },
+    {
+      "id": "q_u7_39",
+      "unit": 7,
+      "topic": "7.9",
+      "topicTitle": "World War II: Mobilization, Home Front & Wartime Strategy",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which combination of strategic realities shaped both the February 1945 Yalta Conference agreements and President Harry S. Truman's August 1945 decision to use atomic weapons against Japan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Allied failure to open a Western European front in France had left Nazi Germany intact in Berlin while Soviet armies already occupied northern Honshu.",
+          "isCorrect": false,
+          "distractorType": "Military Chronology Error",
+          "explanation": "Incorrect. Western Allies had already opened the Second Front in Normandy (D-Day, June 1944) eight months before Yalta, Nazi Germany surrendered unconditionally in May 1945, and Soviet forces never landed on Japan's main island of Honshu."
+        },
+        {
+          "id": "B",
+          "text": "General Douglas MacArthur's defeat in the Battle of Midway forced Washington to cede exclusive occupation authority over Tokyo to Soviet marshals.",
+          "isCorrect": false,
+          "distractorType": "Military & Diplomatic Inversion",
+          "explanation": "Incorrect. Admiral Chester Nimitz's U.S. Pacific Fleet won a decisive victory at Midway in June 1942, and following Japan's surrender in August 1945, General MacArthur headed an almost exclusively American occupation of Japan—denying Moscow a Soviet occupation zone."
+        },
+        {
+          "id": "C",
+          "text": "Fierce Japanese island-defense casualties made securing rapid surrender urgent, while Red Army control of Eastern Europe foreshadowed postwar rivalry with Moscow.",
+          "isCorrect": true,
+          "explanation": "Correct. At Yalta (Feb 1945)—before the atomic bomb had been tested—FDR sought Joseph Stalin's pledge to enter the Pacific war three months after Germany's defeat (plus UN participation) while extracting Soviet promises of 'free and unfettered elections' in Red Army–occupied Poland. By July–August 1945 (Potsdam), horrific casualties on Iwo Jima and Okinawa convinced Truman that invading Japan's home islands would cost massive Allied and Japanese lives, while successful testing of the Manhattan Project bomb also offered a way to end the Pacific war swiftly before deeper Soviet territorial advances in Asia."
+        },
+        {
+          "id": "D",
+          "text": "Congressional rejection of the United Nations Charter in July 1945 compelled the Truman administration to demonstrate unilateral nuclear power before demobilization.",
+          "isCorrect": false,
+          "distractorType": "Legislative Outcome Inversion",
+          "explanation": "Incorrect. Reversing its 1919–1920 rejection of the League of Nations, the U.S. Senate ratified the United Nations Charter overwhelmingly by an 89–2 vote in July 1945."
+        }
+      ],
+      "keyTakeaway": "Wartime Allied diplomacy at Tehran, Yalta, and Potsdam balanced defeating the Axis against emerging Cold War tensions: Red Army occupation of Eastern Europe strained U.S.–Soviet trust over Poland, while ferocious battles at Iwo Jima and Okinawa—alongside geopolitical calculations toward the USSR—drove Truman's use of atomic bombs at Hiroshima and Nagasaki.",
+      "testTip": "Know BOTH sides of the historiography on Hiroshima and Nagasaki (Aug 1945) for SAQs/LEQs: (1) Traditional military view = ending the war quickly and avoiding massive Allied/Japanese casualties in an invasion of mainland Japan after Iwo Jima and Okinawa; (2) Revisionist/atomic-diplomacy view = ending the war before extensive Soviet expansion in Asia and demonstrating U.S. nuclear power to Stalin."
+    },
+    {
+      "id": "q_u7_40",
+      "unit": 7,
+      "topic": "7.9",
+      "topicTitle": "World War II: Mobilization, Home Front & Wartime Strategy",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following accurately describes social and demographic transformations on the United States home front during World War II (1941–1945)?\n\nI. Threatened with a mass march on Washington organized by A. Philip Randolph, President Roosevelt issued Executive Order 8802 banning racial discrimination in defense industries and creating the Fair Employment Practices Committee (FEPC).\nII. Through the 1942 Bracero Agreement with Mexico, the federal government recruited hundreds of thousands of temporary Mexican farm and railroad workers, even as racial tensions erupted in the 1943 Los Angeles Zoot Suit Riots.\nIII. Millions of women—including an unprecedented share of married women—entered shipyards, aircraft plants, and clerical defense jobs, significantly boosting family incomes despite persistent pay inequities.\nIV. In 1942, the War Department abolished all racial segregation inside U.S. Army and Navy combat units, integrating the Tuskegee Airmen into white squadrons.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I, II, and III only",
+          "isCorrect": true,
+          "explanation": "Correct. Statement I is true (Randolph's 1941 March on Washington Movement won Executive Order 8802 and the FEPC, complementing the Pittsburgh Courier's 'Double V' Campaign for victory against fascism abroad and Jim Crow at home). Statement II is true (the 1942 Bracero Program brought Mexican contract workers to Southwestern farms/railroads while white servicemen attacked Mexican American youths in the 1943 Zoot Suit Riots). Statement III is true ('Rosie the Riveter' saw over six million women enter the workforce, including married mothers). Statement IV is false: the U.S. armed forces remained racially segregated throughout World War II until President Harry Truman issued Executive Order 9981 in 1948."
+        },
+        {
+          "id": "B",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Executive Order Conflation (EO 8802 [1941] vs. EO 9981 [1948])",
+          "explanation": "Incorrect. Statement IV confuses FDR's 1941 Executive Order 8802 (defense-industry employment/FEPC) with Truman's 1948 Executive Order 9981 (desegregating the U.S. armed forces); Black troops like the Tuskegee Airmen served in segregated units throughout World War II."
+        },
+        {
+          "id": "C",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits EO 8802 / FEPC)",
+          "explanation": "Incorrect. While Statements II and III are accurate, this option omits Statement I: A. Philip Randolph's 1941 pressure campaign forced FDR to issue Executive Order 8802 and establish the FEPC."
+        },
+        {
+          "id": "D",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits Women's Defense Labor)",
+          "explanation": "Incorrect. In addition to Statements I and II, Statement III accurately captures how over six million women—increasingly married and older—entered wartime manufacturing and clerical service between 1941 and 1945."
+        }
+      ],
+      "keyTakeaway": "World War II reshaped American society by drawing married women into industrial defense work, bringing Mexican contract laborers north under the Bracero Program, accelerating the Second Great Migration, and energizing civil rights activism via the 'Double V' Campaign, CORE (1942), surging NAACP membership, and Executive Order 8802 (FEPC)—laying the direct foundation for the postwar Civil Rights Movement.",
+      "testTip": "NEVER confuse the two landmark civil rights Executive Orders: FDR's Executive Order 8802 (1941) = banned discrimination in DEFENSE INDUSTRIES & created FEPC (military stayed segregated); Truman's Executive Order 9981 (1948) = desegregated the U.S. ARMED FORCES."
+    },
+    {
+      "id": "q_u8_01",
+      "unit": 8,
+      "topic": "8.2",
+      "topicTitle": "The Cold War (Containment, Truman Doctrine, Marshall Plan & Korea)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_1",
+      "stem": "Which of the following United States foreign-policy initiatives between 1947 and 1949 most directly applied the excerpt's warning that communism 'feeds only on diseased tissue' by using non-military reconstruction aid to stabilize Western democracies from within?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Eisenhower Doctrine of 1957, which pledged United States armed forces and economic assistance to protect Middle Eastern governments threatened by armed aggression from any state controlled by international communism",
+          "isCorrect": false,
+          "distractorType": "Chronological & Regional Misattribution (1957 Middle East)",
+          "explanation": "Incorrect. Proclaimed a decade later in 1957 after the Suez Crisis, the Eisenhower Doctrine focused on Middle Eastern military security against Arab nationalism and Soviet influence rather than postwar Western European economic reconstruction."
+        },
+        {
+          "id": "B",
+          "text": "The Marshall Plan of 1948, which channeled roughly thirteen billion dollars in reconstruction grants to rebuild Western European economies and undercut domestic support for postwar Communist parties",
+          "isCorrect": true,
+          "explanation": "Correct. Officially the European Recovery Program (1948), the Marshall Plan operationalized George Kennan's 1946 Long Telegram premise that economic desperation and social dislocation bred communist subversion, pouring $13 billion into Western Europe to restore industrial vitality and democratic stability."
+        },
+        {
+          "id": "C",
+          "text": "The Alliance for Progress of 1961, which offered ten years of development loans and agrarian-reform incentives to Latin American republics to prevent revolutions modeled on Cuba",
+          "isCorrect": false,
+          "distractorType": "Later Policy Conflation (JFK Latin America, 1961)",
+          "explanation": "Incorrect. Launched by President John F. Kennedy in 1961 in response to Fidel Castro's Cuban Revolution, the Alliance for Progress occurred outside the 1947–1949 window and targeted Latin America rather than postwar Europe."
+        },
+        {
+          "id": "D",
+          "text": "The Lend-Lease Act of 1941, which empowered the president to transfer munitions and war supplies to Allied nations fighting Axis aggression prior to Pearl Harbor",
+          "isCorrect": false,
+          "distractorType": "Earlier Period Conflation (WWII Aid, 1941)",
+          "explanation": "Incorrect. Enacted in March 1941 during World War II, Lend-Lease supplied military hardware to Britain, China, and eventually the Soviet Union itself against Nazi Germany—five years before the Cold War containment framework emerged."
+        }
+      ],
+      "keyTakeaway": "George Kennan's 1946 Long Telegram framed containment primarily in political and economic terms, directly inspiring the Marshall Plan (1948) to immunize Western Europe against domestic communist electoral appeals.",
+      "testTip": "Distinguish the Truman Doctrine (1947, $400M military/economic aid specifically to Greece and Turkey) from the Marshall Plan (1948, ~$13B economic reconstruction grants across Western Europe)."
+    },
+    {
+      "id": "q_u8_02",
+      "unit": 8,
+      "topic": "8.2",
+      "topicTitle": "The Cold War (Containment, Truman Doctrine, Marshall Plan & Korea)",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_1",
+      "stem": "Following the first Soviet atomic bomb test and the victory of Mao Zedong's Communist forces in China in 1949, National Security Council Report 68 (NSC-68) in 1950 modified the containment strategy outlined in the 1946 dispatch in which of the following ways?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It adopted the Nixon Doctrine by transferring frontline ground-combat burdens to regional Asian allies while scaling back direct American conventional troop deployments.",
+          "isCorrect": false,
+          "distractorType": "Later Doctrine Conflation (Nixon Doctrine, 1969)",
+          "explanation": "Incorrect. Shifting primary ground-combat responsibility onto regional Asian allies while reducing American troop levels was the core of President Richard Nixon's 1969 Nixon Doctrine ('Vietnamization'), not 1950's NSC-68."
+        },
+        {
+          "id": "B",
+          "text": "It established bilateral caps on intercontinental ballistic missile launchers and anti-ballistic missile defense sites to stabilize mutual nuclear deterrence with Moscow.",
+          "isCorrect": false,
+          "distractorType": "Later Diplomacy Conflation (SALT I & ABM Treaty, 1972)",
+          "explanation": "Incorrect. Freezing strategic missile launchers and limiting anti-ballistic missile systems were provisions of the 1972 SALT I and ABM treaties negotiated during Nixon-era détente."
+        },
+        {
+          "id": "C",
+          "text": "It revived the Stimson Doctrine of diplomatic nonrecognition against regimes installed through armed force while rejecting peacetime military alliances.",
+          "isCorrect": false,
+          "distractorType": "Earlier Doctrine Conflation (Stimson Doctrine, 1932)",
+          "explanation": "Incorrect. Issued in 1932 after Japan seized Manchuria, the Stimson Doctrine relied solely on moral nonrecognition without military force—the exact opposite of NSC-68's massive rearmament mandate."
+        },
+        {
+          "id": "D",
+          "text": "It globalized and militarized containment by calling for a nearly fourfold peacetime increase in defense spending to counter perceived monolithic communist expansion anywhere in the world.",
+          "isCorrect": true,
+          "explanation": "Correct. Whereas Kennan's 1946 dispatch emphasized selective political-economic containment in key industrial centers, NSC-68 (drafted largely by Paul Nitze in April 1950) portrayed communism as a monolithic global threat and urged raising defense outlays to roughly 20% of GNP—a blueprint implemented once the Korean War began in June 1950."
+        }
+      ],
+      "keyTakeaway": "NSC-68 (1950) transformed Kennan's selective, largely economic containment strategy into a globalized, heavily militarized commitment backed by a permanent peacetime defense buildup.",
+      "testTip": "Remember the 1949 'twin shocks'—the Soviet atomic bomb ('Joe-1') and the 'fall' of China to Mao Zedong—which triggered NSC-68 in April 1950, followed two months later by North Korea's invasion of South Korea."
+    },
+    {
+      "id": "q_u8_03",
+      "unit": 8,
+      "topic": "8.2",
+      "topicTitle": "The Cold War (Containment, Truman Doctrine, Marshall Plan & Korea)",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_1",
+      "stem": "President Harry S. Truman's dismissal of General Douglas MacArthur in April 1951 during the Korean War best illustrates which of the following strategic principles of early Cold War policy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Preserving civilian control of the military and confining hostilities to a limited war along the thirty-eighth parallel rather than risking wider Soviet intervention in Asia",
+          "isCorrect": true,
+          "explanation": "Correct. After Chinese forces entered the Korean War in late 1950, General MacArthur publicly demanded permission to bomb Manchuria, blockade the Chinese coast, and unleash Nationalist Chinese forces—seeking total 'rollback.' Truman relieved him of command to uphold constitutional civilian supremacy and prevent what General Omar Bradley called 'the wrong war, at the wrong place, at the wrong time, and with the wrong enemy.'"
+        },
+        {
+          "id": "B",
+          "text": "Enforcing the War Powers Resolution's mandate that armed forces be withdrawn within sixty days whenever Congress withholds a formal declaration of war",
+          "isCorrect": false,
+          "distractorType": "Anachronistic Statute (War Powers Act, 1973)",
+          "explanation": "Incorrect. The War Powers Resolution was enacted over President Nixon's veto in November 1973 in response to Vietnam; during the Korean War (1950–1953), Truman committed U.S. troops without congressional war authorization by framing intervention as a United Nations 'police action.'"
+        },
+        {
+          "id": "C",
+          "text": "Implementing the 'New Look' reliance on massive nuclear retaliation and covert intelligence operations to avoid committing conventional American ground divisions on the Asian mainland",
+          "isCorrect": false,
+          "distractorType": "Administration Conflation (Eisenhower New Look, 1954)",
+          "explanation": "Incorrect. Massive nuclear retaliation and the 'New Look' defense posture were introduced by President Dwight D. Eisenhower and Secretary of State John Foster Dulles after 1953, in reaction to the costly conventional stalemate Truman had fought in Korea."
+        },
+        {
+          "id": "D",
+          "text": "Applying the Neutrality Acts' mandatory arms embargo and cash-and-carry restrictions to prevent American merchant shipping from drawing the nation into undeclared foreign conflicts",
+          "isCorrect": false,
+          "distractorType": "Earlier Period Conflation (1935–1937 Neutrality Acts)",
+          "explanation": "Incorrect. The Neutrality Acts of 1935–1937 reflected interwar isolationism prior to World War II and had been superseded long before Truman intervened militarily on behalf of South Korea in 1950."
+        }
+      ],
+      "keyTakeaway": "The Truman–MacArthur controversy (1951) crystallized the triumph of 'containment' (limited war to restore the status quo ante at the 38th parallel) over conservative calls for 'rollback' (total victory regardless of superpower escalation risks).",
+      "testTip": "Note the constitutional parallel on Korea vs. Vietnam: Truman fought Korea as a UN Security Council 'police action' without congressional authorization, whereas LBJ used the 1964 Gulf of Tonkin Resolution."
+    },
+    {
+      "id": "q_u8_04",
+      "unit": 8,
+      "topic": "8.2",
+      "topicTitle": "The Cold War (Containment, Truman Doctrine, Marshall Plan & Korea)",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following diplomatic or military commitments were enacted during the Truman administration (1945–1953) to implement the policy of containment in Europe and the eastern Mediterranean?\n\nI. The Truman Doctrine (1947) appropriating $400 million in military and economic aid to bolster Greece and Turkey against communist pressures\nII. The North Atlantic Treaty (1949) committing the United States to its first peacetime collective-security military alliance in Europe\nIII. The Berlin Airlift (1948–1949) supplying West Berlin by air for eleven months to defeat a Soviet blockade of surface access routes\nIV. The Eisenhower Doctrine (1957) authorizing United States armed forces to defend Middle Eastern nations against international communism",
+      "options": [
+        {
+          "id": "A",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits III)",
+          "explanation": "Incorrect. While both the Truman Doctrine (1947) and NATO (1949) were landmark Truman containment measures, this choice erroneously omits the 1948–1949 Berlin Airlift (III), which successfully countered Joseph Stalin's blockade of West Berlin without firing a shot."
+        },
+        {
+          "id": "B",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits I)",
+          "explanation": "Incorrect. Although NATO (II) and the Berlin Airlift (III) were central pillars of European containment under Truman, this option omits the foundational March 1947 Truman Doctrine (I) aiding Greece and Turkey in the eastern Mediterranean."
+        },
+        {
+          "id": "C",
+          "text": "I, II, and III only",
+          "isCorrect": true,
+          "explanation": "Correct. Statements I, II, and III all took place under President Harry S. Truman between 1947 and 1949 to contain Soviet expansion in Europe and the eastern Mediterranean: the Truman Doctrine (1947), the Berlin Airlift (1948–1949), and the founding of NATO (1949). Statement IV occurred four years after Truman left office under President Eisenhower following the 1956 Suez Crisis."
+        },
+        {
+          "id": "D",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Conflation (Includes 1957 Eisenhower Doctrine)",
+          "explanation": "Incorrect. Statement IV—the Eisenhower Doctrine—was proclaimed in January 1957 during Eisenhower's second term in response to Middle Eastern instability after the Suez Crisis, outside the 1945–1953 Truman presidency, while omitting I."
+        }
+      ],
+      "keyTakeaway": "Between 1947 and 1949, the Truman administration built the institutional architecture of European containment through the Truman Doctrine, the Marshall Plan, the Berlin Airlift, and NATO—shattering George Washington's 1796 precedent against peacetime European alliances.",
+      "testTip": "Cause-and-effect chain in Berlin (1948–1949): Western Allies merge occupation zones & introduce a new West German currency -> Stalin blockades West Berlin -> Truman orders the 11-month Berlin Airlift -> Stalin lifts blockade & NATO is formed in April 1949."
+    },
+    {
+      "id": "q_u8_05",
+      "unit": 8,
+      "topic": "8.3",
+      "topicTitle": "The Red Scare & Domestic Anticommunism",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following executive actions issued by President Harry S. Truman in March 1947 institutionalized ideological screening across the federal civil service while inadvertently lending credibility to partisan charges of widespread communist subversion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Enacting the Espionage and Sedition Acts of 1917–1918 to empower the Postmaster General to ban radical antiwar periodicals from the federal mails during wartime",
+          "isCorrect": false,
+          "distractorType": "Earlier Period Statute (WWI Red Scare, 1917–1918)",
+          "explanation": "Incorrect. The Espionage Act of 1917 and Sedition Act of 1918 were congressional statutes enacted under President Woodrow Wilson during World War I to suppress antiwar dissent and socialist publications."
+        },
+        {
+          "id": "B",
+          "text": "Issuing Executive Order 9066 to authorize military commanders to exclude and intern over one hundred thousand West Coast residents of Japanese ancestry in interior camps",
+          "isCorrect": false,
+          "distractorType": "Earlier Executive Order (FDR WWII Internment, 1942)",
+          "explanation": "Incorrect. Executive Order 9066 was signed by President Franklin D. Roosevelt in February 1942 after Pearl Harbor, targeting Japanese Americans on the West Coast rather than postwar civil servants."
+        },
+        {
+          "id": "C",
+          "text": "Issuing Executive Order 9835 to create a Federal Employee Loyalty Review Board investigating millions of civil servants for 'reasonable grounds' of disloyalty",
+          "isCorrect": true,
+          "explanation": "Correct. Seeking to preempt Republican accusations after the 1946 midterm elections that Democrats were 'soft on communism,' Truman issued Executive Order 9835 in March 1947, subjecting over three million federal employees to loyalty investigations, normalizing guilt-by-association standards, and paving the political road for McCarthyism."
+        },
+        {
+          "id": "D",
+          "text": "Issuing Executive Order 8802 to establish the Fair Employment Practices Committee prohibiting racial discrimination by private corporations holding wartime defense contracts",
+          "isCorrect": false,
+          "distractorType": "Earlier Executive Order (FDR FEPC, 1941)",
+          "explanation": "Incorrect. Executive Order 8802 was issued by Franklin D. Roosevelt in June 1941 to avert A. Philip Randolph's threatened March on Washington by barring racial bias in World War II defense industries."
+        }
+      ],
+      "keyTakeaway": "Truman's Executive Order 9835 (1947) established the Federal Employee Loyalty Review Board, demonstrating that domestic anticommunist purges began inside the Democratic executive branch three years before Senator Joseph McCarthy's 1950 Wheeling speech.",
+      "testTip": "Keep the three major mid-century Executive Orders straight: EO 8802 (FDR 1941, defense industry antidiscrimination/FEPC), EO 9066 (FDR 1942, Japanese American internment), EO 9835 (Truman 1947, Loyalty Review Board), and EO 9981 (Truman 1948, military desegregation)."
+    },
+    {
+      "id": "q_u8_06",
+      "unit": 8,
+      "topic": "8.3",
+      "topicTitle": "The Red Scare & Domestic Anticommunism",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Enacted by the Republican-controlled Eightieth Congress over President Truman's veto following the massive strike wave of 1945–1946, which of the following statutes simultaneously curbed New Deal labor union power and fused labor regulation with Second Red Scare anticommunism?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Taft-Hartley Act of 1947, which outlawed the closed shop, permitted state 'right-to-work' laws, and required union leaders to sign non-communist affidavits to retain federal bargaining protections",
+          "isCorrect": true,
+          "explanation": "Correct. Passed over Truman's veto in June 1947, the Labor Management Relations (Taft-Hartley) Act rolled back key advantages unions had won under the 1935 Wagner Act—banning closed shops and secondary boycotts, enabling Southern and Western 'right-to-work' laws that impeded Sunbelt unionization, and forcing union officials to purge left-wing organizers via mandatory anti-communist oaths."
+        },
+        {
+          "id": "B",
+          "text": "The Wagner National Labor Relations Act of 1935, which guaranteed private-sector employees the right to organize unions and created a federal board to prosecute unfair employer labor practices",
+          "isCorrect": false,
+          "distractorType": "Opposite Policy Direction (1935 Pro-Union New Deal Law)",
+          "explanation": "Incorrect. The 1935 Wagner Act was the landmark Second New Deal statute that *expanded* union rights and collective bargaining—the very law that conservatives amended and restricted via Taft-Hartley in 1947."
+        },
+        {
+          "id": "C",
+          "text": "The Fair Labor Standards Act of 1938, which established a national minimum wage, mandated time-and-a-half overtime pay beyond forty hours, and prohibited oppressive child labor in commerce",
+          "isCorrect": false,
+          "distractorType": "Earlier New Deal Statute (1938 Wage-Hour Law)",
+          "explanation": "Incorrect. Enacted in 1938 as the last major reform of the New Deal, the Fair Labor Standards Act regulated minimum wages, maximum hours, and child labor rather than union shops or anticommunist affidavits."
+        },
+        {
+          "id": "D",
+          "text": "The McCarran Internal Security Act of 1950, which required Communist-front organizations to register with the Attorney General and authorized emergency detention camps for suspected subversives",
+          "isCorrect": false,
+          "distractorType": "Related Statute Conflation (1950 Internal Security Law)",
+          "explanation": "Incorrect. Although also passed over Truman's veto during the Second Red Scare, the 1950 McCarran Act targeted Communist Party registration and immigrant exclusion rather than amending collective-bargaining law, closed shops, or state right-to-work statutes."
+        }
+      ],
+      "keyTakeaway": "The Taft-Hartley Act of 1947 checked the postwar power of organized labor by banning the closed shop, authorizing state 'right-to-work' laws (fueling corporate relocation to the non-union Sunbelt), and purging radicals from CIO unions through non-communist affidavits.",
+      "testTip": "Connect Taft-Hartley (8.3) directly to Sunbelt growth (8.4): Southern and Western states used Section 14(b) of Taft-Hartley to pass 'right-to-work' laws, luring Northern manufacturers seeking lower labor costs."
+    },
+    {
+      "id": "q_u8_07",
+      "unit": 8,
+      "topic": "8.3",
+      "topicTitle": "The Red Scare & Domestic Anticommunism",
+      "skill": "Claims and Evidence",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following Supreme Court decisions reflects the judicial climate at the height of the Second Red Scare by subordinating First Amendment speech protections to national security fears of communist subversion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Brandenburg v. Ohio (1969), which held that the First Amendment protects abstract advocacy of force or law violation unless speech is directed to inciting imminent lawless action and likely to produce such action",
+          "isCorrect": false,
+          "distractorType": "Opposite Constitutional Ruling (1969 Speech Expansion)",
+          "explanation": "Incorrect. Decided at the close of the Warren Court era in 1969, Brandenburg v. Ohio *overturned* earlier restrictive sedition standards and established strong modern First Amendment protection for radical political speech."
+        },
+        {
+          "id": "B",
+          "text": "New York Times Co. v. United States (1971), which rejected the executive branch's claim of inherent national-security authority to impose prior restraint halting newspaper publication of classified Vietnam War studies",
+          "isCorrect": false,
+          "distractorType": "Later Ruling (1971 Pentagon Papers Press Freedom)",
+          "explanation": "Incorrect. In the 1971 Pentagon Papers case, the Supreme Court sided *against* executive national-security censorship and upheld First Amendment freedom of the press."
+        },
+        {
+          "id": "C",
+          "text": "West Virginia State Board of Education v. Barnette (1943), which ruled that public school authorities could not compel students to salute the American flag and recite the Pledge of Allegiance against their religious beliefs",
+          "isCorrect": false,
+          "distractorType": "Earlier Ruling (1943 Wartime Civil Liberties Protection)",
+          "explanation": "Incorrect. Decided during World War II in a suit brought by Jehovah's Witnesses, Barnette *protected* individual First Amendment freedom of conscience against compulsory state patriotism."
+        },
+        {
+          "id": "D",
+          "text": "Dennis v. United States (1951), which upheld Smith Act convictions of eleven top Communist Party leaders by ruling that the 'gravity of the evil' posed by a worldwide communist conspiracy justified restricting speech",
+          "isCorrect": true,
+          "explanation": "Correct. In Dennis v. United States (1951), the Vinson Court diluted Oliver Wendell Holmes's 'clear and present danger' test, ruling 6–2 that even without an imminent plot, teaching Marxist-Leninist doctrine and organizing the Communist Party USA constituted a punishable criminal conspiracy under the Smith Act."
+        }
+      ],
+      "keyTakeaway": "In Dennis v. United States (1951), the Supreme Court accommodated Second Red Scare anxieties by upholding Smith Act convictions of Communist Party leaders for teaching revolutionary ideology, even without proof of an imminent uprising.",
+      "testTip": "Track the Supreme Court's First Amendment arc across Periods 7–8: Schenck (1919, WWI restriction) -> Dennis (1951, Red Scare restriction) -> Yates (1957) & Brandenburg (1969, Warren Court protection unless inciting 'imminent lawless action')."
+    },
+    {
+      "id": "q_u8_08",
+      "unit": 8,
+      "topic": "8.3",
+      "topicTitle": "The Red Scare & Domestic Anticommunism",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following espionage cases between 1948 and 1953 heightened public fears of domestic communist betrayal and lent plausibility to Senator Joseph McCarthy's sweeping accusations?\n\nI. House Un-American Activities Committee hearings in which Whittaker Chambers testified that former State Department official Alger Hiss had passed classified documents to a Soviet spy ring\nII. The conviction and 1953 execution of Julius and Ethel Rosenberg on charges of conspiring to transmit Manhattan Project atomic-bomb designs to Soviet intelligence\nIII. Senate Select Committee hearings chaired by Frank Church exposing covert CIA foreign assassination plots and warrantless domestic counterintelligence surveillance under COINTELPRO\nIV. Attorney General A. Mitchell Palmer's coordination of warrantless federal raids arresting thousands of immigrant labor radicals for summary deportation aboard the USAT Buford",
+      "options": [
+        {
+          "id": "A",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Chronological Conflation (Includes 1975 Church Committee)",
+          "explanation": "Incorrect. While the Rosenberg trial and execution (II) fueled Second Red Scare anxieties in 1951–1953, the Church Committee investigations (III) occurred in 1975–1976 after Watergate and *criticized* intelligence abuses rather than promoting McCarthyism."
+        },
+        {
+          "id": "B",
+          "text": "I and II only",
+          "isCorrect": true,
+          "explanation": "Correct. Both Alger Hiss's 1950 perjury conviction arising from 1948 HUAC espionage testimony (which propelled young Congressman Richard Nixon to national prominence) and the 1951 conviction / 1953 execution of Julius and Ethel Rosenberg convinced millions of Americans that Soviet spies had penetrated the New Deal government and atomic program. Statement III occurred in 1975, and Statement IV refers to the 1919–1920 First Red Scare."
+        },
+        {
+          "id": "C",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Red Scare Conflation (Includes 1919–1920 Palmer Raids)",
+          "explanation": "Incorrect. Although Statements I and II belong to the 1948–1953 Second Red Scare, Statement IV describes the Palmer Raids and 'Soviet Ark' (USAT Buford) deportations of 1919–1920 during the post-World War I First Red Scare."
+        },
+        {
+          "id": "D",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Multi-Period Conflation (1919–1920 & 1975)",
+          "explanation": "Incorrect. Only Statement II belongs to 1948–1953; Statement III refers to the post-Watergate Church Committee (1975), Statement IV refers to the First Red Scare (1919–1920), and this choice omits the pivotal Alger Hiss case (I)."
+        }
+      ],
+      "keyTakeaway": "Unlike the First Red Scare (1919–1920), which focused heavily on immigrant anarchists and labor strikes, the Second Red Scare (1947–1954) focused on native-born federal insiders and atomic espionage—crystallized by the Alger Hiss and Rosenberg cases.",
+      "testTip": "Remember what finally brought down Joseph McCarthy in 1954: televised Army–McCarthy hearings exposed his bullying tactics before a national TV audience ('Have you left no sense of decency?'), leading the Senate to vote formally to censure him."
+    },
+    {
+      "id": "q_u8_09",
+      "unit": 8,
+      "topic": "8.4",
+      "topicTitle": "Postwar Economy, Sunbelt Migration & Suburban Culture (1945–1960)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following institutional practices between 1945 and 1960 most directly excluded African American veterans and families from accumulating intergenerational wealth through the postwar suburban homeownership boom?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Congressional passage of the Fair Housing Act of 1968, which prohibited racial discrimination in the sale, rental, and financing of dwellings nationwide following the Kerner Commission report",
+          "isCorrect": false,
+          "distractorType": "Opposite Policy & Later Date (1968 Antidiscrimination Law)",
+          "explanation": "Incorrect. Enacted in April 1968 immediately after Martin Luther King Jr.'s assassination, the Fair Housing Act (Title VIII) legally *banned* the discriminatory housing practices that had segregated postwar suburbs between 1945 and 1960."
+        },
+        {
+          "id": "B",
+          "text": "Operation of the bilateral Bracero Program agreements (1942–1964), which contracted temporary Mexican agricultural laborers for seasonal harvests across Southwestern commercial farms",
+          "isCorrect": false,
+          "distractorType": "Unrelated Policy Domain (Agricultural Guest-Worker Program)",
+          "explanation": "Incorrect. While a significant Period 7–8 labor migration program, the Bracero accords regulated temporary Mexican farm labor in Western agriculture rather than suburban residential mortgage underwriting."
+        },
+        {
+          "id": "C",
+          "text": "Federal Housing Administration underwriting rules that 'redlined' racially mixed neighborhoods as high credit risks while private developers and local lenders enforced restrictive covenants in new suburbs",
+          "isCorrect": true,
+          "explanation": "Correct. Even after the Supreme Court ruled in Shelley v. Kraemer (1948) that courts could not legally enforce private racial covenants, the FHA and Veterans Administration routinely refused to insure mortgages in Black or integrated neighborhoods ('redlining') while backing builders like William Levitt who barred Black buyers from subdivisions like Levittown."
+        },
+        {
+          "id": "D",
+          "text": "Supreme Court validation of the 'separate but equal' standard in Plessy v. Ferguson (1896) to uphold municipal and state statutes mandating segregated passenger cars on intrastate rail lines",
+          "isCorrect": false,
+          "distractorType": "Earlier Period Ruling (1896 Public Transit Segregation)",
+          "explanation": "Incorrect. Plessy v. Ferguson (1896) validated de jure Jim Crow segregation in public accommodations during the Gilded Age; postwar Northern and Western suburban exclusion operated primarily through FHA/VA mortgage redlining and private real-estate steering."
+        }
+      ],
+      "keyTakeaway": "Postwar suburban prosperity was heavily subsidized by federal GI Bill and FHA mortgage guarantees, yet discriminatory FHA 'redlining' and developer exclusion locked African Americans out of suburban home equity—widening the racial wealth gap and entrenching de facto residential segregation.",
+      "testTip": "Distinguish de jure segregation (by explicit statute, targeted by Brown v. Board and the Civil Rights Act of 1964) from de facto residential segregation (sustained across Northern and Western cities via redlining, white flight, and zoning)."
+    },
+    {
+      "id": "q_u8_10",
+      "unit": 8,
+      "topic": "8.4",
+      "topicTitle": "Postwar Economy, Sunbelt Migration & Suburban Culture (1945–1960)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Between 1945 and 1980, the dramatic shift of population, corporate investment, and congressional representation from the industrial Northeast and Midwest toward the 'Sunbelt' states of the South and West was driven primarily by which combination of factors?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Record-high protective manufacturing duties enacted under the Smoot-Hawley Tariff Act of 1930 paired with federal land grants subsidizing transcontinental railroad corporations across the Great Plains",
+          "isCorrect": false,
+          "distractorType": "Earlier Period Policies (19th-Century Railroads & 1930 Tariff)",
+          "explanation": "Incorrect. Federal railroad land grants ended in the 1870s and the 1930 Smoot-Hawley Tariff worsened the Great Depression; neither drove post-1945 Sunbelt growth."
+        },
+        {
+          "id": "B",
+          "text": "Heavy Cold War federal defense and aerospace spending, widespread residential air-conditioning, lower state tax burdens, and anti-union 'right-to-work' business climates",
+          "isCorrect": true,
+          "explanation": "Correct. Pentagon military bases, NASA facilities (Houston, Cape Canaveral), and aerospace/electronics contracts (Southern California, Texas, Florida) poured billions of federal tax dollars into the South and West, while affordable air-conditioning, lower taxes, and Taft-Hartley 'right-to-work' laws lured corporations and migrants away from the older 'Rust Belt' industrial core."
+        },
+        {
+          "id": "C",
+          "text": "Mandatory industrial production quotas and regional wage scales enforced by the National Recovery Administration's codes during the Great Depression",
+          "isCorrect": false,
+          "distractorType": "Earlier New Deal Agency (NRA 1933–1935)",
+          "explanation": "Incorrect. The National Recovery Administration operated only from 1933 until the Supreme Court struck it down in Schechter Poultry Corp. v. United States (1935), a decade before postwar Sunbelt expansion accelerated."
+        },
+        {
+          "id": "D",
+          "text": "Resettlement of displaced Appalachian coal miners and Southern sharecroppers onto federally managed subsistence farm cooperatives established by the Resettlement Administration",
+          "isCorrect": false,
+          "distractorType": "Earlier New Deal Program (1935 Rural Resettlement)",
+          "explanation": "Incorrect. New Deal rural resettlement cooperatives in the mid-1930s were small-scale Depression relief experiments unrelated to postwar metropolitan growth in Sunbelt hubs like Los Angeles, Phoenix, Dallas, and Atlanta."
+        }
+      ],
+      "keyTakeaway": "Sunbelt growth (1945–1980) reshaped American politics: Cold War military-aerospace spending, air-conditioning, and non-union 'right-to-work' laws shifted population and Electoral College clout toward Southern and Western suburbs—laying the geographic foundation for modern conservatism.",
+      "testTip": "Notice the irony of Sunbelt conservatism: many Sunbelt suburbs championed low taxes and small government while their local economies depended heavily on massive federal Pentagon, NASA, highway, and Western water outlays."
+    },
+    {
+      "id": "q_u8_11",
+      "unit": 8,
+      "topic": "8.4",
+      "topicTitle": "Postwar Economy, Sunbelt Migration & Suburban Culture (1945–1960)",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Beat Generation works such as Jack Kerouac's On the Road (1957) and Allen Ginsberg's Howl (1956), alongside sociological studies like William H. Whyte's The Organization Man (1956) and John Kenneth Galbraith's The Affluent Society (1958), converged in critiquing which feature of 1950s America?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stifling corporate and suburban conformity alongside neglect of public needs amid private consumer abundance",
+          "isCorrect": true,
+          "explanation": "Correct. Beneath the surface consensus of 1950s prosperity, Beat writers rebelled against materialistic bourgeois conformity and sexual repression, Whyte warned that white-collar bureaucrats were surrendering individuality to corporate groupthink, and Galbraith argued that obsessive private consumerism masked underfunded public schools, transit, and persistent poverty."
+        },
+        {
+          "id": "B",
+          "text": "Deflationary gold-standard monetary policies, unregulated railroad freight pools, and predatory grain-elevator monopolies in farming states",
+          "isCorrect": false,
+          "distractorType": "Earlier Period Critique (1890s Populist Grievances)",
+          "explanation": "Incorrect. Gold-standard deflation, railroad rebates, and grain-elevator monopolies were the central grievances of the late-nineteenth-century Farmers' Alliances and Populist Party."
+        },
+        {
+          "id": "C",
+          "text": "Disillusionment among expatriate 'Lost Generation' novelists over Wilsonian wartime idealism, Fundamentalist revivalism, and Prohibition enforcement",
+          "isCorrect": false,
+          "distractorType": "Earlier Period Critique (1920s Lost Generation)",
+          "explanation": "Incorrect. Expatriate disillusionment after World War I, the Scopes Trial, and Prohibition characterized 1920s 'Lost Generation' writers such as Ernest Hemingway, F. Scott Fitzgerald, and H. L. Mencken."
+        },
+        {
+          "id": "D",
+          "text": "Supply-side deregulation of savings-and-loan institutions, hostile corporate leveraged buyouts, and shrinking union density during the 1980s",
+          "isCorrect": false,
+          "distractorType": "Later Period Critique (1980s Reaganomics Era)",
+          "explanation": "Incorrect. Thrift deregulation, junk-bond leveraged buyouts, and 1980s deindustrialization occurred during the Reagan administration in Period 9, decades after the 1950s Beat and sociological critiques."
+        }
+      ],
+      "keyTakeaway": "Although 1950s mass television, corporate employment, and suburban domesticity promoted cultural homogeneity, a vibrant undercurrent of Beat poets, rock 'n' roll musicians, and social critics exposed the alienation and inequality beneath postwar affluence—foreshadowing 1960s counterculture.",
+      "testTip": "Pair 1950s/early-1960s books with the movements they sparked: Beat Poets (1950s) -> 1960s Youth Counterculture; Michael Harrington's The Other America (1962) -> LBJ's War on Poverty; Rachel Carson's Silent Spring (1962) -> Environmentalism; Betty Friedan's The Feminine Mystique (1963) -> Second-Wave Feminism."
+    },
+    {
+      "id": "q_u8_12",
+      "unit": 8,
+      "topic": "8.4",
+      "topicTitle": "Postwar Economy, Sunbelt Migration & Suburban Culture (1945–1960)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following federal statutes enacted between 1944 and 1958 directly subsidized postwar suburban homeownership, national highway infrastructure, or scientific higher education?\n\nI. The Servicemen's Readjustment Act of 1944 (GI Bill) guaranteeing low-interest home mortgages and funding college or vocational tuition for millions of returning World War II veterans\nII. The Federal-Aid Highway Act of 1956 appropriating twenty-five billion dollars to build forty-one thousand miles of limited-access interstate expressways linking metropolitan areas\nIII. The National Defense Education Act of 1958 providing federal student loans and grants to upgrade instruction in science, mathematics, and foreign languages after the Soviet launch of Sputnik\nIV. The Taft-Hartley Act of 1947 outlawing secondary boycotts and empowering the president to obtain an eighty-day cooling-off injunction against strikes imperiling national health or safety",
+      "options": [
+        {
+          "id": "A",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits III)",
+          "explanation": "Incorrect. While both the 1944 GI Bill (I) and 1956 Interstate Highway Act (II) transformed postwar housing and commuter transport, this option omits the 1958 National Defense Education Act (III), which poured federal funds into STEM higher education after Sputnik I."
+        },
+        {
+          "id": "B",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits I)",
+          "explanation": "Incorrect. Although both Eisenhower-era statutes (II and III) subsidized highways and scientific education, this choice omits the foundational 1944 GI Bill (I), which sent roughly 2.2 million veterans to college and backed millions of suburban mortgages."
+        },
+        {
+          "id": "C",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Functional Misclassification (Includes Taft-Hartley)",
+          "explanation": "Incorrect. Statement IV—the Taft-Hartley Act of 1947—restricted labor union strike tactics and closed shops rather than subsidizing housing, highways, or education, while this option omits the GI Bill (I)."
+        },
+        {
+          "id": "D",
+          "text": "I, II, and III only",
+          "isCorrect": true,
+          "explanation": "Correct. Statements I, II, and III represent the three pillars of federal investment behind postwar middle-class expansion: the GI Bill (1944), the Interstate Highway Act (1956, justified for Cold War military mobilization and evacuation while accelerating suburban commuting and inner-city decline), and the National Defense Education Act (1958). Statement IV restricted union power rather than funding housing, infrastructure, or education."
+        }
+      ],
+      "keyTakeaway": "Postwar middle-class affluence was not purely a free-market phenomenon: massive federal investments via the GI Bill (1944), Interstate Highway Act (1956), and National Defense Education Act (1958) built suburban America and its skilled workforce.",
+      "testTip": "Notice how Eisenhower framed major domestic spending in Cold War national-security terms: the 'National System of Interstate and *Defense* Highways' (1956) and the 'National *Defense* Education Act' (1958, passed alongside NASA's creation after Sputnik)."
+    },
+    {
+      "id": "q_u8_13",
+      "unit": 8,
+      "topic": "8.5",
+      "topicTitle": "Early Civil Rights Movement (1940s–1960: Brown, Montgomery, Little Rock)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "How did white political leaders across the Deep South respond immediately between 1954 and 1959 to the Supreme Court's unanimous ruling in Brown v. Board of Education of Topeka?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Southern governors walked out of the Democratic National Convention to form the States' Rights Democratic ('Dixiecrat') Party under Strom Thurmond in protest against Executive Order 9981",
+          "isCorrect": false,
+          "distractorType": "Earlier Event (1948 Election & Military Desegregation)",
+          "explanation": "Incorrect. The Dixiecrat walkout led by Strom Thurmond occurred six years *before* Brown during the 1948 presidential election, triggered by a strong civil rights platform plank and President Truman's July 1948 Executive Order 9981 desegregating the armed forces."
+        },
+        {
+          "id": "B",
+          "text": "Over one hundred Southern members of Congress signed the 'Southern Manifesto' denouncing judicial overreach while state legislatures waged 'Massive Resistance' by closing public schools or funding private white academies",
+          "isCorrect": true,
+          "explanation": "Correct. Exploiting the Supreme Court's ambiguous 1955 Brown II formula of desegregating 'with all deliberate speed,' 101 Southern congressmen issued the 1956 Southern Manifesto urging lawful defiance, Virginia shuttered entire public school systems in Prince Edward County rather than integrate, and Arkansas Governor Orval Faubus deployed the National Guard to block the Little Rock Nine in 1957 until President Eisenhower sent the 101st Airborne Division."
+        },
+        {
+          "id": "C",
+          "text": "Congress ratified the Twenty-Fourth Amendment prohibiting both federal and state governments from conditioning the right to vote in federal elections upon the payment of a cumulative poll tax",
+          "isCorrect": false,
+          "distractorType": "Later Reform Measure (1964 Poll Tax Amendment)",
+          "explanation": "Incorrect. Ratified in January 1964, the Twenty-Fourth Amendment expanded voting rights rather than representing Southern resistance to school desegregation."
+        },
+        {
+          "id": "D",
+          "text": "The Supreme Court issued Swann v. Charlotte-Mecklenburg Board of Education upholding federal district court orders that mandated metropolitan cross-district busing to integrate residentially segregated schools",
+          "isCorrect": false,
+          "distractorType": "Later Judicial Remedy (1971 Burger Court Busing Ruling)",
+          "explanation": "Incorrect. Swann v. Charlotte-Mecklenburg was decided in 1971 by the Burger Court to overcome continued residential school segregation seventeen years after Brown, not as a white Southern response in the 1950s."
+        }
+      ],
+      "keyTakeaway": "Although Brown v. Board of Education (1954) overturned Plessy v. Ferguson's 'separate but equal' doctrine under the Fourteenth Amendment's Equal Protection Clause, Southern 'Massive Resistance' and the 1956 Southern Manifesto stalled widespread Deep South school integration until the mid-to-late 1960s.",
+      "testTip": "Remember why Eisenhower sent federal paratroopers to Central High School in Little Rock (1957): despite personally questioning whether court rulings could change hearts, he acted to uphold federal constitutional supremacy when Governor Orval Faubus defied a federal court order."
+    },
+    {
+      "id": "q_u8_14",
+      "unit": 8,
+      "topic": "8.5",
+      "topicTitle": "Early Civil Rights Movement (1940s–1960: Brown, Montgomery, Little Rock)",
+      "skill": "Sourcing and Situation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_2",
+      "stem": "In the April 1963 open letter excerpted above, the author directs his sharpest moral indictment against which of the following groups or viewpoints?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Black nationalist ministers in the Nation of Islam who rejected racial integration and advocated economic separatism and armed self-defense against white attacks",
+          "isCorrect": false,
+          "distractorType": "Misidentified Target (Contrast Mentioned Elsewhere, Not Main Indictment)",
+          "explanation": "Incorrect. While the broader letter briefly situated nonviolence as a middle path between complacency and Black nationalist bitterness, the excerpt's direct indictment targets white moderates and clergymen counseling delay, not Nation of Islam separatists."
+        },
+        {
+          "id": "B",
+          "text": "Conservative Western senators who invoked libertarian property rights and the Tenth Amendment to oppose federal regulation of private restaurants and hotels",
+          "isCorrect": false,
+          "distractorType": "Different Political Debate (1964 Goldwater Critique of CRA)",
+          "explanation": "Incorrect. Libertarian constitutional objections to regulating private businesses under the 1964 Civil Rights Act were championed by figures like Senator Barry Goldwater in 1964, not the eight Alabama clergymen addressed in the 1963 jailhouse letter."
+        },
+        {
+          "id": "C",
+          "text": "White moderates and local religious leaders who counseled patience, valued superficial social order above justice, and condemned direct marches as 'untimely'",
+          "isCorrect": true,
+          "explanation": "Correct. Writing from a cell in Birmingham after eight white Alabama clergymen published 'A Call for Unity' urging Black residents to halt demonstrations and wait for slow courtroom litigation, Martin Luther King Jr. argued that white moderates devoted to 'negative peace' (the absence of tension) posed an even greater obstacle to freedom than overt extremists."
+        },
+        {
+          "id": "D",
+          "text": "Student Nonviolent Coordinating Committee organizers after 1966 who expelled white volunteers and embraced 'Black Power' political autonomy in Southern counties",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Post-1966 SNCC Radicalization)",
+          "explanation": "Incorrect. In April 1963 SNCC remained committed to interracial nonviolent direct action; Stokely Carmichael's 'Black Power' turn and expulsion of white SNCC members occurred three years later in 1966."
+        }
+      ],
+      "keyTakeaway": "In his April 1963 Letter from Birmingham Jail, Martin Luther King Jr. defended nonviolent civil disobedience against unjust laws and rebuked 'white moderates' whose insistence on gradualism ('Wait!') perpetuated Jim Crow oppression.",
+      "testTip": "Understand the tactical logic of King's SCLC campaigns in Birmingham (1963) and Selma (1965): choosing jurisdictions led by volatile segregationist lawmen (Bull Connor, Jim Clark) whose televised violence against peaceful marchers would shock national conscience and force federal legislation."
+    },
+    {
+      "id": "q_u8_15",
+      "unit": 8,
+      "topic": "8.5",
+      "topicTitle": "Early Civil Rights Movement (1940s–1960: Brown, Montgomery, Little Rock)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_2",
+      "stem": "Televised police violence using attack dogs and high-pressure fire hoses against the 1963 Alabama demonstrations defended in the excerpt—followed by the August 1963 March on Washington—propelled Congress to enact which landmark measure?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Civil Rights Act of 1964, which banned segregation in public accommodations under the Commerce Clause and outlawed employment discrimination on the basis of race, religion, national origin, or sex",
+          "isCorrect": true,
+          "explanation": "Correct. Outrage over Commissioner Bull Connor's violent suppression of the May 1963 Birmingham Children's Crusade pushed President John F. Kennedy to propose sweeping civil rights legislation in June 1963; after JFK's assassination, President Lyndon B. Johnson overcame a Southern Senate filibuster to sign the Civil Rights Act of 1964 (upheld by the Supreme Court in Heart of Atlanta Motel v. United States)."
+        },
+        {
+          "id": "B",
+          "text": "The Voting Rights Act of 1965, which suspended discriminatory literacy tests and dispatched federal examiners to register voters following state trooper assaults on marchers at Selma's Pettus Bridge",
+          "isCorrect": false,
+          "distractorType": "Adjacent Statute Conflation (1965 Selma -> VRA)",
+          "explanation": "Incorrect. Although passed a year later, the Voting Rights Act of 1965 was directly catalyzed by the March 1965 'Bloody Sunday' attack at the Edmund Pettus Bridge in Selma, Alabama, whereas the 1963 Birmingham campaign and March on Washington produced the Civil Rights Act of 1964."
+        },
+        {
+          "id": "C",
+          "text": "Executive Order 9981 of 1948, which mandated equality of treatment and opportunity across all branches of the United States armed forces and ordered the abolition of segregated military units",
+          "isCorrect": false,
+          "distractorType": "Earlier Measure (Truman 1948 Military Desegregation)",
+          "explanation": "Incorrect. President Harry S. Truman issued Executive Order 9981 in July 1948—fifteen years prior to the 1963 Birmingham campaign—and military integration was largely completed during the Korean War."
+        },
+        {
+          "id": "D",
+          "text": "The Civil Rights Act of 1957, which established a bipartisan United States Commission on Civil Rights to investigate voting interference without outlawing segregated restaurants, hotels, or private workplaces",
+          "isCorrect": false,
+          "distractorType": "Earlier Measure (1957 Eisenhower Act)",
+          "explanation": "Incorrect. Signed by President Eisenhower in 1957 as the first federal civil rights legislation since Reconstruction, the watered-down 1957 Act lacked enforcement teeth and preceded the 1963 Birmingham protests by six years."
+        }
+      ],
+      "keyTakeaway": "Pair the two great SCLC Alabama campaigns with their exact federal legislative outcomes: Birmingham + March on Washington (1963) -> Civil Rights Act of 1964 (public accommodations & Title VII employment); Selma 'Bloody Sunday' (1965) -> Voting Rights Act of 1965 (literacy tests & federal registrars).",
+      "testTip": "Remember why Congress grounded the Civil Rights Act of 1964's public-accommodations ban in the Interstate Commerce Clause: in the Civil Rights Cases (1883), the Supreme Court had ruled that the Fourteenth Amendment regulated only *state* action, not private businesses—so Congress used interstate commerce (upheld in Heart of Atlanta Motel, 1964)!"
+    },
+    {
+      "id": "q_u8_16",
+      "unit": 8,
+      "topic": "8.5",
+      "topicTitle": "Early Civil Rights Movement (1940s–1960: Brown, Montgomery, Little Rock)",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_2",
+      "stem": "Between 1965 and 1968, how did younger activists in organizations such as the Student Nonviolent Coordinating Committee (under Stokely Carmichael) and the Black Panther Party depart from the strategy articulated in the 1963 excerpt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They relied exclusively on NAACP Legal Defense Fund test lawsuits before federal appellate judges to overturn segregation in state law and graduate schools",
+          "isCorrect": false,
+          "distractorType": "Earlier Strategy (1930s–1954 NAACP Courtroom Litigation)",
+          "explanation": "Incorrect. Incrementally challenging segregation in graduate and professional schools (such as Sweatt v. Painter, 1950) was Charles Hamilton Houston and Thurgood Marshall's pre-1954 NAACP litigation strategy, not the post-1965 radicalization of SNCC or the Black Panthers."
+        },
+        {
+          "id": "B",
+          "text": "They revived Booker T. Washington's Atlanta Compromise by counseling accommodation to Southern disenfranchisement in exchange for vocational trade schooling",
+          "isCorrect": false,
+          "distractorType": "Earlier Period Strategy (1895 Accommodationism)",
+          "explanation": "Incorrect. Booker T. Washington's 1895 Atlanta Compromise urged temporary accommodation to Jim Crow segregation while building agricultural and industrial skills—the polar opposite of 1960s Black Power militancy."
+        },
+        {
+          "id": "C",
+          "text": "They reorganized Marcus Garvey's Universal Negro Improvement Association to finance Black Star Line steamships for mass pan-African emigration to West Africa",
+          "isCorrect": false,
+          "distractorType": "Earlier Period Movement (1920s Garveyism)",
+          "explanation": "Incorrect. Although Marcus Garvey's 1920s UNIA inspired later Black cultural pride and economic nationalism, 1960s SNCC and the Black Panther Party fought for political, economic, and community power *inside* American cities rather than steamship repatriation."
+        },
+        {
+          "id": "D",
+          "text": "Frustrated by urban poverty and police brutality, they turned from interracial nonviolence toward Black Power, community control, and armed self-defense",
+          "isCorrect": true,
+          "explanation": "Correct. Even after the 1964 and 1965 legislative victories dismantled Southern de jure Jim Crow, Black residents in Northern and Western cities like Watts (1965), Newark, and Detroit (1967) still faced impoverished ghetto housing, joblessness, and police violence—prompting SNCC under Carmichael and Huey Newton and Bobby Seale's Black Panther Party (1966) to embrace Black Power, cultural pride, community survival programs, and armed self-defense."
+        }
+      ],
+      "keyTakeaway": "After 1965, as the movement confronted entrenched Northern and Western de facto segregation, economic inequality, and police brutality, groups like SNCC and the Black Panthers shifted from King's interracial Christian nonviolence toward Black Power, racial pride, and self-determination.",
+      "testTip": "Use August 1965 (six days after the Voting Rights Act was signed, the Watts uprising erupted in Los Angeles) as the chronological pivot in Civil Rights essays between the Southern de jure phase (1954–1965) and the national urban/economic Black Power phase (1965–1975)."
+    },
+    {
+      "id": "q_u8_17",
+      "unit": 8,
+      "topic": "8.6",
+      "topicTitle": "America as a World Power (Eisenhower, JFK, Cuba & Decolonization)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following accurately characterizes President John F. Kennedy's 'Flexible Response' defense doctrine (1961–1963) in contrast to the Eisenhower administration's 'New Look' reliance on massive nuclear retaliation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Scaling back direct American ground commitments in Asia by furnishing military hardware and economic aid only to regional allies willing to supply their own frontline combat troops",
+          "isCorrect": false,
+          "distractorType": "Later Doctrine Conflation (Nixon Doctrine, 1969)",
+          "explanation": "Incorrect. Expecting Asian allies to furnish their own combat manpower while the United States supplied money, weapons, and airpower defined President Richard Nixon's 1969 Guam/Nixon Doctrine, not Kennedy's 1961 buildup."
+        },
+        {
+          "id": "B",
+          "text": "Expanding conventional armed forces and elite counterinsurgency units like the Green Berets so the United States could fight limited Third World wars without facing a stark choice between humiliation or nuclear holocaust",
+          "isCorrect": true,
+          "explanation": "Correct. Criticizing Eisenhower and Dulles's 'More Bang for the Buck' reliance on nuclear brinkmanship as unusable against guerrilla ‘wars of national liberation’ in places like Vietnam and Latin America, Kennedy and Defense Secretary Robert McNamara expanded conventional divisions, Special Forces (Green Berets), AND strategic missiles to create calibrated options across every level of conflict."
+        },
+        {
+          "id": "C",
+          "text": "Freezing the deployment of intercontinental ballistic missiles and anti-ballistic missile defense batteries through bilateral arms-control treaties and grain trade agreements with the Soviet Union and Communist China",
+          "isCorrect": false,
+          "distractorType": "Later Policy Conflation (Nixon–Kissinger Détente, 1972)",
+          "explanation": "Incorrect. Bilateral strategic arms caps (SALT I / ABM Treaty), grain deals, and diplomatic opening to Beijing characterized Nixon and Henry Kissinger's détente in 1972; Kennedy actually accelerated U.S. ICBM and Polaris submarine deployments."
+        },
+        {
+          "id": "D",
+          "text": "Conditioning United States diplomatic recognition, military credit sales, and bilateral foreign aid upon recipient governments' adherence to international human-rights standards rather than strictly anticommunist alignment",
+          "isCorrect": false,
+          "distractorType": "Later Policy Conflation (Carter Human Rights Diplomacy, 1977)",
+          "explanation": "Incorrect. Elevating human rights over automatic support for anticommunist dictatorships was the signature foreign-policy initiative of President Jimmy Carter (1977–1981)."
+        }
+      ],
+      "keyTakeaway": "While Eisenhower's 'New Look' sought fiscal restraint ('More Bang for the Buck') by relying on nuclear deterrence and CIA covert coups, JFK's 'Flexible Response' built up conventional troops and Green Beret counterinsurgency forces—enabling deeper incremental entanglement in South Vietnam.",
+      "testTip": "Compare the Cold War doctrines in chronological order: Truman Containment (1947) -> NSC-68 Militarization (1950) -> Eisenhower New Look / Massive Retaliation (1954) -> JFK Flexible Response (1961) -> Nixon Doctrine / Détente (1969–1972) -> Carter Human Rights (1977)."
+    },
+    {
+      "id": "q_u8_18",
+      "unit": 8,
+      "topic": "8.6",
+      "topicTitle": "America as a World Power (Eisenhower, JFK, Cuba & Decolonization)",
+      "skill": "Sourcing and Situation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "In his January 1961 Farewell Address, President Dwight D. Eisenhower departed from typical Cold War rhetoric by warning Americans to guard against the 'unwarranted influence' of which postwar institutional development?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Permanent diplomatic alliances with European powers that risked entangling the republic in foreign territorial quarrels unrelated to Western Hemisphere trade",
+          "isCorrect": false,
+          "distractorType": "Earlier Presidential Farewell (Washington, 1796)",
+          "explanation": "Incorrect. Warning against permanent European alliances belonged to George Washington's 1796 Farewell Address (and Thomas Jefferson's 1801 Inaugural); as the first Supreme Allied Commander of NATO, Eisenhower strongly supported the Atlantic alliance."
+        },
+        {
+          "id": "B",
+          "text": "Binding collective-security covenants in international organizations that could obligate United States military deployments abroad without congressional approval",
+          "isCorrect": false,
+          "distractorType": "Earlier Debate (Lodge Reservations on Article X, 1919)",
+          "explanation": "Incorrect. Objecting to collective-security obligations under Article X of the League of Nations Covenant was Senator Henry Cabot Lodge's central critique of the Treaty of Versailles in 1919."
+        },
+        {
+          "id": "C",
+          "text": "A permanent 'military-industrial complex' linking an immense peacetime defense establishment, corporate munitions contractors, and federally funded university research",
+          "isCorrect": true,
+          "explanation": "Correct. Drawing on his authority as a five-star World War II general, Eisenhower warned in January 1961 that the unprecedented conjunction of a huge permanent military establishment and a lucrative arms industry threatened to distort democratic priorities, federal budgets, and independent academic inquiry."
+        },
+        {
+          "id": "D",
+          "text": "Foreign petroleum cartels in the Middle East whose coordinated production cutbacks and embargoes threatened to cripple American industrial energy independence",
+          "isCorrect": false,
+          "distractorType": "Later Presidential Warning (Nixon/Carter OPEC Energy Crisis, 1970s)",
+          "explanation": "Incorrect. Warnings over dependence on OPEC oil imports became central presidential themes in the 1970s under Richard Nixon ('Project Independence') and Jimmy Carter's 1979 Crisis of Confidence address, not Eisenhower's 1961 Farewell."
+        }
+      ],
+      "keyTakeaway": "Eisenhower's 1961 Farewell Address coined the term 'military-industrial complex,' warning that permanent Cold War mobilization created vested corporate, bureaucratic, and congressional interests that could warp American democracy.",
+      "testTip": "APUSH loves pairing the two famous presidential Farewell Addresses across centuries: Washington (1796: avoid permanent alliances & partisan factions) vs. Eisenhower (1961: beware the military-industrial complex)."
+    },
+    {
+      "id": "q_u8_19",
+      "unit": 8,
+      "topic": "8.6",
+      "topicTitle": "America as a World Power (Eisenhower, JFK, Cuba & Decolonization)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "After the October 1962 Cuban Missile Crisis brought the United States and the Soviet Union to the brink of nuclear war—resolved via a U.S. non-invasion pledge and a secret agreement to remove Jupiter missiles from Turkey—which diplomatic step immediately followed in 1963?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ratification of the Panama Canal Treaties transferring gradual sovereign jurisdiction over the Isthmian Canal Zone to Panama by the close of the twentieth century",
+          "isCorrect": false,
+          "distractorType": "Later Treaty (Carter Torrijos–Carter Treaties, 1977–1978)",
+          "explanation": "Incorrect. The Panama Canal Treaties were negotiated and narrowly ratified by the Senate during the Carter administration in 1977–1978, fifteen years after the Cuban Missile Crisis."
+        },
+        {
+          "id": "B",
+          "text": "Signing of the multilateral Helsinki Accords recognizing post-World War II European borders while committing communist signatories to respect fundamental human rights",
+          "isCorrect": false,
+          "distractorType": "Later Agreement (Ford Helsinki Final Act, 1975)",
+          "explanation": "Incorrect. President Gerald Ford signed the Helsinki Accords with thirty-four nations in 1975 during 1970s détente, not in the aftermath of the 1962 Cuban crisis."
+        },
+        {
+          "id": "C",
+          "text": "Adoption of the Geneva Accords partitioning Vietnam along the seventeenth parallel pending internationally supervised reunification elections in 1956",
+          "isCorrect": false,
+          "distractorType": "Earlier Agreement (1954 Indochina Settlement)",
+          "explanation": "Incorrect. The Geneva Accords ending French colonial rule in Indochina were signed in July 1954—eight years *before* the Cuban Missile Crisis."
+        },
+        {
+          "id": "D",
+          "text": "Installation of a direct Washington–Moscow communications 'hotline' and ratification of the Limited Nuclear Test Ban Treaty outlawing atmospheric nuclear tests",
+          "isCorrect": true,
+          "explanation": "Correct. Soberingly aware of how slow communication and miscalculation had nearly triggered nuclear catastrophe over Cuba in October 1962, President Kennedy and Soviet Premier Nikita Khrushchev established the Moscow–Washington teletype 'hotline' in June 1963 and signed the Limited Nuclear Test Ban Treaty in August 1963 barring nuclear weapons tests in the atmosphere, outer space, and underwater."
+        }
+      ],
+      "keyTakeaway": "Following the failed 1961 Bay of Pigs invasion, Soviet deployment of nuclear missiles in Cuba triggered the October 1962 Cuban Missile Crisis; stepping back from nuclear war prompted a brief thaw marked by the 1963 Moscow–Washington Hotline and the Limited Nuclear Test Ban Treaty.",
+      "testTip": "Trace the Cuba escalation chain (1959–1963): Castro topples U.S.-backed dictator Fulgencio Batista (1959) -> CIA plans exile invasion under Eisenhower -> JFK authorizes failed Bay of Pigs landing (April 1961) -> Castro seeks Soviet protection & Khrushchev places missiles in Cuba -> JFK naval 'quarantine' (Oct 1962) -> Hotline & Test Ban Treaty (1963)."
+    },
+    {
+      "id": "q_u8_20",
+      "unit": 8,
+      "topic": "8.6",
+      "topicTitle": "America as a World Power (Eisenhower, JFK, Cuba & Decolonization)",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following covert interventions or diplomatic stances occurred during the Eisenhower administration (1953–1961) as the United States responded to Third World nationalism and decolonization?\n\nI. The CIA-backed 1953 coup (Operation Ajax) that toppled Iranian Prime Minister Mohammad Mossadegh after he nationalized foreign-owned oil fields and restored autocratic power to Shah Mohammad Reza Pahlavi\nII. The CIA-orchestrated 1954 coup (Operation PBSUCCESS) that overthrew elected Guatemalan President Jacobo Árbenz after his agrarian reforms expropriated uncultivated land held by the United Fruit Company\nIII. Diplomatic pressure compelling Britain, France, and Israel to withdraw troops after they invaded Egypt to seize the nationalized Suez Canal in October 1956\nIV. Execution of the CIA-trained Brigade 2506 amphibious exile landing at Cuba's Bay of Pigs in an unsuccessful bid to overthrow Fidel Castro",
+      "options": [
+        {
+          "id": "A",
+          "text": "I, II, and III only",
+          "isCorrect": true,
+          "explanation": "Correct. Statements I, II, and III all occurred under President Eisenhower: CIA coups in Iran (1953) and Guatemala (1954) exemplified reliance on covert action against nationalist leaders suspected of Soviet sympathies, while in the 1956 Suez Crisis Eisenhower opposed Anglo-French-Israeli aggression lest Arab states align with Moscow. Statement IV—although planned late in Eisenhower's term—was authorized and executed in April 1961 under President John F. Kennedy."
+        },
+        {
+          "id": "B",
+          "text": "I and III only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits 1954 Guatemala Coup)",
+          "explanation": "Incorrect. While both the 1953 Iranian coup (I) and 1956 Suez diplomacy (III) occurred under Eisenhower, this choice omits Operation PBSUCCESS in Guatemala (II), one of the Eisenhower CIA's signature Cold War interventions in Latin America."
+        },
+        {
+          "id": "C",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Administration Conflation (Includes JFK 1961 Bay of Pigs)",
+          "explanation": "Incorrect. The Bay of Pigs landing (IV) took place in April 1961—three months into John F. Kennedy's presidency—and this option omits Eisenhower's pivotal handling of the 1956 Suez Crisis (III)."
+        },
+        {
+          "id": "D",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Conflation (Includes 1961 Bay of Pigs & Omits Iran)",
+          "explanation": "Incorrect. Statement IV occurred under President Kennedy in April 1961, while omitting Operation Ajax in Iran (I), which occurred in August 1953 during Eisenhower's first year in office."
+        }
+      ],
+      "keyTakeaway": "Viewing decolonizing nationalist movements through a Cold War lens, the Eisenhower administration used covert CIA coups in Iran (1953) and Guatemala (1954)—sowing anti-American resentment that surfaced decades later in the 1979 Iranian Revolution.",
+      "testTip": "Connect 8.6 directly to 8.10: the 1953 CIA coup restoring Shah Mohammad Reza Pahlavi in Iran directly fueled Iranian anger toward the United States, culminating in the 1979 Iranian Revolution and 444-day Hostage Crisis when President Carter admitted the ailing Shah for medical treatment."
+    },
+    {
+      "id": "q_u8_21",
+      "unit": 8,
+      "topic": "8.7",
+      "topicTitle": "The Vietnam War (Gulf of Tonkin, Tet Offensive & Vietnamization)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_3",
+      "stem": "How did President Lyndon B. Johnson utilize the sweeping authority conferred by the August 1964 congressional resolution over the ensuing four years?",
+      "options": [
+        {
+          "id": "A",
+          "text": "He treated the resolution as the functional equivalent of a formal declaration of war, launching sustained Operation Rolling Thunder bombing campaigns and escalating American troop strength in South Vietnam past half a million",
+          "isCorrect": true,
+          "explanation": "Correct. Passed 416–0 in the House and 88–2 in the Senate after disputed reports of North Vietnamese torpedo-boat attacks on the USS Maddox and USS Turner Joy, the Gulf of Tonkin Resolution became LBJ's legal 'blank check'—allowing him to Americanize the war from ~16,000 advisers to 536,000 combat troops by 1968 without ever asking Congress to declare war."
+        },
+        {
+          "id": "B",
+          "text": "He steadily withdrew American ground divisions while transferring frontline combat duties to South Vietnamese forces under 'Vietnamization,' paired with covert aerial bombardment and a ground incursion into neutral Cambodia",
+          "isCorrect": false,
+          "distractorType": "Administration Conflation (Nixon 1969–1973 Strategy)",
+          "explanation": "Incorrect. 'Vietnamization' troop withdrawals combined with Operation Menu bombing and the 1970 incursion into Cambodia were policies implemented by President Richard Nixon after 1969, not Lyndon Johnson between 1964 and 1968."
+        },
+        {
+          "id": "C",
+          "text": "He dispatched an initial contingent of sixteen thousand military advisers and Green Beret counterinsurgency trainers to support South Vietnamese President Ngo Dinh Diem's rural 'Strategic Hamlet' relocation program",
+          "isCorrect": false,
+          "distractorType": "Earlier Escalation Phase (JFK 1961–1963)",
+          "explanation": "Incorrect. Expanding U.S. military advisers to roughly 16,000 and backing Ngo Dinh Diem's Strategic Hamlet program occurred under President John F. Kennedy between 1961 and November 1963 (when both Diem and Kennedy were assassinated)."
+        },
+        {
+          "id": "D",
+          "text": "He concluded the Paris Peace Accords with North Vietnam, securing the return of American prisoners of war and full withdrawal of U.S. combat units while allowing North Vietnamese forces to remain in South Vietnam",
+          "isCorrect": false,
+          "distractorType": "Later Settlement (Nixon/Kissinger Jan 1973 Accords)",
+          "explanation": "Incorrect. The Paris Peace Accords were signed in January 1973 by the Nixon administration (negotiated by Henry Kissinger and Le Duc Tho), five years after LBJ left the presidency."
+        }
+      ],
+      "keyTakeaway": "The Gulf of Tonkin Resolution (August 1964) gave President Lyndon B. Johnson open-ended congressional authorization ('all necessary measures') to wage a massive, undeclared war in Vietnam—marking a peak of the Cold War 'imperial presidency.'",
+      "testTip": "Memorize the Vietnam escalation ladder by president: Truman/Eisenhower (aid to France, then Domino Theory & backing Ngo Dinh Diem after 1954 Geneva Accords) -> JFK (~16,000 advisers & Green Berets) -> LBJ (1964 Gulf of Tonkin -> 536,000 combat troops & Rolling Thunder) -> Nixon (Vietnamization + Cambodia/Laos widening + 1973 Paris Peace Accords)."
+    },
+    {
+      "id": "q_u8_22",
+      "unit": 8,
+      "topic": "8.7",
+      "topicTitle": "The Vietnam War (Gulf of Tonkin, Tet Offensive & Vietnamization)",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_3",
+      "stem": "In November 1973, Congress sought to reclaim its constitutional authority and prevent future open-ended executive war-making like that authorized in the 1964 resolution by enacting which measure over President Richard Nixon's veto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The National Security Act of 1947, which consolidated the military branches under a single Department of Defense and created the Central Intelligence Agency and National Security Council",
+          "isCorrect": false,
+          "distractorType": "Earlier Statute (1947 Cold War Executive Centralization)",
+          "explanation": "Incorrect. Signed by President Truman in 1947, the National Security Act centralized and *expanded* executive national-security machinery at the dawn of the Cold War rather than curbing presidential war powers."
+        },
+        {
+          "id": "B",
+          "text": "The Boland Amendments of 1982–1984, which barred the Central Intelligence Agency and Defense Department from spending appropriated federal funds to assist Contra insurgents fighting Nicaragua's Sandinista regime",
+          "isCorrect": false,
+          "distractorType": "Later Statute (1980s Reagan Central America Restriction)",
+          "explanation": "Incorrect. Enacted during the Reagan administration in the 1980s (and covertly circumvented in the Iran-Contra Affair), the Boland Amendments targeted aid to Nicaraguan insurgents rather than establishing general rules for U.S. troop deployments."
+        },
+        {
+          "id": "C",
+          "text": "The Neutrality Act of 1937, which barred American citizens from traveling on belligerent passenger vessels and banned loans or arms shipments to nations locked in foreign civil wars",
+          "isCorrect": false,
+          "distractorType": "Earlier Statute (1937 Interwar Isolationism)",
+          "explanation": "Incorrect. Passed during the Spanish Civil War and Sino-Japanese War in the 1930s, the Neutrality Acts regulated private arms trade and travel rather than presidential troop-deployment deadlines."
+        },
+        {
+          "id": "D",
+          "text": "The War Powers Resolution of 1973, which required the president to notify Congress within forty-eight hours of deploying armed forces and withdraw them within sixty days absent congressional authorization",
+          "isCorrect": true,
+          "explanation": "Correct. Repealing the Gulf of Tonkin Resolution in 1971 and outraged by revelations of Nixon's secret bombing of Cambodia, Congress overrode Nixon's veto in November 1973 to pass the War Powers Act, imposing a 48-hour reporting mandate and a 60-day withdrawal clock (plus a 30-day safe-exit window) unless Congress formally declared war or authorized force."
+        }
+      ],
+      "keyTakeaway": "The War Powers Resolution of 1973 directly reversed the blank-check precedent of the 1964 Gulf of Tonkin Resolution, attempting to reassert Congress's Article I war power against the Cold War 'imperial presidency.'",
+      "testTip": "Always pair the two Vietnam constitutional bookends: Gulf of Tonkin Resolution (1964, Congress delegates sweeping war authority to the President) -> War Powers Act (1973, Congress reclaims war authority over Nixon's veto)."
+    },
+    {
+      "id": "q_u8_23",
+      "unit": 8,
+      "topic": "8.7",
+      "topicTitle": "The Vietnam War (Gulf of Tonkin, Tet Offensive & Vietnamization)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_3",
+      "stem": "Which combination of events in 1968 and 1971 most severely widened the domestic 'credibility gap' by exposing sharp contradictions between optimistic executive assurances about Vietnam and actual military or historical realities?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Soviet downing of Francis Gary Powers's U-2 reconnaissance plane after Washington claimed it was a weather aircraft, collapsing the 1960 Paris Summit",
+          "isCorrect": false,
+          "distractorType": "Earlier Event (1960 Eisenhower U-2 Affair)",
+          "explanation": "Incorrect. Although the May 1960 U-2 spy-plane incident embarrassed the Eisenhower administration by exposing a false weather-plane cover story, it occurred prior to large-scale U.S. combat involvement in Vietnam."
+        },
+        {
+          "id": "B",
+          "text": "The January 1968 Tet Offensive across South Vietnam and the 1971 leak of the Pentagon Papers documenting decades of executive deception",
+          "isCorrect": true,
+          "explanation": "Correct. Just months after General William Westmoreland assured Americans that the 'end begins to come into view,' Viet Cong and North Vietnamese forces struck over 100 South Vietnamese cities—including the U.S. Embassy compound in Saigon—during the January 1968 Tet Offensive (prompting Walter Cronkite to call the war a stalemate and LBJ to drop out of the 1968 race). In 1971, Daniel Ellsberg's leak of the classified Pentagon Papers confirmed that multiple administrations had systematically misled Congress and the public."
+        },
+        {
+          "id": "C",
+          "text": "North Korea's capture of the naval intelligence vessel USS Pueblo in January 1968 alongside the Soviet-led Warsaw Pact invasion crushing Czechoslovakia's 'Prague Spring'",
+          "isCorrect": false,
+          "distractorType": "Contemporaneous Events Unrelated to Vietnam Credibility Gap (1968)",
+          "explanation": "Incorrect. While both the USS Pueblo seizure and the Soviet invasion of Czechoslovakia occurred during the tumultuous year of 1968, neither exposed U.S. executive deception regarding progress in Vietnam."
+        },
+        {
+          "id": "D",
+          "text": "Disclosure of covert arms sales to Iran to finance Nicaraguan Contras in defiance of congressional bans following the Marine barracks bombing in Beirut",
+          "isCorrect": false,
+          "distractorType": "Later Period Scandal (Reagan Iran-Contra Affair, 1986)",
+          "explanation": "Incorrect. The Beirut barracks bombing (1983) and Iran-Contra scandal (1986) damaged the Reagan administration's credibility during Period 9, more than a decade after the Vietnam War ended."
+        }
+      ],
+      "keyTakeaway": "Although a tactical military setback for Viet Cong forces, the January 1968 Tet Offensive was a devastating political turning point in the United States: televised urban combat shattered official claims of imminent victory, widened the 'credibility gap,' and led LBJ not to seek reelection.",
+      "testTip": "Remember why 1968 is the ultimate pivot year of Period 8: Tet Offensive (Jan) -> LBJ withdraws from race (March) -> Assassinations of MLK Jr. (April) & Robert F. Kennedy (June) -> Chaotic Chicago Democratic Convention protests (Aug) -> Election of Richard Nixon over Hubert Humphrey & third-party segregationist George Wallace (Nov)."
+    },
+    {
+      "id": "q_u8_24",
+      "unit": 8,
+      "topic": "8.7",
+      "topicTitle": "The Vietnam War (Gulf of Tonkin, Tet Offensive & Vietnamization)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Although President Richard Nixon steadily reduced American troop levels in South Vietnam under 'Vietnamization,' which April 1970 decision abruptly reignited nationwide campus antiwar strikes and led to fatal shootings of student protesters at Kent State and Jackson State Universities?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Replacing local Selective Service student deferments with a national draft lottery while ratifying the Twenty-Sixth Amendment lowering the federal voting age from twenty-one to eighteen",
+          "isCorrect": false,
+          "distractorType": "Related Reform Measures (1969 Draft Lottery & 1971 Voting Age)",
+          "explanation": "Incorrect. Instituting the draft lottery (late 1969) and ratifying the Twenty-Sixth Amendment (1971, responding to 'old enough to fight, old enough to vote') tended to defuse rather than trigger the explosive May 1970 campus strikes."
+        },
+        {
+          "id": "B",
+          "text": "Launching the intense 'Christmas Bombings' (Operation Linebacker II) against Hanoi and Haiphong in December 1972 to force North Vietnam back to the negotiating table before the Paris Peace Accords",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (December 1972 Bombing)",
+          "explanation": "Incorrect. Operation Linebacker II occurred in December 1972—two and a half years *after* the May 1970 Kent State and Jackson State shootings—just weeks before the January 1973 Paris Peace Accords."
+        },
+        {
+          "id": "C",
+          "text": "Ordering a joint American and South Vietnamese ground invasion of neutral Cambodia to destroy North Vietnamese supply sanctuaries and military command headquarters along the Ho Chi Minh Trail",
+          "isCorrect": true,
+          "explanation": "Correct. On April 30, 1970, Nixon announced on national television that U.S. ground troops were crossing into neutral Cambodia; viewing this as a shocking widening of a war Nixon had promised to wind down, hundreds of colleges erupted in strikes, culminating in Ohio National Guardsmen killing four students at Kent State (May 4) and police killing two Black students at Jackson State (May 15)."
+        },
+        {
+          "id": "D",
+          "text": "Mining North Vietnam's Haiphong Harbor while resuming sustained aerial bombardment under Operation Linebacker I to blunt Hanoi's conventional cross-border Easter Offensive in spring 1972",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Spring 1972 Easter Offensive Response)",
+          "explanation": "Incorrect. Nixon's mining of Haiphong Harbor and Operation Linebacker I took place in May 1972—simultaneously with his summit in Moscow—two years after the April–May 1970 Cambodian incursion and campus shootings."
+        }
+      ],
+      "keyTakeaway": "Nixon's paradoxical Vietnam strategy combined gradual U.S. troop withdrawals ('Vietnamization') with geographic escalation into Cambodia (1970) and Laos (1971), igniting fierce domestic protest at Kent State and Jackson State and prompting Congress to repeal the Gulf of Tonkin Resolution.",
+      "testTip": "Link Vietnam directly to the 26th Amendment (1971): outrage that 18-year-olds could be drafted to fight in Vietnam while barred from voting until age 21 propelled the fastest constitutional amendment ratification in U.S. history."
+    },
+    {
+      "id": "q_u8_25",
+      "unit": 8,
+      "topic": "8.8",
+      "topicTitle": "LBJ's Great Society & the Warren Court",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following landmark Supreme Court rulings decided under Chief Justice Earl Warren (1953–1969) specifically expanded the procedural constitutional rights of criminal suspects by incorporating Bill of Rights protections against state governments?\n\nI. Gideon v. Wainwright (1963), holding that the Sixth and Fourteenth Amendments obligate state courts to provide defense counsel at public expense to indigent felony defendants\nII. Engel v. Vitale (1962), ruling that state-composed nondenominational prayer recited in public school classrooms violates the First Amendment's Establishment Clause\nIII. Miranda v. Arizona (1966), holding that statements obtained during custodial police interrogation are inadmissible unless suspects were warned of their right to silence and legal counsel\nIV. Regents of the University of California v. Bakke (1978), invalidating rigid racial admissions quotas at state medical schools while permitting race to be weighed as one admissions factor",
+      "options": [
+        {
+          "id": "A",
+          "text": "I only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Selection (Omits Miranda, 1966)",
+          "explanation": "Incorrect. While Gideon v. Wainwright (I) was a cornerstone of the Warren Court's criminal-procedure revolution, this choice omits Miranda v. Arizona (III), which similarly protected criminal suspects under the Fifth and Sixth Amendments."
+        },
+        {
+          "id": "B",
+          "text": "I and III only",
+          "isCorrect": true,
+          "explanation": "Correct. Both Gideon v. Wainwright (1963, right to appointed counsel) and Miranda v. Arizona (1966, custodial interrogation warnings)—alongside Mapp v. Ohio (1961, exclusionary rule)—expanded the procedural rights of criminal defendants and drew fierce 'law and order' conservative criticism. Statement II (Engel v. Vitale) was a Warren Court Establishment Clause religion case rather than criminal procedure, and Statement IV (Bakke, 1978) was a Burger Court affirmative-action ruling."
+        },
+        {
+          "id": "C",
+          "text": "I, II, and III only",
+          "isCorrect": false,
+          "distractorType": "Category Conflation (Includes School Prayer Ruling)",
+          "explanation": "Incorrect. Although Engel v. Vitale (II) was indeed a famous 1962 Warren Court decision, it concerned public school prayer under the First Amendment Establishment Clause rather than the procedural rights of criminal suspects."
+        },
+        {
+          "id": "D",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Court & Category Conflation (Includes Engel & 1978 Burger Court Bakke)",
+          "explanation": "Incorrect. Statement II addressed school prayer rather than criminal suspects, Statement IV (Bakke, 1978) was decided nine years after Earl Warren retired under Chief Justice Warren Burger on university affirmative action, and this choice omits Gideon (I)."
+        }
+      ],
+      "keyTakeaway": "The Warren Court (1953–1969) transformed constitutional law across four major fronts: ending de jure segregation (Brown), criminal-procedure rights (Mapp, Gideon, Miranda), First Amendment church-state separation (Engel), and marital privacy / 'one person, one vote' reapportionment (Griswold, Baker v. Carr).",
+      "testTip": "Read stems carefully on Warren Court questions: distinguish criminal-procedure cases (Mapp, Escobedo, Gideon, Miranda) from Establishment Clause school-prayer cases (Engel v. Vitale), privacy cases (Griswold v. Connecticut), and Burger Court cases after 1969 (Roe, Swann, Bakke, U.S. v. Nixon)."
+    },
+    {
+      "id": "q_u8_26",
+      "unit": 8,
+      "topic": "8.8",
+      "topicTitle": "LBJ's Great Society & the Warren Court",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_5",
+      "stem": "The October 1965 statutory amendments excerpted above directly dismantled which restrictive pillar of twentieth-century United States immigration law?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Chinese Exclusion Act of 1882, which suspended immigration of Chinese laborers and barred Chinese nationals from naturalization until Congress repealed it during World War II in 1943",
+          "isCorrect": false,
+          "distractorType": "Earlier Repealed Statute (Repealed by Magnuson Act, 1943)",
+          "explanation": "Incorrect. Congress had already repealed the 1882 Chinese Exclusion Act in December 1943 (via the Magnuson Act, granting China a token quota of 105 visas per year) because Nationalist China was a key World War II ally against Japan."
+        },
+        {
+          "id": "B",
+          "text": "The Gentlemen's Agreement of 1907–1908, an informal executive arrangement under which Tokyo withheld passports for Japanese laborers in return for ending segregated schooling in San Francisco",
+          "isCorrect": false,
+          "distractorType": "Earlier Superseded Arrangement (1907–1908)",
+          "explanation": "Incorrect. Theodore Roosevelt's informal 1907–1908 Gentlemen's Agreement had already been superseded forty years earlier when Congress unilaterally banned Japanese immigration in the Immigration Act of 1924."
+        },
+        {
+          "id": "C",
+          "text": "The National Origins Act of 1924, which had favored Northern and Western Europeans using discriminatory census quotas while virtually excluding Asian and Southern or Eastern European immigrants",
+          "isCorrect": true,
+          "explanation": "Correct. Enacted at the height of 1920s nativism (and reaffirmed in 1952 via McCarran-Walter), the Johnson-Reed / National Origins Act of 1924 capped visas to mirror old ethnic proportions and barred immigrants 'ineligible to citizenship' across an Asiatic Barred Zone; the Hart-Celler Immigration and Nationality Act of 1965 abolished national-origins quotas entirely, replacing them with equal 20,000 per-country caps (Eastern Hemisphere), a new 120,000 Western Hemisphere ceiling, and family-reunification/skill preferences."
+        },
+        {
+          "id": "D",
+          "text": "The Immigration Reform and Control Act of 1986, which imposed federal civil and criminal sanctions on employers knowingly hiring undocumented workers while granting amnesty to long-term residents",
+          "isCorrect": false,
+          "distractorType": "Later Period Statute (Reagan IRCA, 1986)",
+          "explanation": "Incorrect. Signed by President Ronald Reagan twenty-one years *after* the 1965 Hart-Celler Act, the 1986 Simpson-Mazzoli Act (IRCA) addressed unauthorized immigration that had grown partly in response to the 1965 Act's first-ever Western Hemisphere numerical ceiling."
+        }
+      ],
+      "keyTakeaway": "Infused with the egalitarian spirit of the Civil Rights Movement and Great Society, the Immigration and Nationality Act of 1965 (Hart-Celler Act) abolished the nativist 1924 National Origins quota system, replacing racial/ethnic preferences with family reunification and occupational skills.",
+      "testTip": "Always pair the two turning-point immigration laws of the 20th century: 1924 National Origins Act (closes the door on Southern/Eastern Europe & Asia) -> 1965 Hart-Celler Act (abolishes national-origins quotas, sparking the post-1965 wave from Latin America & Asia)."
+    },
+    {
+      "id": "q_u8_27",
+      "unit": 8,
+      "topic": "8.8",
+      "topicTitle": "LBJ's Great Society & the Warren Court",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_5",
+      "stem": "Although President Johnson and congressional sponsors predicted in 1965 that the amendments excerpted above would not prove 'revolutionary,' what was the law's most transformative long-term demographic effect after 1965?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A dramatic surge in immigration from Latin America and Asia that transformed the nation's demographic makeup over subsequent decades",
+          "isCorrect": true,
+          "explanation": "Correct. Lawmakers assumed family-reunification visas would primarily benefit existing European-descended Americans, yet Europeans in prosperous post-Marshall Plan economies had less incentive to emigrate; instead, skilled Asian professionals used occupational visas and then sponsored extended relatives ('chain migration'), while the new 120,000 Western Hemisphere cap (coupled with ending the Bracero Program in 1964) reshaped both legal and unauthorized Latin American migration."
+        },
+        {
+          "id": "B",
+          "text": "A massive influx of Italian, Polish, and Russian Jewish industrial laborers into Northeastern textile towns and Midwest steel districts",
+          "isCorrect": false,
+          "distractorType": "Earlier Migration Wave (1890–1914 'New Immigrants')",
+          "explanation": "Incorrect. Large-scale Southern and Eastern European industrial migration ('New Immigrants') peaked between 1890 and 1914 in Period 6/7 before World War I and the 1921/1924 quota acts curtailed it."
+        },
+        {
+          "id": "C",
+          "text": "The internal relocation of roughly six million African Americans out of the rural Jim Crow South into Northern and Western urban centers",
+          "isCorrect": false,
+          "distractorType": "Internal Migration Conflation (1916–1970 Great Migration)",
+          "explanation": "Incorrect. The movement of six million African Americans from the rural South to cities like Chicago, Detroit, New York, and Los Angeles was the internal First and Second Great Migration (1916–1970), not international immigration under the 1965 Act."
+        },
+        {
+          "id": "D",
+          "text": "Widespread westward flight of displaced Great Plains tenant farmers from Dust Bowl counties into California's Central Valley agricultural towns",
+          "isCorrect": false,
+          "distractorType": "Earlier Internal Migration (1930s Dust Bowl 'Okies')",
+          "explanation": "Incorrect. The migration of 'Okie' and 'Arkie' farm families to California's agricultural valleys occurred during the 1930s Great Depression ecological disaster, three decades prior to the 1965 Immigration Act."
+        }
+      ],
+      "keyTakeaway": "By abolishing European-skewed quotas, prioritizing family reunification and professional skills, and capping Western Hemisphere visas for the first time, the 1965 Immigration Act unexpectedly shifted the primary sources of U.S. immigration from Europe to Latin America and Asia.",
+      "testTip": "Notice the unintended interplay in 1964–1965: Congress ended the Mexican Bracero guest-worker program (1964) and simultaneously imposed the first numerical cap (120,000) on Western Hemisphere visas in the 1965 Act—turning long-standing circular seasonal labor flows into unauthorized migration debates by the 1970s–1980s."
+    },
+    {
+      "id": "q_u8_28",
+      "unit": 8,
+      "topic": "8.8",
+      "topicTitle": "LBJ's Great Society & the Warren Court",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_5",
+      "stem": "Viewed within the broader legislative agenda of President Lyndon B. Johnson's Great Society (1964–1968), which 1965 enactment expanded the federal welfare state into subsidized health insurance—a policy arena that Franklin D. Roosevelt's 1935 Social Security Act had deliberately omitted?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Enactment of the Glass-Steagall Banking Act creating the Federal Deposit Insurance Corporation to insure bank deposits and separate commercial from investment banking",
+          "isCorrect": false,
+          "distractorType": "Earlier New Deal Statute (1933 Financial Reform)",
+          "explanation": "Incorrect. The Glass-Steagall Act (Banking Act of 1933) was a First New Deal financial reform stabilizing commercial banks during the Great Depression, unrelated to health insurance."
+        },
+        {
+          "id": "B",
+          "text": "Passage of the Personal Responsibility and Work Opportunity Reconciliation Act replacing open-ended federal family welfare entitlements with state block grants and work requirements",
+          "isCorrect": false,
+          "distractorType": "Later Statute & Opposite Direction (1996 Welfare Reform)",
+          "explanation": "Incorrect. Signed by President Bill Clinton with a Republican Congress in 1996 (Period 9), PRWORA *curtailed* welfare entitlements (replacing AFDC with TANF) rather than expanding Great Society health insurance."
+        },
+        {
+          "id": "C",
+          "text": "Creation of the Works Progress Administration employing millions of jobless breadwinners on public bridges, highways, municipal buildings, and Federal One cultural arts projects",
+          "isCorrect": false,
+          "distractorType": "Earlier New Deal Agency (1935 Emergency Work Relief)",
+          "explanation": "Incorrect. Established in 1935 during the Second New Deal, the WPA provided temporary public-works jobs during mass Depression unemployment rather than permanent federal health insurance."
+        },
+        {
+          "id": "D",
+          "text": "Creation of Medicare and Medicaid through the Social Security Amendments of 1965 to fund hospital and medical coverage for Americans aged sixty-five and older and low-income families",
+          "isCorrect": true,
+          "explanation": "Correct. Fearful of American Medical Association opposition in 1935 (and blocked again under Truman in the late 1940s), New Deal reformers had left health insurance out of Social Security; leveraging his 1964 landslide, LBJ enacted Medicare (universal federal health insurance for seniors regardless of income) and Medicaid (federal-state medical coverage for low-income citizens) in July 1965."
+        }
+      ],
+      "keyTakeaway": "Building upon—and extending beyond—FDR's New Deal, LBJ's Great Society added federal health insurance (Medicare and Medicaid, 1965), federal aid to K–12 schools (ESEA, 1965), antipoverty community programs (Head Start, Job Corps, 1964), and sweeping civil rights and immigration reforms.",
+      "testTip": "Keep the Medicare vs. Medicaid mnemonic crystal clear: MediCARE = *care* for the elderly (65+, universal entitlement like Social Security); MedicAID = *aid* for low-income and disabled individuals (means-tested, jointly funded with states)."
+    },
+    {
+      "id": "q_u8_29",
+      "unit": 8,
+      "topic": "8.9",
+      "topicTitle": "1960s–1970s Expanding Civil Rights, Feminism, Youth Counterculture & Environment",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_4",
+      "stem": "Which combination of 1960s developments most directly catalyzed the October 1966 founding of the women's advocacy organization whose Statement of Purpose appears above?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ratification of the Nineteenth Amendment securing national women's suffrage alongside Margaret Sanger's founding of the American Birth Control League in New York during 1921",
+          "isCorrect": false,
+          "distractorType": "Earlier Period Milestones (First-Wave / Early 1920s)",
+          "explanation": "Incorrect. The Nineteenth Amendment (1920) and Margaret Sanger's American Birth Control League (1921) occurred forty-five years earlier at the close of First-Wave feminism."
+        },
+        {
+          "id": "B",
+          "text": "Publication of Betty Friedan's The Feminine Mystique (1963) and frustration over weak federal enforcement of Title VII's prohibition against workplace sex discrimination",
+          "isCorrect": true,
+          "explanation": "Correct. Betty Friedan's 1963 bestseller gave voice to 'the problem that has no name' among educated middle-class women, while the refusal of the newly created Equal Employment Opportunity Commission (EEOC)—explicitly referenced in the excerpt—to enforce Title VII of the Civil Rights Act of 1964 against sex-segregated 'Help Wanted' ads prompted Friedan, Pauli Murray, and fellow activists to found the National Organization for Women (NOW) in October 1966."
+        },
+        {
+          "id": "C",
+          "text": "Enactment of the Pregnancy Discrimination Act of 1978 and Senate confirmation of Sandra Day O'Connor as the first female Associate Justice on the Supreme Court",
+          "isCorrect": false,
+          "distractorType": "Later Milestones (1978 Statute & 1981 Appointment)",
+          "explanation": "Incorrect. Both the Pregnancy Discrimination Act (1978) and Ronald Reagan's appointment of Sandra Day O'Connor (1981) were later outcomes occurring more than a decade *after* NOW's 1966 founding."
+        },
+        {
+          "id": "D",
+          "text": "Adoption of the Declaration of Sentiments at the 1848 Seneca Falls Convention protesting coverture laws that stripped married women of property rights and legal personhood",
+          "isCorrect": false,
+          "distractorType": "Antebellum Milestone (Seneca Falls, 1848)",
+          "explanation": "Incorrect. Elizabeth Cady Stanton and Lucretia Mott convened the Seneca Falls Convention in July 1848 to launch the nineteenth-century women's rights movement, over a century prior to the 1966 excerpt."
+        }
+      ],
+      "keyTakeaway": "Second-wave feminism mobilized along two intersecting tracks in the mid-1960s: liberal institutional feminism (Betty Friedan and NOW, 1966, pressing for EEOC enforcement of Title VII, equal pay, child care, and the ERA) and younger women's liberation activists emerging from SNCC and SDS.",
+      "testTip": "Remember the ironic legislative backstory of Title VII of the Civil Rights Act of 1964: Virginia Representative Howard W. Smith added 'sex' to Title VII hoping to sink the entire civil rights bill, yet liberal congresswomen led by Martha Griffiths kept it in—giving NOW its primary legal weapon!"
+    },
+    {
+      "id": "q_u8_30",
+      "unit": 8,
+      "topic": "8.9",
+      "topicTitle": "1960s–1970s Expanding Civil Rights, Feminism, Youth Counterculture & Environment",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_4",
+      "stem": "After Congress approved the Equal Rights Amendment (ERA) by overwhelming bipartisan majorities in 1972 to advance the goals outlined in the excerpt, conservative activists led by Phyllis Schlafly's STOP ERA campaign prevented state ratification primarily by advancing which argument?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Warning that granting women the ballot would expand the voting strength of urban immigrant political machines and undermine state Prohibition statutes across the South",
+          "isCorrect": false,
+          "distractorType": "Earlier Anti-Suffrage Argument (1910s)",
+          "explanation": "Incorrect. Fears over urban machine voting or liquor politics featured in Progressive Era debates over the Nineteenth Amendment prior to 1920, not the 1970s fight over the Equal Rights Amendment."
+        },
+        {
+          "id": "B",
+          "text": "Invoking Adkins v. Children's Hospital (1923) to contend that statutory minimum-wage floors for adult female workers unconstitutionally abridged Fifth Amendment freedom of contract",
+          "isCorrect": false,
+          "distractorType": "Earlier Judicial Doctrine (1923 Lochner-Era Liberty of Contract)",
+          "explanation": "Incorrect. Adkins v. Children's Hospital (1923) reflected Lochner-era business jurisprudence on minimum-wage contracts (later overturned in 1937), not Phyllis Schlafly's 1970s social-conservative defense of homemakers."
+        },
+        {
+          "id": "C",
+          "text": "Arguing that the amendment would strip homemakers of spousal support rights, subject women to the military draft, and erode traditional family roles",
+          "isCorrect": true,
+          "explanation": "Correct. Reframing 'STOP' as an acronym for 'Stop Taking Our Privileges,' Phyllis Schlafly mobilized evangelical Protestant, Catholic, and conservative suburban women across unratified Southern and Midwestern states, warning that constitutional gender neutrality would eliminate alimony and widows' benefits, mandate unisex restrooms, and compel young women into combat conscription—halting the ERA three states short of the required thirty-eight."
+        },
+        {
+          "id": "D",
+          "text": "Mobilizing the Woman's Christian Temperance Union under Frances Willard behind 'Home Protection' petitions banning the manufacture and retail sale of alcoholic beverages",
+          "isCorrect": false,
+          "distractorType": "Earlier Movement (1880s–1890s WCTU Temperance)",
+          "explanation": "Incorrect. Frances Willard's 'Home Protection' temperance campaign led the Woman's Christian Temperance Union during the Gilded Age in the late nineteenth century."
+        }
+      ],
+      "keyTakeaway": "Phyllis Schlafly's grassroots STOP ERA campaign stopped the Equal Rights Amendment three states short of ratification (35 of 38) by convincing conservative lawmakers and homemakers that strict legal gender neutrality threatened traditional family roles, spousal protections, and draft exemptions—helping forge the New Right.",
+      "testTip": "Use the ERA clash (NOW vs. Phyllis Schlafly's STOP ERA) as prime evidence that 1970s conservatism was not purely top-down or male-led: conservative women actively organized at the grassroots level around family, religion, and gender roles."
+    },
+    {
+      "id": "q_u8_31",
+      "unit": 8,
+      "topic": "8.9",
+      "topicTitle": "1960s–1970s Expanding Civil Rights, Feminism, Youth Counterculture & Environment",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_4",
+      "stem": "Which of the following 1972–1973 federal milestones most directly advanced the excerpt's goal of institutional gender equality specifically within schools, universities, and collegiate athletics, as distinct from constitutional reproductive-privacy rulings?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Enactment of Title IX of the Education Amendments of 1972, which barred sex discrimination in admissions, academic programs, and varsity athletic opportunities at any school or university receiving federal funds",
+          "isCorrect": true,
+          "explanation": "Correct. Signed into law in June 1972, Title IX ('No person in the United States shall, on the basis of sex, be excluded from participation in... any education program or activity receiving Federal financial assistance') dramatically opened medical, law, and graduate school admissions to women and revolutionized female high school and intercollegiate athletics."
+        },
+        {
+          "id": "B",
+          "text": "The Supreme Court's decision in Roe v. Wade (1973), which held that the Fourteenth Amendment's implied right to privacy protected a woman's qualified decision to terminate a pregnancy during early trimesters",
+          "isCorrect": false,
+          "distractorType": "Category Distinction (Reproductive Privacy vs. Educational Equity)",
+          "explanation": "Incorrect. Although Roe v. Wade (1973) was a monumental 7–2 Burger Court decision championed by feminists and fiercely opposed by the emerging religious right, it addressed constitutional reproductive privacy rather than educational institutions or collegiate athletics."
+        },
+        {
+          "id": "C",
+          "text": "The Supreme Court's ruling in Eisenstadt v. Baird (1972), which extended the constitutional right to access contraceptives from married couples to unmarried individuals under the Equal Protection Clause",
+          "isCorrect": false,
+          "distractorType": "Category Distinction (Contraceptive Privacy vs. Education)",
+          "explanation": "Incorrect. Building on Griswold v. Connecticut (1965), Eisenstadt v. Baird (1972) struck down a Massachusetts ban on distributing contraceptives to unmarried persons, addressing reproductive autonomy rather than educational funding."
+        },
+        {
+          "id": "D",
+          "text": "Passage of the Equal Pay Act of 1963, which amended the Fair Labor Standards Act to bar employers from paying men and women unequal wages for substantially equal work within the same workplace",
+          "isCorrect": false,
+          "distractorType": "Chronological & Functional Distinction (1963 Wage Statute)",
+          "explanation": "Incorrect. Signed by President Kennedy in 1963—three years *before* the 1966 excerpt and outside the 1972–1973 window—the Equal Pay Act regulated private payrolls rather than school admissions or college athletics."
+        }
+      ],
+      "keyTakeaway": "Even though the Equal Rights Amendment failed ratification, second-wave feminism achieved lasting legal transformations in the early 1970s through Title IX of the Education Amendments of 1972 (transforming higher education and women's sports) and Supreme Court privacy rulings (Eisenstadt, 1972; Roe v. Wade, 1973).",
+      "testTip": "Do not confuse Title VII of the Civil Rights Act of 1964 (bans employment discrimination by race, religion, national origin, or sex) with Title IX of the Education Amendments of 1972 (bans sex discrimination in federally funded schools, universities, and athletics)."
+    },
+    {
+      "id": "q_u8_32",
+      "unit": 8,
+      "topic": "8.9",
+      "topicTitle": "1960s–1970s Expanding Civil Rights, Feminism, Youth Counterculture & Environment",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Published in 1962, marine biologist Rachel Carson's Silent Spring—warning of bioaccumulation from synthetic pesticides like DDT—joined highly publicized disasters such as Ohio's burning Cuyahoga River and the 1969 Santa Barbara oil spill in catalyzing which federal response in 1970?",
+      "options": [
+        {
+          "id": "A",
+          "text": "President Theodore Roosevelt's withdrawal of millions of acres of Western timberlands into National Forests alongside enactment of the Newlands Reclamation Act funding arid-land dams and irrigation",
+          "isCorrect": false,
+          "distractorType": "Earlier Movement (1901–1909 Progressive Era Conservation)",
+          "explanation": "Incorrect. Theodore Roosevelt and Gifford Pinchot's Progressive Era conservationism (1901–1909) focused on efficient resource management of Western forests and water reclamation sixty years before modern ecological regulation of chemical toxins and industrial pollution."
+        },
+        {
+          "id": "B",
+          "text": "Enactment of the Indian Self-Determination Act of 1975 reversing federal 'termination' policy after American Indian Movement protests at Alcatraz Island and Wounded Knee",
+          "isCorrect": false,
+          "distractorType": "Parallel Movement Conflation (AIM Indigenous Sovereignty, 1969–1975)",
+          "explanation": "Incorrect. While the American Indian Movement's occupations of Alcatraz (1969–1971) and Wounded Knee (1973) successfully pushed Congress to restore tribal self-governance in 1975, they were part of Indigenous rights activism rather than 1970 pollution legislation."
+        },
+        {
+          "id": "C",
+          "text": "Union contract recognition won by the United Farm Workers Organizing Committee from California grape growers in 1970 after Cesar Chavez and Dolores Huerta led a five-year national consumer boycott",
+          "isCorrect": false,
+          "distractorType": "Parallel Movement Conflation (UFW Chicano Labor Activism, 1965–1970)",
+          "explanation": "Incorrect. Although Cesar Chavez and Dolores Huerta's UFW also protested farmworkers' exposure to agricultural pesticides during the 1965–1970 Delano grape strike and boycott, winning union contracts from growers was a private collective-bargaining victory rather than a 1970 federal statutory agency."
+        },
+        {
+          "id": "D",
+          "text": "Creation of the federal Environmental Protection Agency and passage of the Clean Air Act Amendments of 1970 during the Nixon administration immediately following the first nationwide Earth Day",
+          "isCorrect": true,
+          "explanation": "Correct. After twenty million Americans participated in the first Earth Day in April 1970, President Richard Nixon established the Environmental Protection Agency (EPA) by executive reorganization and signed the landmark Clean Air Act Amendments of 1970 (followed by a 1972 domestic DDT ban, the Clean Water Act of 1972, and the Endangered Species Act of 1973)."
+        }
+      ],
+      "keyTakeaway": "Unlike Progressive Era conservation (which managed Western timber and water resources for sustained economic yield), post-1962 environmentalism inspired by Rachel Carson's Silent Spring targeted industrial pollution, toxic chemicals, and ecological health—producing Earth Day, the EPA, and the Clean Air Act in 1970 under Republican President Richard Nixon.",
+      "testTip": "Know the expanding 1960s–1970s rights movements alongside Feminism & Environmentalism: UFW (Cesar Chavez & Dolores Huerta, grape boycott), AIM (Alcatraz 1969, Wounded Knee 1973 -> Indian Self-Determination Act 1975), and Gay Liberation (1969 Stonewall Inn uprising in NYC)."
+    },
+    {
+      "id": "q_u8_33",
+      "unit": 8,
+      "topic": "8.10",
+      "topicTitle": "1970s Détente, Stagflation, Watergate & Crisis of Confidence",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_6",
+      "stem": "The unprecedented 1970s macroeconomic predicament referenced in the July 1979 address—'stagflation,' combining high inflation with stagnant growth and elevated unemployment—was caused and compounded primarily by which combination of developments?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Severe monetary contraction by the Federal Reserve following the 1929 Wall Street crash paired with widespread commercial bank failures that triggered steep consumer price deflation",
+          "isCorrect": false,
+          "distractorType": "Earlier Crisis (1929–1933 Great Depression Deflation)",
+          "explanation": "Incorrect. Falling prices (*deflation*) and bank panics characterized the onset of the Great Depression (1929–1933), whereas 1970s stagflation combined stagnation with soaring double-digit *inflation*."
+        },
+        {
+          "id": "B",
+          "text": "External oil shocks from the 1973 OPEC embargo and 1979 Iranian Revolution combined with Vietnam-era deficit spending, slowing manufacturing productivity, and rising German and Japanese industrial competition",
+          "isCorrect": true,
+          "explanation": "Correct. Postwar Keynesian economics assumed inflation and unemployment moved in opposite directions; however, LBJ's 'guns and butter' deficits, Nixon's 1971 abandonment of the Bretton Woods gold-dollar link, revived West German and Japanese manufacturing eroding U.S. Rust Belt dominance, the 1973–1974 OPEC oil embargo (retaliating against U.S. aid to Israel in the Yom Kippur War), and the 1979 Iranian oil disruption drove prices and joblessness upward simultaneously."
+        },
+        {
+          "id": "C",
+          "text": "Rapid postwar demobilization of twelve million service members in 1945–1946 alongside the sudden termination of Office of Price Administration wartime rationing and retail price ceilings",
+          "isCorrect": false,
+          "distractorType": "Earlier Economic Episode (1946 Post-WWII Reconversion Inflation)",
+          "explanation": "Incorrect. Although lifting wartime OPA price controls in 1946 caused a sharp brief spike in inflation, pent-up consumer savings and GI Bill demand quickly launched a prolonged postwar boom rather than prolonged stagflation."
+        },
+        {
+          "id": "D",
+          "text": "Speculative overinvestment in dot-com technology startups during the late 1990s while federal budget surpluses coincided with low unemployment and cheap imported petroleum",
+          "isCorrect": false,
+          "distractorType": "Later Economic Episode (1990s Tech Boom, Period 9)",
+          "explanation": "Incorrect. Low inflation, cheap energy, federal budget surpluses, and dot-com stock speculation characterized the late-1990s Clinton economy, the exact opposite of 1970s stagflation."
+        }
+      ],
+      "keyTakeaway": "1970s 'stagflation'—fueled by the 1973 OPEC oil embargo, the 1979 Iranian oil shock, Vietnam deficit spending, and foreign manufacturing competition—shattered the postwar economic boom and discredited Keynesian demand-management liberalism, opening the door to supply-side Reaganomics.",
+      "testTip": "Connect the 1973 OPEC Oil Embargo to both foreign and domestic history: Arab OPEC states halted oil shipments to the U.S. because Nixon airlifted weapons to Israel during the October 1973 Yom Kippur War -> oil prices quadrupled -> gas lines, 55-mph speed limit, shift to fuel-efficient Japanese cars, and Rust Belt decline."
+    },
+    {
+      "id": "q_u8_34",
+      "unit": 8,
+      "topic": "8.10",
+      "topicTitle": "1970s Détente, Stagflation, Watergate & Crisis of Confidence",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_6",
+      "stem": "When the speaker in the July 1979 address cited 'the scandal of executive wrongdoing' that 'brought shame upon that office,' which 1974 constitutional showdown had most directly produced that outcome?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Watergate cover-up revelations and United States v. Nixon (1974), which rejected absolute executive privilege over Oval Office tapes and precipitated Nixon's resignation",
+          "isCorrect": true,
+          "explanation": "Correct. Following the June 1972 break-in at Democratic National Committee headquarters in the Watergate complex by operatives of Nixon's reelection committee, Senate hearings and the 'Saturday Night Massacre' revealed Oval Office audio recordings; in United States v. Nixon (July 1974), a unanimous Supreme Court ruled that not even the president is above the law and ordered release of the 'smoking gun' tape proving obstruction of justice, forcing Nixon to resign in August 1974 (followed by Gerald Ford's controversial pardon)."
+        },
+        {
+          "id": "B",
+          "text": "The Teapot Dome bribery scandal, in which Interior Secretary Albert B. Fall secretly leased federal naval petroleum reserves in Wyoming to private oilmen without competitive bidding",
+          "isCorrect": false,
+          "distractorType": "Earlier Executive Scandal (1922–1924 Harding Administration)",
+          "explanation": "Incorrect. The Teapot Dome oil-lease scandal disgraced Warren G. Harding's cabinet in the early 1920s (sending Albert Fall to prison), fifty years prior to the 1974 crisis referenced by Jimmy Carter."
+        },
+        {
+          "id": "C",
+          "text": "The House of Representatives' impeachment of President Bill Clinton on articles of perjury and obstruction of justice arising from an independent counsel inquiry",
+          "isCorrect": false,
+          "distractorType": "Later Constitutional Episode (1998 Clinton Impeachment, Period 9)",
+          "explanation": "Incorrect. Bill Clinton's impeachment by the House and acquittal by the Senate occurred in 1998–1999, nearly two decades *after* the July 1979 address."
+        },
+        {
+          "id": "D",
+          "text": "President Franklin D. Roosevelt's 1937 Judicial Procedures Reform Bill proposing to appoint up to six additional Supreme Court justices to overcome rulings invalidating New Deal statutes",
+          "isCorrect": false,
+          "distractorType": "Earlier Separation-of-Powers Conflict (1937 Court-Packing Plan)",
+          "explanation": "Incorrect. Although FDR's 1937 'court-packing' proposal drew bipartisan rebuke as executive overreach, it was a legislative battle during the New Deal rather than the 1970s criminal cover-up scandal that forced a presidential resignation."
+        }
+      ],
+      "keyTakeaway": "Watergate and United States v. Nixon (1974) proved both the resilience of constitutional checks and balances—rejecting unqualified executive privilege—and the depth of 1970s public disillusionment, especially after President Gerald Ford pardoned Nixon a month later.",
+      "testTip": "Remember that Richard Nixon was *never formally impeached*: after the House Judiciary Committee approved three articles of impeachment (obstruction of justice, abuse of power, contempt of Congress) and United States v. Nixon forced release of the 'smoking gun' tape, Nixon resigned before the full House voted."
+    },
+    {
+      "id": "q_u8_35",
+      "unit": 8,
+      "topic": "8.10",
+      "topicTitle": "1970s Détente, Stagflation, Watergate & Crisis of Confidence",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u8_6",
+      "stem": "In the sixteen months following the July 1979 address, how did persistent stagflation—combined with the November 1979 seizure of American hostages in Tehran and the December 1979 Soviet invasion of Afghanistan—reshape national politics in the election of 1980?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Indebted Western and Southern farmers rallied behind William Jennings Bryan's Democratic platform demanding the free and unlimited coinage of silver at sixteen-to-one to inflate crop prices",
+          "isCorrect": false,
+          "distractorType": "Earlier Electoral Alignment (1896 Bryan Campaign)",
+          "explanation": "Incorrect. William Jennings Bryan's 'Free Silver' crusade defined the 1896 election during late-nineteenth-century agrarian deflation, not the high-inflation election of 1980."
+        },
+        {
+          "id": "B",
+          "text": "Urban ethnic voters, industrial labor unions, and Northern African Americans repudiated laissez-faire Republicanism to forge a dominant New Deal Democratic coalition across industrial states",
+          "isCorrect": false,
+          "distractorType": "Earlier Electoral Realignment (1932–1936 FDR Coalition)",
+          "explanation": "Incorrect. That coalition elected Franklin D. Roosevelt in 1932–1936; in 1980, white working-class 'Reagan Democrats' and Southern voters *defected* from the fracturing New Deal coalition."
+        },
+        {
+          "id": "C",
+          "text": "A bitter schism between conservative incumbent William Howard Taft and third-party Progressive nominee Theodore Roosevelt split the Republican vote and handed victory to Woodrow Wilson",
+          "isCorrect": false,
+          "distractorType": "Earlier Three-Way Election (1912 Bull Moose Split)",
+          "explanation": "Incorrect. The Taft–Roosevelt split occurred in the 1912 Progressive Era election; in 1980, independent candidate John B. Anderson drew moderate votes while Republicans united behind Ronald Reagan."
+        },
+        {
+          "id": "D",
+          "text": "Ronald Reagan and the New Right defeated Jimmy Carter by uniting fiscal conservatives, evangelicals, and Cold War hawks around tax cuts and military strength",
+          "isCorrect": true,
+          "explanation": "Correct. Contrasting optimistic American exceptionalism against Carter's perceived 'malaise,' double-digit inflation/interest rates, the humiliating 444-day Iranian Hostage Crisis, and Soviet aggression in Afghanistan, Republican nominee Ronald Reagan won a 1980 landslide (and Republicans flipped the Senate) by uniting free-market supply-siders, Jerry Falwell's Moral Majority social conservatives, and anti-détente defense hawks."
+        }
+      ],
+      "keyTakeaway": "By 1980, stagflation, high taxes, cultural polarization, the Soviet invasion of Afghanistan, and the 444-day Iranian Hostage Crisis doomed Jimmy Carter's presidency and propelled Ronald Reagan's 'New Right' coalition to power—closing Period 8.",
+      "testTip": "Memorize the three legs of Ronald Reagan's 1980 'New Right' fusionist coalition: (1) Economic/Sunbelt conservatives (tax cuts, deregulation, anti-union/anti-welfare), (2) Religious/Social conservatives (Moral Majority, anti-Roe, anti-ERA, school prayer), and (3) Cold War neoconservative hawks (rejecting détente, rebuilding defense)."
+    },
+    {
+      "id": "q_u8_36",
+      "unit": 8,
+      "topic": "8.10",
+      "topicTitle": "1970s Détente, Stagflation, Watergate & Crisis of Confidence",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following diplomatic breakthroughs were achieved during the Nixon or Carter administrations between 1972 and 1978, prior to the collapse of superpower détente in late 1979?\n\nI. President Richard Nixon's February 1972 trip to Beijing initiating diplomatic rapprochement with the People's Republic of China alongside the signing of the SALT I and Anti-Ballistic Missile treaties in Moscow\nII. President Jimmy Carter's mediation of the 1978 Camp David Accords between Egyptian President Anwar Sadat and Israeli Prime Minister Menachem Begin, exchanging Israeli withdrawal from the Sinai Peninsula for diplomatic recognition\nIII. Ratification of the 1963 Limited Nuclear Test Ban Treaty prohibiting nuclear weapons explosions in the atmosphere, outer space, and underwater following the Cuban Missile Crisis\nIV. Signing of the 1987 Intermediate-Range Nuclear Forces (INF) Treaty between President Ronald Reagan and Soviet General Secretary Mikhail Gorbachev eliminating an entire class of land-based nuclear missiles",
+      "options": [
+        {
+          "id": "A",
+          "text": "I, II, and III only",
+          "isCorrect": false,
+          "distractorType": "Chronological Conflation (Includes 1963 JFK Test Ban Treaty)",
+          "explanation": "Incorrect. While Statements I (Nixon's 1972 China opening and SALT I) and II (Carter's 1978 Camp David Accords) occurred within 1972–1978, Statement III was negotiated and ratified under President John F. Kennedy in 1963."
+        },
+        {
+          "id": "B",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Multi-Period Conflation (Includes 1963 JFK & 1987 Reagan Treaties)",
+          "explanation": "Incorrect. Statement III belongs to 1963 (Kennedy), Statement IV belongs to 1987 (Reagan–Gorbachev in Period 9), and this option omits Nixon and Kissinger's landmark 1972 triangular diplomacy (I)."
+        },
+        {
+          "id": "C",
+          "text": "I and II only",
+          "isCorrect": true,
+          "explanation": "Correct. In 1972, Nixon and National Security Adviser Henry Kissinger exploited the Sino-Soviet split by visiting Mao Zedong in Beijing ('triangular diplomacy') and signing SALT I and the ABM Treaty with Leonid Brezhnev in Moscow (I); in September 1978, Jimmy Carter brokered the historic Camp David Accords producing the first peace treaty between Israel and an Arab neighbor, Egypt (II). Statement III occurred in 1963, and Statement IV occurred in 1987."
+        },
+        {
+          "id": "D",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Later Period Conflation (Includes 1987 INF Treaty)",
+          "explanation": "Incorrect. The 1987 INF Treaty (IV)—which actually *eliminated* rather than merely capped a class of nuclear missiles—was signed by Ronald Reagan and Mikhail Gorbachev near the end of the Cold War, nine years outside the 1972–1978 window."
+        }
+      ],
+      "keyTakeaway": "1970s diplomacy featured major realist and peacemaking breakthroughs—Nixon's 1972 China opening and SALT I détente, and Carter's 1978 Camp David Accords—before the December 1979 Soviet invasion of Afghanistan (prompting Carter to withdraw SALT II and boycott the 1980 Moscow Olympics) revived intense Cold War confrontation.",
+      "testTip": "Understand the logic of Nixon & Kissinger's 'triangular diplomacy' (1972): because Communist China and the Soviet Union had become bitter rivals along their border, Nixon's opening to Beijing pressured Moscow to seek détente, grain trade, and SALT I arms limits with Washington."
+    },
+    {
+      "id": "q_u9_01",
+      "unit": 9,
+      "topic": "9.2",
+      "topicTitle": "Reagan and Conservatism (Supply-Side Economics, Deregulation & Moral Majority)",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u9_1",
+      "stem": "During the 1980s, the administration of the speaker in the excerpt most directly sought to translate the philosophy expressed above into federal domestic policy through which of the following combinations of measures?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Enacting the National Environmental Policy Act, establishing the Occupational Safety and Health Administration, and distributing General Revenue Sharing grants to states.",
+          "isCorrect": false,
+          "distractorType": "Chronological & Executive Misattribution (Nixon, 1970–1972)",
+          "explanation": "Incorrect. NEPA (1970), OSHA (1970), and General Revenue Sharing (1972) were enacted under President Richard Nixon, whose administration significantly expanded the federal regulatory state even while promoting 'New Federalism' block grants."
+        },
+        {
+          "id": "B",
+          "text": "Enacting the Economic Recovery Tax Act of 1981 to cut marginal income and capital gains tax rates, curbing domestic discretionary outlays, and deregulating financial, energy, and broadcast markets.",
+          "isCorrect": true,
+          "explanation": "Correct. Speaking in his First Inaugural Address (January 1981), Ronald Reagan translated his supply-side ('Reaganomics') and anti-regulatory philosophy into the Economic Recovery Tax Act of 1981 (slashing top marginal income tax rates from 70% to 50% and cutting rates 25% across three years), the Omnibus Budget Reconciliation Act of 1981 (trimming domestic discretionary antipoverty programs), and aggressive deregulation across energy, banking/savings-and-loans, and FCC broadcasting."
+        },
+        {
+          "id": "C",
+          "text": "Passing the Omnibus Budget Reconciliation Act of 1993 to raise top marginal income tax rates while expanding the Earned Income Tax Credit to reduce federal deficits.",
+          "isCorrect": false,
+          "distractorType": "Later Policy Reversal (Clinton, 1993)",
+          "explanation": "Incorrect. The Omnibus Budget Reconciliation Act of 1993 was President Bill Clinton's deficit-reduction package, which raised top marginal tax rates and expanded the Earned Income Tax Credit over unanimous Republican opposition."
+        },
+        {
+          "id": "D",
+          "text": "Passing the Revenue Act of 1964 alongside the Economic Opportunity Act to fund community action agencies, Job Corps centers, and early childhood education.",
+          "isCorrect": false,
+          "distractorType": "Earlier Era Conflation (LBJ Great Society, 1964)",
+          "explanation": "Incorrect. The Revenue Act of 1964 (a Keynesian demand-side tax cut) paired with the Economic Opportunity Act of 1964 launched President Lyndon B. Johnson's Great Society War on Poverty—the very expansion of federal domestic governance that Reagan criticized in 1981."
+        }
+      ],
+      "keyTakeaway": "Reaganomics combined supply-side marginal tax cuts (ERTA 1981), cuts to non-defense discretionary welfare spending, financial/environmental deregulation, and support for Federal Reserve Chairman Paul Volcker's tight-money anti-inflation policy.",
+      "testTip": "Distinguish Nixon's domestic record (1969–1974, which created EPA and OSHA) from Reagan's 1981 supply-side agenda: Reagan sought to roll back federal regulation and marginal tax rates rather than create new regulatory agencies."
+    },
+    {
+      "id": "q_u9_02",
+      "unit": 9,
+      "topic": "9.2",
+      "topicTitle": "Reagan and Conservatism (Supply-Side Economics, Deregulation & Moral Majority)",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u9_1",
+      "stem": "Despite the sweeping anti-statist rhetoric of the excerpt, which of the following historical outcomes during the 1980s best illustrates the practical and political limits of the speaker's effort to shrink the federal government?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Congress enacted the Personal Responsibility and Work Opportunity Reconciliation Act, abolishing the open-ended Aid to Families with Dependent Children entitlement in favor of time-limited state block grants with strict work mandates.",
+          "isCorrect": false,
+          "distractorType": "Chronological Shift (Clinton Welfare Reform, 1996)",
+          "explanation": "Incorrect. PRWORA was enacted fifteen years later in August 1996 by a Republican Congress and Democratic President Bill Clinton, and it represented a major *success* in scaling back federal welfare entitlements rather than a 1980s limit."
+        },
+        {
+          "id": "B",
+          "text": "Congress passed the Airline Deregulation Act and the Staggers Rail Act to dismantle federal price and route controls over interstate passenger aviation and freight rail carriers across domestic markets.",
+          "isCorrect": false,
+          "distractorType": "Pre-1981 Statute & Conceptual Inversion (Carter, 1978–1980)",
+          "explanation": "Incorrect. Both the Airline Deregulation Act (1978) and the Staggers Rail Act (1980) were signed by President Jimmy Carter prior to Reagan's inauguration, and both advanced market deregulation rather than illustrating a barrier to shrinking government."
+        },
+        {
+          "id": "C",
+          "text": "Bipartisan congressional majorities enacted the Tax Reform Act of 1986 to eliminate corporate and real-estate tax shelters while consolidating individual income tax brackets.",
+          "isCorrect": false,
+          "distractorType": "Irrelevant Statutory Achievement (1986 Revenue-Neutral Tax Reform)",
+          "explanation": "Incorrect. The Tax Reform Act of 1986 was a landmark bipartisan achievement of Reagan's second term designed to be revenue-neutral—lowering the top individual rate to 28% while eliminating corporate/real-estate loopholes—rather than evidence of Reagan's inability to shrink federal outlays."
+        },
+        {
+          "id": "D",
+          "text": "Middle-class support kept Social Security and Medicare intact—reinforced by the 1983 Social Security solvency compromise—while Pentagon spending increases and 1981 tax cuts tripled the gross federal debt.",
+          "isCorrect": true,
+          "explanation": "Correct. Although Reagan curbed means-tested discretionary antipoverty programs, universal middle-class entitlements from the New Deal and Great Society proved politically untouchable; indeed, Reagan signed the bipartisan 1983 Social Security Amendments raising payroll taxes to shore up the program's solvency. Combined with massive Pentagon defense outlays and the 1981 ERTA revenue cuts, total federal spending stayed above 21% of GDP and the gross national debt nearly tripled during Reagan's two terms."
+        }
+      ],
+      "keyTakeaway": "The 'Reagan Revolution' slowed the growth of discretionary social welfare spending, yet Social Security and Medicare remained politically untouchable and massive defense budgets combined with tax cuts produced record peacetime federal deficits.",
+      "testTip": "On APUSH Continuity and Change questions about Period 9 conservatism, always pair conservative achievements (tax cuts, deregulation, judicial shift) with structural continuities (survival of core New Deal/Great Society middle-class entitlements and rising national debt)."
+    },
+    {
+      "id": "q_u9_03",
+      "unit": 9,
+      "topic": "9.2",
+      "topicTitle": "Reagan and Conservatism (Supply-Side Economics, Deregulation & Moral Majority)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u9_1",
+      "stem": "In the arena of labor relations, how did the administration inaugurated in January 1981 most directly reinforce the market-oriented shift signaled in the excerpt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dismissing over eleven thousand striking PATCO air traffic controllers and permanently replacing them, emboldening private employers to resist union strikes.",
+          "isCorrect": true,
+          "explanation": "Correct. In August 1981, when the Professional Air Traffic Controllers Organization (PATCO) went on strike in violation of federal statutes barring strikes by federal employees, President Reagan fired 11,345 controllers who refused to return within 48 hours and decertified the union. Historians view this action—alongside conservative appointments to the National Labor Relations Board—as a watershed that legitimized permanent striker replacement in private industry and accelerated the decline of union density."
+        },
+        {
+          "id": "B",
+          "text": "Signing the Family and Medical Leave Act to guarantee eligible employees at large enterprises up to twelve weeks of unpaid, job-protected leave for family caregiving or medical recovery without mandating paid wages.",
+          "isCorrect": false,
+          "distractorType": "Later Administration Statute (Clinton, 1993)",
+          "explanation": "Incorrect. The Family and Medical Leave Act (FMLA) was vetoed twice by George H. W. Bush before becoming the first major domestic bill signed by President Bill Clinton in February 1993, imposing a federal workplace mandate on large employers."
+        },
+        {
+          "id": "C",
+          "text": "Implementing the revised Philadelphia Plan through the Department of Labor to require federal construction contractors in metropolitan building-trade unions to establish numerical minority hiring goals and timetables.",
+          "isCorrect": false,
+          "distractorType": "Earlier Administration Policy (Nixon, 1969)",
+          "explanation": "Incorrect. Labor Secretary George Shultz and President Richard Nixon instituted the revised Philadelphia Plan in 1969, expanding federal affirmative action oversight over unionized construction trades rather than curtailing labor leverage in the 1980s."
+        },
+        {
+          "id": "D",
+          "text": "Enacting the Americans with Disabilities Act of 1990 to prohibit workplace discrimination against qualified individuals with physical or mental impairments and require employers to provide reasonable workplace accommodations.",
+          "isCorrect": false,
+          "distractorType": "Later Statutory Mandate (George H. W. Bush, 1990)",
+          "explanation": "Incorrect. Signed by President George H. W. Bush in July 1990, the Americans with Disabilities Act expanded federal civil rights regulations over private employers and commercial facilities rather than weakening organized labor in 1981."
+        }
+      ],
+      "keyTakeaway": "Reagan's August 1981 firing and permanent replacement of striking PATCO air traffic controllers signaled a decisive shift in federal labor policy, accelerating a decades-long decline in American union membership alongside deindustrialization.",
+      "testTip": "Connect the 1981 PATCO strike (federal labor policy) with Rust Belt deindustrialization and Sunbelt factory relocation (structural economic change) when explaining why private-sector union membership fell sharply after 1980."
+    },
+    {
+      "id": "q_u9_04",
+      "unit": 9,
+      "topic": "9.2",
+      "topicTitle": "Reagan and Conservatism (Supply-Side Economics, Deregulation & Moral Majority)",
+      "skill": "Claims and Evidence in Sources",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u9_4",
+      "stem": "Which of the following historical developments between 1972 and 1980 provides the strongest direct evidence to support Historian A's explanation of how modern conservatism achieved organizational durability?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alabama Governor George Wallace captured five Deep South states and millions of northern blue-collar ballots in the 1968 presidential election by campaigning against federal civil rights mandates and Washington bureaucrats.",
+          "isCorrect": false,
+          "distractorType": "Supports Competing Interpretation & Out of Date Range (1968)",
+          "explanation": "Incorrect. Not only did Wallace's third-party American Independent campaign occur in 1968 (prior to 1972), but his appeal to alienated blue-collar Democrats angry over civil rights enforcement and urban unrest directly supports *Historian B's* populist backlash thesis rather than Historian A's suburban Sunbelt/evangelical organizational thesis."
+        },
+        {
+          "id": "B",
+          "text": "Federal Reserve Chairman Paul Volcker raised benchmark interest rates sharply beginning in October 1979 to break double-digit inflation, triggering a severe credit contraction across midwestern manufacturing industries.",
+          "isCorrect": false,
+          "distractorType": "Technocratic Monetary Policy vs. Grassroots Movement",
+          "explanation": "Incorrect. Carter appointee Paul Volcker's 1979 'Volcker Shock' was an independent central-bank monetary intervention against 1970s stagflation (closer to Historian B's economic context), not an example of grassroots suburban or evangelical conservative organizing."
+        },
+        {
+          "id": "C",
+          "text": "Suburban Sunbelt activists passed California's Proposition 13 capping local property taxes in 1978 while evangelical leaders like Jerry Falwell organized the Moral Majority and Phyllis Schlafly mobilized STOP ERA chapters.",
+          "isCorrect": true,
+          "explanation": "Correct. Historian A (adapting Lisa McGirr's *Suburban Warriors* thesis) emphasizes grassroots suburban anti-tax networks and evangelical/traditional-family mobilization across the Sunbelt. California's Proposition 13 (1978, led by Howard Jarvis among suburban homeowners), Jerry Falwell's founding of the Moral Majority (1979) through televangelism and southern/Sunbelt mega-churches, and Phyllis Schlafly's grassroots STOP ERA mobilization (1972–1982) directly substantiate Historian A's argument."
+        },
+        {
+          "id": "D",
+          "text": "Post-Watergate Democratic majorities enacted the War Powers Resolution and the Federal Election Campaign Act amendments of 1974 to restrain unilateral presidential military actions and regulate federal campaign financing.",
+          "isCorrect": false,
+          "distractorType": "Institutional Liberal Reform vs. Conservative Grassroots",
+          "explanation": "Incorrect. The War Powers Resolution (1973) and FECA amendments (1974) were enacted by liberal congressional majorities responding to Vietnam and Watergate, not by grassroots conservative Sunbelt activists."
+        }
+      ],
+      "keyTakeaway": "The 'New Right' coalition united distinct conservative streams: Sunbelt anti-tax and free-market economic conservatives (e.g., Proposition 13, Heritage Foundation), religious/social conservatives (Jerry Falwell's Moral Majority, Phyllis Schlafly's STOP ERA), and neoconservative Cold War hawks.",
+      "testTip": "On paired-historian questions, watch out for historically true facts that actually support the *other* historian! George Wallace's blue-collar backlash supports Historian B, whereas Proposition 13, Moral Majority, and STOP ERA directly support Historian A."
+    },
+    {
+      "id": "q_u9_05",
+      "unit": 9,
+      "topic": "9.2",
+      "topicTitle": "Reagan and Conservatism (Supply-Side Economics, Deregulation & Moral Majority)",
+      "skill": "Argumentation",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u9_4",
+      "stem": "Which of the following historical developments from the late 1960s and 1970s could Historian B most directly cite to substantiate the argument presented in the second excerpt?\n\nI. Northern urban working-class protests against federal court-ordered metropolitan desegregation busing following *Swann v. Charlotte-Mecklenburg Board of Education* (1971).\nII. The simultaneous surge of double-digit inflation and elevated unemployment after the 1973 OPEC oil embargo and 1979 Iranian energy crisis, which undermined public confidence in Keynesian economic management.\nIII. Congressional passage of the Immigration Reform and Control Act granting legal residency to nearly three million undocumented immigrants alongside federal employer sanctions.\nIV. Electoral defections by white southern voters and northern blue-collar 'Reagan Democrats' who resented Great Society welfare transfers and federal affirmative action mandates.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I, II, and IV only",
+          "isCorrect": true,
+          "explanation": "Correct. Historian B argues that the conservative realignment of 1968–1980 stemmed from the collapse of the New Deal coalition due to white working- and middle-class backlash against Great Society racial/social policies (Statements I and IV: anti-busing backlash after *Swann* in cities like Boston and Detroit, plus resentment of antipoverty transfers and affirmative action) combined with 1970s stagflation after the 1973 and 1979 energy shocks (Statement II). Statement III describes the real Immigration Reform and Control Act (IRCA), but Congress enacted it later in 1986 rather than during the 1968–1980 realignment."
+        },
+        {
+          "id": "B",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Incomplete Evidence Selection (Omits Statement IV)",
+          "explanation": "Incorrect. While Statements I (anti-busing conflict) and II (1970s energy shocks and stagflation) both support Historian B, this choice omits Statement IV, which directly captures the core electoral mechanism of Historian B's thesis—the defection of southern whites and northern working-class 'Reagan Democrats' over Great Society transfers and affirmative action."
+        },
+        {
+          "id": "C",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Chronological & Thematic Intrusion (IRCA 1986)",
+          "explanation": "Incorrect. Although Statement II accurately identifies how 1970s stagflation discredited Keynesian liberalism, Statement III refers to the bipartisan Immigration Reform and Control Act of 1986—enacted during Reagan's second term—and omits the racial/cultural fracturing of the New Deal coalition in Statements I and IV."
+        },
+        {
+          "id": "D",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Intrusion (Includes 1986 IRCA instead of 1970s Busing)",
+          "explanation": "Incorrect. Statement III refers to the 1986 Immigration Reform and Control Act rather than a 1960s–1970s catalyst of the conservative realignment, whereas Statement I (court-ordered busing backlash after *Swann* in 1971) is explicitly referenced in Historian B's excerpt."
+        }
+      ],
+      "keyTakeaway": "Historians explain the 1980 conservative victory through complementary lenses: proactive Sunbelt suburban and evangelical organizing (McGirr) alongside white working-class defections ('Reagan Democrats') fueled by racial/cultural backlash and 1970s stagflation (Kruse/Cowie).",
+      "testTip": "Remember the exact definition of 1970s 'stagflation'—stagnant economic growth/high unemployment occurring *simultaneously* with high inflation, triggered in large part by the 1973 OPEC and 1979 Iranian oil shocks—which broke traditional Keynesian assumptions."
+    },
+    {
+      "id": "q_u9_06",
+      "unit": 9,
+      "topic": "9.3",
+      "topicTitle": "The End of the Cold War (Defense Buildup, Gorbachev & Soviet Collapse)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Between 1981 and 1985, the Reagan administration departed most sharply from the early-1970s framework of superpower *détente* through which of the following strategic initiatives?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Negotiating the Anti-Ballistic Missile Treaty and the SALT I interim freeze on strategic missile launchers while signing the Helsinki Accords recognizing postwar European frontiers.",
+          "isCorrect": false,
+          "distractorType": "Defines Détente Baseline (Nixon & Ford, 1972–1975)",
+          "explanation": "Incorrect. The ABM Treaty (1972), SALT I (1972), and the Helsinki Accords (1975) were the centerpiece diplomatic achievements of Nixon-Kissinger and Ford *détente*—the very accommodationist framework that Reagan criticized during his 1976 and 1980 campaigns."
+        },
+        {
+          "id": "B",
+          "text": "Imposing a grain embargo on Moscow, boycotting the 1980 Moscow Summer Olympics, and proclaiming the Carter Doctrine to defend Persian Gulf oil routes after the Soviet invasion of Afghanistan.",
+          "isCorrect": false,
+          "distractorType": "Predecessor Administration Actions (Carter, 1980)",
+          "explanation": "Incorrect. Although these measures marked the collapse of *détente* following the December 1979 Soviet invasion of Afghanistan, they were enacted by President Jimmy Carter in 1980; indeed, Reagan lifted Carter's grain embargo in April 1981 to appease midwestern farm voters."
+        },
+        {
+          "id": "C",
+          "text": "Admitting former Warsaw Pact states Poland, Hungary, and the Czech Republic as full members of the North Atlantic Treaty Organization over diplomatic objections from post-Soviet leaders in Moscow.",
+          "isCorrect": false,
+          "distractorType": "Post-Cold War Enlargement (Clinton, 1999)",
+          "explanation": "Incorrect. NATO enlargement into former Warsaw Pact nations Poland, Hungary, and the Czech Republic occurred in March 1999 under President Bill Clinton, nearly a decade after the Cold War had ended."
+        },
+        {
+          "id": "D",
+          "text": "Executing a massive peacetime Pentagon military buildup, proposing the space-based Strategic Defense Initiative missile shield, and funding anti-communist insurgents in Nicaragua and Afghanistan under the Reagan Doctrine.",
+          "isCorrect": true,
+          "explanation": "Correct. During his first term (1981–1985), Reagan rejected *détente* in favor of 'peace through strength': increasing defense appropriations by roughly 40% in real terms (B-1 bombers, 600-ship Navy, Pershing II missiles in Europe), announcing the Strategic Defense Initiative ('Star Wars') in March 1983 (challenging the Mutual Assured Destruction logic of the 1972 ABM Treaty), and supplying overt and covert aid under the Reagan Doctrine to anti-Soviet/anti-Marxist guerrillas such as the Afghan *mujahideen* and Nicaraguan Contras."
+        }
+      ],
+      "keyTakeaway": "Reagan's first-term Cold War strategy ('peace through strength') combined ideological confrontation, massive defense spending, the proposed Strategic Defense Initiative (SDI), and the Reagan Doctrine of Rolling Back Soviet-backed regimes in the developing world.",
+      "testTip": "Don't confuse the **Truman Doctrine** (1947: containing communism where it already threatened Greece/Turkey) with the **Reagan Doctrine** (1980s: actively arming anti-communist guerrillas—Contras in Nicaragua, *mujahideen* in Afghanistan, UNITA in Angola—to *roll back* Soviet-aligned Third World governments)."
+    },
+    {
+      "id": "q_u9_07",
+      "unit": 9,
+      "topic": "9.3",
+      "topicTitle": "The End of the Cold War (Defense Buildup, Gorbachev & Soviet Collapse)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which combination of developments between 1985 and 1988 best explains why Ronald Reagan shifted from denouncing the Soviet Union as an 'evil empire' to signing the Intermediate-Range Nuclear Forces (INF) Treaty in December 1987?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The peaceful opening of the Berlin Wall, the electoral triumph of Lech Wałęsa's Solidarity movement in Poland, and the failed hardline communist coup in Moscow forced the formal dissolution of the Soviet Union into fifteen independent republics.",
+          "isCorrect": false,
+          "distractorType": "Subsequent Events After the INF Treaty (1989–1991)",
+          "explanation": "Incorrect. Solidarity's Polish election victory and the fall of the Berlin Wall occurred in 1989, and the August coup and Soviet dissolution occurred in 1991—all *after* Reagan and Gorbachev signed the INF Treaty in December 1987."
+        },
+        {
+          "id": "B",
+          "text": "Mikhail Gorbachev introduced *glasnost* and *perestroika* to rescue a stagnant Soviet economy strained by the Afghan war and arms race, enabling reciprocal summit diplomacy with Reagan.",
+          "isCorrect": true,
+          "explanation": "Correct. Upon becoming Soviet General Secretary in March 1985, Mikhail Gorbachev confronted severe structural stagnation, falling oil revenues, the costly quagmire in Afghanistan, and the technological pressure of U.S. defense spending. Seeking breathing room for domestic economic restructuring (*perestroika*) and political openness (*glasnost*), Gorbachev pursued arms-control summits with Reagan at Geneva (1985), Reykjavik (1986), and Washington (1987), culminating in the INF Treaty—the first pact to eliminate an entire class of U.S. and Soviet nuclear missiles with on-site verification."
+        },
+        {
+          "id": "C",
+          "text": "Presidential mediation at Camp David produced a bilateral peace treaty in which Egypt recognized Israel in exchange for the return of the Sinai Peninsula.",
+          "isCorrect": false,
+          "distractorType": "Unrelated Diplomatic Triumph (Carter Camp David Accords, 1978)",
+          "explanation": "Incorrect. The Camp David Accords (1978) and Egypt-Israel Peace Treaty (1979) were brokered by President Jimmy Carter in the Middle East and excluded the Soviet Union rather than advancing U.S.-Soviet nuclear arms reductions."
+        },
+        {
+          "id": "D",
+          "text": "Senators Sam Nunn and Richard Lugar secured bipartisan legislation funding joint technical teams to dismantle decommissioned nuclear warheads and secure fissile stockpiles across Ukraine, Kazakhstan, and Belarus.",
+          "isCorrect": false,
+          "distractorType": "Post-Collapse Nonproliferation Law (Nunn-Lugar Act, 1991)",
+          "explanation": "Incorrect. The Nunn-Lugar Cooperative Threat Reduction Program was enacted in late 1991 at the close of George H. W. Bush's administration to prevent nuclear proliferation as the Soviet Union broke apart, four years after the 1987 INF Treaty."
+        }
+      ],
+      "keyTakeaway": "The Cold War thawed between 1985 and 1988 through the interplay of U.S. military/economic pressure, Reagan's willingness to negotiate arms reductions in his second term, and Soviet leader Mikhail Gorbachev's reforms (*glasnost*, *perestroika*, and ending the Brezhnev Doctrine).",
+      "testTip": "Note why the 1987 INF Treaty was historically distinct from Nixon's 1972 SALT I: SALT I merely *capped* the growth of certain missile launchers, whereas the INF Treaty actually *eliminated and destroyed* an entire category of nuclear missiles with intrusive on-site inspections."
+    },
+    {
+      "id": "q_u9_08",
+      "unit": 9,
+      "topic": "9.3",
+      "topicTitle": "The End of the Cold War (Defense Buildup, Gorbachev & Soviet Collapse)",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "The congressional investigations into the Iran-Contra Affair (1986–1987) centered on which constitutional and statutory conflict between executive branch officials and Congress?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Executive impoundment of congressionally appropriated clean-water funds alongside secret authorization of B-52 bombing raids against North Vietnamese sanctuaries inside neutral Cambodia without prior congressional notification.",
+          "isCorrect": false,
+          "distractorType": "Earlier Executive-Legislative Crisis (Nixon, 1969–1973)",
+          "explanation": "Incorrect. Secret Cambodian bombing ('Operation Menu,' 1969–1970) and presidential impoundment of Clean Water Act funds occurred under Richard Nixon, prompting the War Powers Resolution (1973) and the Congressional Budget and Impoundment Control Act (1974)."
+        },
+        {
+          "id": "B",
+          "text": "Presidential submission of false and misleading testimony under oath during a federal civil deposition, prompting the House of Representatives to adopt articles of impeachment for perjury and obstruction of justice.",
+          "isCorrect": false,
+          "distractorType": "Later Impeachment Proceeding (Clinton, 1998)",
+          "explanation": "Incorrect. Those charges formed the basis of President Bill Clinton's December 1998 impeachment by the House of Representatives (followed by Senate acquittal in February 1999) arising from the Paula Jones lawsuit and Monica Lewinsky investigation."
+        },
+        {
+          "id": "C",
+          "text": "National Security Council operatives secretly sold weapons to Iran to win hostage releases and funneled proceeds to Nicaraguan Contras in defiance of the Boland Amendments.",
+          "isCorrect": true,
+          "explanation": "Correct. Between 1985 and 1986, Reagan National Security Council officials (including Robert McFarlane, John Poindexter, and Lt. Col. Oliver North) covertly sold antitank and antiaircraft missiles to Iran—violating an official U.S. arms embargo in hopes of freeing American hostages held by Hezbollah in Lebanon—and diverted millions in proceeds to fund the anti-Sandinista Contras in Nicaragua, directly circumventing Congress's Article I power of the purse and the statutory Boland Amendments prohibiting lethal U.S. aid to the Contras."
+        },
+        {
+          "id": "D",
+          "text": "Executive authorization of warrantless National Security Agency electronic intercepts on international communications and military commissions at Guantánamo Bay outside the Uniform Code of Military Justice.",
+          "isCorrect": false,
+          "distractorType": "Later National Security Controversy (George W. Bush, 2001–2006)",
+          "explanation": "Incorrect. Warrantless NSA 'Terrorist Surveillance Program' wiretaps and Guantánamo Bay military commissions (struck down in *Hamdan v. Rumsfeld*, 2006) were post-9/11 executive actions under President George W. Bush."
+        }
+      ],
+      "keyTakeaway": "The Iran-Contra Affair exposed a major constitutional clash over Congress's Article I 'power of the purse' when Reagan NSC staffers bypassed the statutory Boland Amendments by diverting secret Iranian arms-sale profits to Nicaraguan Contra rebels.",
+      "testTip": "Compare Watergate (1972–1974) and Iran-Contra (1986–1987): both involved covert executive operations that subverted congressional oversight, though Reagan avoided impeachment largely because investigators found no smoking-gun proof that he personally knew of the Contra fund diversion."
+    },
+    {
+      "id": "q_u9_09",
+      "unit": 9,
+      "topic": "9.3",
+      "topicTitle": "The End of the Cold War (Defense Buildup, Gorbachev & Soviet Collapse)",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following foreign policy and military actions occurred during the presidency of George H. W. Bush (1989–1993) as the Cold War ended and a post-Cold War security order took shape?\n\nI. Signing the Strategic Arms Reduction Treaty (START I) with Moscow while securing Soviet agreement to the peaceful reunification of Germany inside NATO.\nII. Organizing a United Nations-backed international coalition in Operation Desert Storm to expel Iraqi invading forces from Kuwait without occupying Baghdad.\nIII. Ordering U.S. Marines and Army Rangers into Grenada in Operation Urgent Fury to depose a revolutionary Marxist military junta.\nIV. Brokering the Dayton Peace Accords and deploying NATO peacekeepers after conducting airstrikes against Bosnian Serb forces in the Balkans.",
+      "options": [
+        {
+          "id": "A",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Presidential Administration Conflation (Reagan 1983 & Clinton 1995)",
+          "explanation": "Incorrect. Only Statement II occurred under George H. W. Bush. Statement III (Operation Urgent Fury in Grenada) was ordered by Ronald Reagan in October 1983, and Statement IV (Dayton Peace Accords in Bosnia) was brokered by the Clinton administration in November 1995."
+        },
+        {
+          "id": "B",
+          "text": "I and II only",
+          "isCorrect": true,
+          "explanation": "Correct. President George H. W. Bush managed the delicate diplomacy of the Cold War's peaceful endgame in 1989–1991—securing German reunification within NATO in 1990 and signing START I with Mikhail Gorbachev in July 1991 to slash strategic nuclear warheads (Statement I)—and assembled a 35-nation UN-authorized coalition in Operation Desert Storm (January–February 1991) to liberate Kuwait from Saddam Hussein's Iraq while deliberately halting short of regime change in Baghdad (Statement II). Statement III occurred under Reagan (1983) and Statement IV under Clinton (1995)."
+        },
+        {
+          "id": "C",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Overreach (Includes Clinton's 1995 Bosnia Intervention)",
+          "explanation": "Incorrect. While Statements I and II accurately describe landmark achievements of George H. W. Bush's presidency (1989–1993), Statement IV occurred during President Bill Clinton's first term in 1995 (Operation Deliberate Force and the Dayton Accords)."
+        },
+        {
+          "id": "D",
+          "text": "II and III only",
+          "isCorrect": false,
+          "distractorType": "Military Intervention Conflation (1991 Gulf War vs. 1983 Grenada)",
+          "explanation": "Incorrect. While George H. W. Bush led Operation Desert Storm in 1991 (Statement II; as well as Operation Just Cause in Panama in December 1989), Operation Urgent Fury in Grenada (Statement III) took place in October 1983 under Ronald Reagan, and this choice omits Bush's pivotal 1990–1991 German reunification and START I diplomacy (Statement I)."
+        }
+      ],
+      "keyTakeaway": "George H. W. Bush oversaw the peaceful collapse of the Soviet bloc (1989–1991), German reunification inside NATO, START I nuclear cuts, and the multilateral 1991 Persian Gulf War liberating Kuwait.",
+      "testTip": "Keep the two Iraq wars strictly distinct: **1991 Persian Gulf War** (George H. W. Bush, UN mandate, broad Arab/European coalition, expelled Iraq from Kuwait, left Saddam Hussein in power) vs. **2003 Iraq War** (George W. Bush, preventive war over alleged WMDs, no second UN resolution, toppled Saddam Hussein, prolonged insurgency)."
+    },
+    {
+      "id": "q_u9_10",
+      "unit": 9,
+      "topic": "9.4",
+      "topicTitle": "A Changing Economy: Digital Revolution, Free Trade (NAFTA) & Deindustrialization",
+      "skill": "Contextualization",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u9_2",
+      "stem": "The endorsement of continental trade integration in Excerpt 1 best reflects which broader political and economic strategy pursued by President Bill Clinton during the 1990s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Advancing a centrist 'New Democrat' agenda that paired market-oriented globalization, fiscal deficit reduction, and financial deregulation with targeted federal support for education and working-family tax credits.",
+          "isCorrect": true,
+          "explanation": "Correct. Excerpt 1 reflects President Bill Clinton's September 1993 push to ratify the North American Free Trade Agreement (NAFTA, negotiated initially under George H. W. Bush). As a leader of the centrist Democratic Leadership Council ('New Democrats'), Clinton adapted to the post-Reagan political landscape by championing free trade (NAFTA 1993, WTO 1994, permanent normal trade relations with China 2000), balanced budgets, welfare reform (1996), and banking deregulation (Gramm-Leach-Bliley Act 1999) alongside targeted Earned Income Tax Credit and education expansions."
+        },
+        {
+          "id": "B",
+          "text": "Imposing temporary safeguard tariffs on imported foreign steel to court industrial swing states while enacting sweeping across-the-board reductions in dividend, capital gains, and estate tax rates.",
+          "isCorrect": false,
+          "distractorType": "Subsequent Administration Policy (George W. Bush, 2001–2003)",
+          "explanation": "Incorrect. Temporary Section 201 steel tariffs (2002) combined with the 2001 and 2003 Bush tax cuts reducing dividend, capital gains, and estate taxes were enacted under President George W. Bush, not Bill Clinton."
+        },
+        {
+          "id": "C",
+          "text": "Negotiating the Plaza Accord with allied finance ministers to depreciate an overvalued U.S. dollar while pressuring Japanese automakers to accept voluntary export restraints on passenger cars.",
+          "isCorrect": false,
+          "distractorType": "Earlier Administration Trade Policy (Reagan, 1981–1985)",
+          "explanation": "Incorrect. Voluntary export restraints on Japanese automobiles (1981) and the Plaza Accord currency intervention (1985) were pragmatic managed-trade and monetary actions taken by the Reagan administration amid soaring 1980s trade deficits with Japan."
+        },
+        {
+          "id": "D",
+          "text": "Withdrawing the United States from the multilateral Trans-Pacific Partnership and levying broad national-security tariffs on aluminum, steel, and Chinese manufactured imports.",
+          "isCorrect": false,
+          "distractorType": "Later Protectionist Realignment (Trump, 2017–2020)",
+          "explanation": "Incorrect. Withdrawal from the Trans-Pacific Partnership (2017), Section 232 steel/aluminum tariffs, and Section 301 tariffs on Chinese imports marked a populist repudiation of the 1990s bipartisan free-trade consensus two decades later."
+        }
+      ],
+      "keyTakeaway": "President Bill Clinton's 'New Democrat' ('Third Way') governance accommodated Reagan-era market skepticism by backing NAFTA, the WTO, welfare reform, balanced budgets, and banking deregulation while preserving core entitlements.",
+      "testTip": "Notice how NAFTA (signed 1993, effective January 1, 1994) illustrates *bipartisan globalization*: negotiated by Republican George H. W. Bush, championed and signed by Democrat Bill Clinton, and passed with more Republican votes than Democratic votes in Congress."
+    },
+    {
+      "id": "q_u9_11",
+      "unit": 9,
+      "topic": "9.4",
+      "topicTitle": "A Changing Economy: Digital Revolution, Free Trade (NAFTA) & Deindustrialization",
+      "skill": "Claims and Evidence in Sources",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u9_2",
+      "stem": "Which of the following economic trends in the United States between 1994 and 2010 could proponents of Excerpt 2 most persuasively cite to argue that their warnings had been borne out?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Surging tax receipts from payroll growth and equity gains enabled the federal government to record four consecutive annual budget surpluses between 1998 and 2001 as civilian unemployment fell below four percent.",
+          "isCorrect": false,
+          "distractorType": "Supports Opposing Excerpt (Excerpt 1 Macroeconomic Boom)",
+          "explanation": "Incorrect. This historically accurate description of the late-1990s macroeconomic expansion and federal budget surpluses (1998–2001) would be cited by *Excerpt 1's* pro-NAFTA proponents, not by *Excerpt 2's* organized labor critics."
+        },
+        {
+          "id": "B",
+          "text": "Elimination of agricultural and industrial tariffs boosted midwestern corn and soybean exports while cross-border supply chains lowered U.S. retail consumer prices for electronics, apparel, and automobiles.",
+          "isCorrect": false,
+          "distractorType": "Supports Opposing Excerpt (Consumer & Export Efficiency)",
+          "explanation": "Incorrect. Expanded agribusiness exports and lower consumer goods prices represent classical comparative-advantage gains emphasized by *Excerpt 1*, rather than the industrial dislocation warned against in *Excerpt 2*."
+        },
+        {
+          "id": "C",
+          "text": "Continued factory closures across Rust Belt industrial communities, falling private-sector union density, and stagnant real wages for non-college manufacturing workers.",
+          "isCorrect": true,
+          "explanation": "Correct. Excerpt 2 voices the critique of the AFL-CIO and Rust Belt manufacturing communities during the 1993 NAFTA debate. Between 1994 and 2010—compounded by automation and China's 2001 entry into the WTO—the U.S. lost millions of manufacturing jobs across Ohio, Michigan, Indiana, and Pennsylvania, private-sector union membership dropped into single digits, and wage inequality widened between college-educated professionals and non-college blue-collar workers."
+        },
+        {
+          "id": "D",
+          "text": "Widespread defaults on securitized subprime residential mortgages triggered the insolvency or rescue of major Wall Street financial institutions in 2008.",
+          "isCorrect": false,
+          "distractorType": "Unrelated Economic Mechanism (2008 Housing & Financial Crash)",
+          "explanation": "Incorrect. While historically accurate, the 2007–2008 subprime mortgage meltdown stemmed from domestic housing speculation, predatory lending, and unregulated financial derivatives (CDOs/credit default swaps) rather than North American manufacturing tariff elimination."
+        }
+      ],
+      "keyTakeaway": "While globalization and free-trade agreements like NAFTA lowered consumer prices and boosted high-tech, financial, and agricultural exports, they also accelerated Rust Belt deindustrialization, weakened labor unions, and widened regional and educational wage gaps.",
+      "testTip": "When evaluating globalization since 1980, distinguish *aggregate* GDP/consumer benefits (lower prices, tech/finance growth) from *distributional* costs concentrated in unionized Rust Belt manufacturing towns."
+    },
+    {
+      "id": "q_u9_12",
+      "unit": 9,
+      "topic": "9.4",
+      "topicTitle": "A Changing Economy: Digital Revolution, Free Trade (NAFTA) & Deindustrialization",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u9_2",
+      "stem": "The bipartisan legislative alignment that enacted the trade agreement debated in the excerpts—uniting a Democratic White House with congressional Republicans over liberal Democratic dissent—most closely paralleled the passage of which other major domestic statute of the 1990s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Patient Protection and Affordable Care Act, which mandated individual health insurance coverage, established subsidized state exchanges, and expanded Medicaid eligibility without a single Republican vote in either house of Congress.",
+          "isCorrect": false,
+          "distractorType": "Later Strictly Partisan Statute (Obama, 2010)",
+          "explanation": "Incorrect. Not only was the Affordable Care Act enacted in March 2010 rather than the 1990s, but it passed strictly along party lines with Democratic votes alone and expanded—rather than curtailed—federal social welfare guarantees."
+        },
+        {
+          "id": "B",
+          "text": "The Brady Handgun Violence Prevention Act, which mandated federal criminal background checks and waiting periods on handgun purchases from licensed dealers over intense opposition from conservative gun-rights advocates.",
+          "isCorrect": false,
+          "distractorType": "Opposite Ideological Coalition (1993 Gun Control)",
+          "explanation": "Incorrect. Enacted in November 1993, the Brady Act expanded federal firearm regulation with strong liberal Democratic support against majority conservative Republican opposition—the inverse of the NAFTA coalition."
+        },
+        {
+          "id": "C",
+          "text": "The Humphrey-Hawkins Full Employment and Balanced Growth Act, which set national statutory targets for reducing civilian unemployment and inflation rates across the macroeconomy.",
+          "isCorrect": false,
+          "distractorType": "Out of Period & Liberal Coalition (Carter, 1978)",
+          "explanation": "Incorrect. The Humphrey-Hawkins Full Employment and Balanced Growth Act was passed in 1978 by Democratic majorities under Jimmy Carter and represented late New Deal labor-liberalism rather than 1990s market-oriented triangulation."
+        },
+        {
+          "id": "D",
+          "text": "The Personal Responsibility and Work Opportunity Reconciliation Act of 1996, which replaced open-ended federal cash welfare entitlements with state block grants, mandatory work rules, and five-year lifetime limits.",
+          "isCorrect": true,
+          "explanation": "Correct. Following Newt Gingrich's 1994 'Contract with America' Republican takeover of Congress, President Bill Clinton fulfilled his pledge to 'end welfare as we know it' by signing PRWORA in August 1996. Just like NAFTA (1993) and the Gramm-Leach-Bliley banking deregulation act (1999), PRWORA passed with overwhelming Republican support while splitting House Democrats, replacing New Deal-era Aid to Families with Dependent Children (AFDC) with Temporary Assistance for Needy Families (TANF) block grants."
+        }
+      ],
+      "keyTakeaway": "Following the 1994 midterm elections (Newt Gingrich's 'Contract with America'), President Clinton and Congressional Republicans converged on market-oriented legislation—most notably the 1996 Welfare Reform Act (PRWORA) and the 1999 repeal of Glass-Steagall banking rules.",
+      "testTip": "Remember the key New Deal programs modified in the late 1990s by bipartisan Clinton-Republican statutes: **PRWORA (1996)** ended the 1935 AFDC open-ended welfare entitlement, and **Gramm-Leach-Bliley (1999)** repealed key provisions of the 1933 Glass-Steagall banking wall."
+    },
+    {
+      "id": "q_u9_13",
+      "unit": 9,
+      "topic": "9.4",
+      "topicTitle": "A Changing Economy: Digital Revolution, Free Trade (NAFTA) & Deindustrialization",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following accurately describe how the Digital Revolution and postindustrial restructuring transformed the United States economy between 1980 and 2001?\n\nI. President Richard Nixon suspended the international convertibility of the U.S. dollar into gold and imposed a ninety-day federal freeze on wages and prices to stem inflation and trade deficits.\nII. Rapid commercialization of microprocessors, personal computers, and Internet communications drove surging productivity in technology corridors such as Silicon Valley, Seattle, and Boston.\nIII. Real earnings for college-educated professionals in software, finance, and information services grew substantially faster than real wages for non-college industrial workers, widening income inequality.\nIV. Speculative venture capital investment in commercial World Wide Web enterprises fueled a dramatic late-1990s stock market boom before the dot-com market downturn of 2000–2001.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Chronological Intrusion (1971 Nixon Shock) & Incomplete",
+          "explanation": "Incorrect. Statement I describes the August 1971 'Nixon Shock' that ended the postwar Bretton Woods gold-exchange standard—a pivotal Period 8 monetary shift, but chronologically prior to 1980 and unrelated to the Digital Revolution—while omitting Statements III and IV."
+        },
+        {
+          "id": "B",
+          "text": "I and III only",
+          "isCorrect": false,
+          "distractorType": "Chronological Intrusion (1971 Nixon Shock)",
+          "explanation": "Incorrect. Statement I occurred in August 1971 under Richard Nixon rather than between 1980 and 2001, and this choice omits the core technological and financial dynamics of personal computing and the 1990s commercial Internet boom in Statements II and IV."
+        },
+        {
+          "id": "C",
+          "text": "II, III, and IV only",
+          "isCorrect": true,
+          "explanation": "Correct. Between 1980 and 2001, personal computers (Apple, IBM/Microsoft), fiber-optic telecommunications, and the commercialization of the World Wide Web transformed productivity and regional growth hubs (Statement II), rewarded high-skill cognitive labor while widening the college wage premium and top-tier income share (Statement III), and generated a speculative NASDAQ equity boom that burst in the 2000–2001 dot-com crash (Statement IV). Statement I is historically true, but occurred in 1971 ('Nixon Shock')."
+        },
+        {
+          "id": "D",
+          "text": "I, II, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Intrusion (Includes 1971 Bretton Woods End Instead of Wage Divergence)",
+          "explanation": "Incorrect. Statement I occurred in 1971 rather than 1980–2001, whereas Statement III—skill-biased technological change widening the income gap between college-educated knowledge workers and non-college workers—is a central feature of the Period 9 economy."
+        }
+      ],
+      "keyTakeaway": "Between 1980 and 2001, computing and Internet technologies shifted the U.S. toward a knowledge- and service-based economy, boosting aggregate productivity while widening income inequality between high-skill professionals and blue-collar laborers.",
+      "testTip": "APUSH Period 9 links three simultaneous economic trends after 1980: (1) the Digital Revolution (PCs, Internet, e-commerce), (2) Rust Belt manufacturing decline and union erosion, and (3) rising income inequality."
+    },
+    {
+      "id": "q_u9_14",
+      "unit": 9,
+      "topic": "9.5",
+      "topicTitle": "Migration and Demographic Shifts Since 1980",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "How did the Immigration Reform and Control Act (IRCA) signed by President Ronald Reagan in 1986 attempt to balance competing economic, humanitarian, and border-enforcement demands?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It abolished the discriminatory national-origins quota system of the 1920s, establishing hemispheric ceilings that prioritized family reunification and skilled occupational visas for newcomers from Latin America and Asia.",
+          "isCorrect": false,
+          "distractorType": "Statute Conflation (Hart-Celler Immigration Act of 1965)",
+          "explanation": "Incorrect. That describes Lyndon B. Johnson's landmark Immigration and Nationality Act of 1965 (Hart-Celler Act), which repealed the 1924 national-origins quotas twenty-one years before IRCA."
+        },
+        {
+          "id": "B",
+          "text": "It combined federal civil and criminal sanctions on employers knowingly hiring unauthorized workers with a legalization path granting permanent residency to nearly three million undocumented immigrants.",
+          "isCorrect": true,
+          "explanation": "Correct. Known as the Simpson-Mazzoli Act, the bipartisan Immigration Reform and Control Act of 1986 forged a 'grand bargain': for the first time in federal law, it penalized employers who knowingly hired undocumented workers (requiring I-9 employment verification) and increased Border Patrol funding, while simultaneously granting legal amnesty and a pathway to permanent residency to roughly 2.7 million undocumented immigrants who had resided continuously in the U.S. since before 1982 (plus seasonal agricultural workers)."
+        },
+        {
+          "id": "C",
+          "text": "It created the H-1B temporary specialty-occupation visa category and raised overall legal immigration caps to recruit foreign scientists, engineers, and software specialists.",
+          "isCorrect": false,
+          "distractorType": "Statute Conflation (Immigration Act of 1990)",
+          "explanation": "Incorrect. Raising total legal immigration ceilings and creating the H-1B high-skilled temporary worker visa were provisions of the Immigration Act of 1990 signed by President George H. W. Bush, not IRCA of 1986."
+        },
+        {
+          "id": "D",
+          "text": "It used executive prosecutorial discretion to grant renewable two-year work authorization and deportation deferral to undocumented immigrants brought to the country as children.",
+          "isCorrect": false,
+          "distractorType": "Executive Action Conflation (Obama DACA Memorandum, 2012)",
+          "explanation": "Incorrect. That describes Deferred Action for Childhood Arrivals (DACA), an executive memorandum issued by the Obama administration in June 2012—without permanent statutory residency—after Congress failed to pass the DREAM Act."
+        }
+      ],
+      "keyTakeaway": "The Immigration Reform and Control Act of 1986 (IRCA) paired the first federal employer sanctions against hiring unauthorized labor with legal amnesty for nearly three million long-term undocumented immigrants, though unauthorized migration continued to grow alongside transnational labor demand.",
+      "testTip": "Keep the two foundational immigration laws of modern APUSH straight: **1965 Immigration and Nationality Act** (abolished 1920s European quotas -> spurred post-1965 Asian and Latin American legal immigration) vs. **1986 IRCA** (employer sanctions + amnesty for pre-1982 undocumented residents)."
+    },
+    {
+      "id": "q_u9_15",
+      "unit": 9,
+      "topic": "9.5",
+      "topicTitle": "Migration and Demographic Shifts Since 1980",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following best describes the combined political and demographic impact of internal migration and international immigration in the United States between 1980 and 2020?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Population growth in Sunbelt states shifted congressional seats and Electoral College votes southward and westward, while Latin American and Asian immigration diversified metropolitan suburbs.",
+          "isCorrect": true,
+          "explanation": "Correct. Driven by aerospace/tech/service job growth, lower taxes, air conditioning, and retirement migration—alongside large-scale post-1965 immigration from Latin America and Asia—Sunbelt states such as Texas, Florida, Arizona, Georgia, North Carolina, and California gained dozens of House seats and Electoral College votes in decennial reapportionments from 1980 to 2020 at the expense of Northeast and Midwest Frostbelt states (such as New York, Ohio, Pennsylvania, and Michigan), while transforming Southern and Southwestern politics."
+        },
+        {
+          "id": "B",
+          "text": "Millions of African Americans departed rural southern sharecropping counties for unionized automotive and steel plants in Chicago, Detroit, Cleveland, and Los Angeles, expanding northern urban Democratic voting coalitions.",
+          "isCorrect": false,
+          "distractorType": "Chronological Inversion (Second Great Migration, 1940–1970)",
+          "explanation": "Incorrect. That describes the Second Great Migration (1940–1970). After 1980, demographic historians actually documented a 'New Great Migration'—a net *reverse* movement of Black professionals and families leaving deindustrializing northern cities for booming southern metropolitan centers like Atlanta, Charlotte, Houston, and Dallas."
+        },
+        {
+          "id": "C",
+          "text": "Federal Housing Administration underwriting manuals and new interstate highways channeled native-born white families out of central cities into racially homogeneous northern suburbs through explicit redlining.",
+          "isCorrect": false,
+          "distractorType": "Earlier Postwar Pattern (1945–1968 Suburbanization)",
+          "explanation": "Incorrect. Explicit federal FHA redlining characterized post-World War II suburbanization prior to the Fair Housing Act of 1968; by contrast, post-1980 suburban growth increasingly featured multiethnic 'ethnoburbs' settled directly by Asian, Latino, and Black middle-class households."
+        },
+        {
+          "id": "D",
+          "text": "The Refugee Act of 1980 aligned domestic federal asylum procedures with United Nations humanitarian protocols in the aftermath of post-Vietnam Southeast Asian resettlement.",
+          "isCorrect": false,
+          "distractorType": "Narrow Statutory Provision vs. Broad Demographic Synthesis",
+          "explanation": "Incorrect. Although Congress did pass the Refugee Act of 1980 to standardize refugee admission criteria after Southeast Asian resettlement, that narrow asylum statute does not account for the massive internal Frostbelt-to-Sunbelt reapportionment shift or broader hemispheric labor/family migration through 2020."
+        }
+      ],
+      "keyTakeaway": "Since 1980, sustained migration to the South and West (the Sunbelt) enhanced those regions' congressional and Electoral College clout, while ongoing immigration from Latin America and Asia reshaped the nation's workforce, culture, and suburban electorate.",
+      "testTip": "Watch out for the post-1975 reversal of the Great Migration: whereas 1915–1970 saw African Americans move from the rural South to Northern/Western cities, post-1980 saw net Black migration *into* prosperous New South metropolitan hubs like Atlanta and Charlotte."
+    },
+    {
+      "id": "q_u9_16",
+      "unit": 9,
+      "topic": "9.5",
+      "topicTitle": "Migration and Demographic Shifts Since 1980",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Alongside rising international migration, which domestic demographic shift after 1980 generated the most persistent long-term structural pressure on federal mandatory spending budgets?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supreme Court recognition of marriage equality in *Obergefell v. Hodges* (2015) and congressional repeal of 'Don't Ask, Don't Tell' expanded federal spousal benefits and open military service for LGBTQ+ citizens nationwide.",
+          "isCorrect": false,
+          "distractorType": "Civil Rights Milestone vs. Fiscal Demographic Driver",
+          "explanation": "Incorrect. Both the Don't Ask, Don't Tell Repeal Act (2010) and *Obergefell v. Hodges* (2015) were landmark 21st-century civil rights developments reflecting changing family and social norms, but they had negligible impact on aggregate federal mandatory spending trajectories."
+        },
+        {
+          "id": "B",
+          "text": "Expanded female access to universities and professional degrees following Title IX enabled women to surpass men in bachelor's degree attainment and boosted dual-earner household participation across metropolitan labor markets.",
+          "isCorrect": false,
+          "distractorType": "Revenue-Expanding Labor Trend vs. Fiscal Strain",
+          "explanation": "Incorrect. Rising female educational attainment and labor-force participation after the 1970s *expanded* the federal income and payroll tax base rather than creating structural deficits in mandatory entitlement programs."
+        },
+        {
+          "id": "C",
+          "text": "Tough-on-crime mandatory minimum sentencing statutes, culminating in the 1994 Violent Crime Control and Law Enforcement Act, sharply expanded correctional populations before prompting bipartisan sentencing reform debates.",
+          "isCorrect": false,
+          "distractorType": "Discretionary/State Corrections Policy vs. Federal Entitlements",
+          "explanation": "Incorrect. Mass incarceration in the 1980s and 1990s strained *state* discretionary budgets (where nearly 90% of incarcerated Americans were held), not federal mandatory entitlement trust funds."
+        },
+        {
+          "id": "D",
+          "text": "Rising life expectancy and the aging of the postwar Baby Boom cohort lowered the ratio of active payroll-tax workers to Social Security and Medicare retirees.",
+          "isCorrect": true,
+          "explanation": "Correct. Because Social Security and Medicare Part A operate largely on a pay-as-you-go basis funded by FICA payroll taxes on current workers, rising longevity combined with lower post-1965 birth rates and the retirement of the massive 1946–1964 Baby Boom generation steadily reduced the worker-to-beneficiary ratio—sparking recurring partisan debates over entitlement solvency, healthcare costs, and taxation."
+        }
+      ],
+      "keyTakeaway": "An aging American population—driven by longer life expectancy and the retirement of the postwar Baby Boom generation—placed growing fiscal strain on Social Security and Medicare and intensified debates over healthcare reform.",
+      "testTip": "Remember how Period 8 demographics echo in Period 9: the post-WWII **Baby Boom (1946–1964)** drove school and suburban construction in the 1950s, youth counterculture in the late 1960s, and Medicare/Social Security fiscal pressures as Boomers began retiring after 2008."
+    },
+    {
+      "id": "q_u9_17",
+      "unit": 9,
+      "topic": "9.6",
+      "topicTitle": "Challenges of the 21st Century (9/11, War on Terror & Domestic Debates)",
+      "skill": "Continuity and Change",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u9_3",
+      "stem": "The constitutional tension illustrated by the two excerpts in October 2001 most directly echoed which recurring pattern in United States history during periods of acute national security crisis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supreme Court rulings during the Vietnam and Watergate eras—such as *New York Times Co. v. United States* (1971) and *United States v. Nixon* (1974)—that rejected executive claims of prior restraint and absolute privilege.",
+          "isCorrect": false,
+          "distractorType": "Judicial Restraint on Executive vs. Statutory Surveillance Expansion",
+          "explanation": "Incorrect. The Pentagon Papers case (*New York Times Co.*, 1971) and the Watergate tapes ruling (*Nixon*, 1974) represent moments when the judiciary *curbed* unilateral executive secrecy, whereas Excerpt 1 shows Congress overwhelmingly enacting sweeping new investigative and detention powers in the immediate aftermath of 9/11."
+        },
+        {
+          "id": "B",
+          "text": "Congressional passage of broad statutory expansions of federal surveillance, investigative, and detention authority—comparable to the Sedition Act of 1798, the Espionage Act of 1917, and the Smith Act of 1940—that critics warned curtailed constitutional liberties.",
+          "isCorrect": true,
+          "explanation": "Correct. Excerpt 1 summarizes the USA PATRIOT Act (signed October 26, 2001, just six weeks after the September 11 al-Qaeda attacks), while Excerpt 2 adapts Senator Russ Feingold's lone Senate dissent warning against Fourth Amendment erosion. Across U.S. history—from the Quasi-War (1798) and World War I (Espionage and Sedition Acts of 1917–1918) to the early Cold War (Smith Act 1940, McCarran Act 1950) and the post-9/11 War on Terror—external security shocks have repeatedly prompted statutory expansions of federal surveillance and detention powers, sparking enduring civil liberties debates."
+        },
+        {
+          "id": "C",
+          "text": "Congressional enactment of the War Powers Resolution of 1973 over presidential veto to compel the withdrawal of U.S. armed forces from overseas combat within sixty days absent formal congressional authorization.",
+          "isCorrect": false,
+          "distractorType": "Legislative Check on War Power vs. Domestic Surveillance Law",
+          "explanation": "Incorrect. Passed near the end of the Vietnam War, the War Powers Resolution sought to *restrict* presidential military deployments abroad rather than expand domestic counterterrorism wiretapping and subpoena authority."
+        },
+        {
+          "id": "D",
+          "text": "Warren Court criminal-procedure decisions such as *Mapp v. Ohio* (1961) and *Miranda v. Arizona* (1966) incorporating Fourth and Fifth Amendment exclusionary and interrogation protections against state police.",
+          "isCorrect": false,
+          "distractorType": "Constitutional Direction Inversion (Expansion of Defendants' Rights)",
+          "explanation": "Incorrect. Warren Court due-process decisions expanded Fourth and Fifth Amendment constraints on law enforcement during the 1960s—the exact opposite of the USA PATRIOT Act's relaxation of search, wiretap, and record-collection standards."
+        }
+      ],
+      "keyTakeaway": "Following the September 11, 2001 terrorist attacks, Congress passed the USA PATRIOT Act and expanded intelligence surveillance, reigniting a classic American constitutional debate over balancing national security against First and Fourth Amendment civil liberties.",
+      "testTip": "For LEQ/SAQ synthesis across periods, connect the **USA PATRIOT Act (2001)** back to the **Alien and Sedition Acts (1798)**, Lincoln's **habeas corpus suspension (1861)**, **Schenck / Espionage Act (1917–1919)**, and **Korematsu (1944)**."
+    },
+    {
+      "id": "q_u9_18",
+      "unit": 9,
+      "topic": "9.6",
+      "topicTitle": "Challenges of the 21st Century (9/11, War on Terror & Domestic Debates)",
+      "skill": "Developments and Processes",
+      "difficulty": "Hard",
+      "stimulusId": "stim_u9_3",
+      "stem": "In the decade following the passage of the October 2001 statute in Excerpt 1, how did federal reorganization and Supreme Court litigation further shape the balance between national security and constitutional rights?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Congress consolidated twenty-two federal agencies into the Department of Homeland Security, while the Supreme Court ruled in *Hamdi v. Rumsfeld* (2004) and *Boumediene v. Bush* (2008) that Guantánamo detainees retained due-process and habeas corpus rights.",
+          "isCorrect": true,
+          "explanation": "Correct. Building on the post-9/11 domestic security architecture, Congress passed the Homeland Security Act of 2002—the largest federal reorganization since the National Security Act of 1947—creating the Cabinet-level Department of Homeland Security (incorporating Customs and Border Protection, ICE, TSA, FEMA, and the Coast Guard). Simultaneously, in landmark rulings including *Hamdi v. Rumsfeld* (2004), *Hamdan v. Rumsfeld* (2006), and *Boumediene v. Bush* (2008), the Supreme Court pushed back against unchecked executive detention, affirming that enemy-combatant detainees could challenge their confinement before neutral courts."
+        },
+        {
+          "id": "B",
+          "text": "Revelations by the Senate Church Committee of unlawful domestic FBI COINTELPRO surveillance against civil rights and antiwar activists led Congress to establish the Foreign Intelligence Surveillance Court to review domestic national-security wiretap requests.",
+          "isCorrect": false,
+          "distractorType": "Pre-9/11 Reform Era (Church Committee & FISA, 1975–1978)",
+          "explanation": "Incorrect. The Senate Church Committee hearings (1975–1976) and the original Foreign Intelligence Surveillance Act (FISA, 1978) occurred a quarter-century *before* September 11, 2001, in response to Cold War and Watergate intelligence abuses."
+        },
+        {
+          "id": "C",
+          "text": "Following the bombing of the Alfred P. Murrah Federal Building in Oklahoma City, Congress passed the Antiterrorism and Effective Death Penalty Act to restrict federal habeas corpus appeals and ban fundraising for foreign terrorist groups.",
+          "isCorrect": false,
+          "distractorType": "Earlier Counterterrorism Statute (Clinton, 1995–1996)",
+          "explanation": "Incorrect. That statute was signed by President Bill Clinton in April 1996—five years *before* the October 2001 statute in Excerpt 1—in the aftermath of the 1995 domestic terrorist bombing in Oklahoma City."
+        },
+        {
+          "id": "D",
+          "text": "In *Citizens United v. Federal Election Commission* (2010), the Supreme Court struck down statutory limits on independent corporate political expenditures under the First Amendment.",
+          "isCorrect": false,
+          "distractorType": "Unrelated Constitutional Domain (Campaign Finance, 2010)",
+          "explanation": "Incorrect. While *Citizens United* (2010) was a major Period 9 Supreme Court decision, it concerned First Amendment campaign-finance deregulation under the Bipartisan Campaign Reform Act (McCain-Feingold), not post-9/11 counterterrorism or detention powers."
+        }
+      ],
+      "keyTakeaway": "Post-9/11 governance created permanent new security institutions—most notably the Department of Homeland Security (2002) and TSA—even as Supreme Court decisions (*Hamdi*, *Boumediene*) and later Snowden surveillance disclosures reasserted constitutional checks.",
+      "testTip": "Compare the **National Security Act of 1947** (Cold War: created DoD, CIA, NSC) with the **Homeland Security Act of 2002** (War on Terror: created DHS consolidating 22 domestic border, transit, and emergency agencies)."
+    },
+    {
+      "id": "q_u9_19",
+      "unit": 9,
+      "topic": "9.6",
+      "topicTitle": "Challenges of the 21st Century (9/11, War on Terror & Domestic Debates)",
+      "skill": "Comparison",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "How did the March 2003 U.S.-led invasion of Iraq (Operation Iraqi Freedom) differ most significantly from the October 2001 U.S. military intervention in Afghanistan (Operation Enduring Freedom)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It operated under an explicit United Nations Security Council mandate solely to liberate occupied Kuwaiti territory while purposefully leaving Baghdad's ruling regime intact to preserve regional balance.",
+          "isCorrect": false,
+          "distractorType": "Conflict Conflation (1991 Persian Gulf War vs. 2003 Iraq War)",
+          "explanation": "Incorrect. That describes Operation Desert Storm in 1991 under George H. W. Bush. By contrast, the 2003 invasion lacked a second explicit UN Security Council resolution authorizing force and directly toppled Saddam Hussein's regime in Baghdad."
+        },
+        {
+          "id": "B",
+          "text": "It relied exclusively on offshore naval aviation and unmanned drone strikes without deploying American conventional ground brigades, quickly eliminating al-Qaeda's senior leadership inside Pakistan.",
+          "isCorrect": false,
+          "distractorType": "Operational Misattribution (2011 Libya / Counterterrorism Raids)",
+          "explanation": "Incorrect. Operation Iraqi Freedom deployed well over 130,000 U.S. ground troops in a multi-year occupation of Iraq (2003–2011), whereas Osama bin Laden had been harbored in Afghanistan before escaping into Pakistan, where U.S. Navy SEALs killed him in May 2011."
+        },
+        {
+          "id": "C",
+          "text": "It proceeded with unanimous NATO alliance participation to halt ethnic cleansing in southeastern Europe and concluded within seventy-eight days without U.S. combat deaths or a prolonged ground occupation.",
+          "isCorrect": false,
+          "distractorType": "Conflict Conflation (1999 NATO Kosovo Intervention)",
+          "explanation": "Incorrect. That accurately describes the 1999 NATO air campaign in Kosovo (Operation Allied Force) under President Bill Clinton, not the 2003 invasion of Iraq."
+        },
+        {
+          "id": "D",
+          "text": "It applied a doctrine of preventive war against alleged Iraqi weapons of mass destruction that were never found, dividing NATO allies and sparking a sectarian insurgency.",
+          "isCorrect": true,
+          "explanation": "Correct. Whereas the October 2001 invasion of Afghanistan enjoyed broad NATO (first-ever Article 5 invocation) and UN support to dismantle al-Qaeda camps and topple the Taliban regime that directly harbored the 9/11 plotters, the March 2003 invasion of Iraq applied the 'Bush Doctrine' of preventive/preemptive regime change against a state with no operational role in 9/11, premised on flawed intelligence claims of active Iraqi WMD stockpiles—alienating allies like France and Germany and triggering a costly multi-year sectarian insurgency."
+        }
+      ],
+      "keyTakeaway": "Unlike the broadly supported 2001 intervention in Afghanistan against al-Qaeda and the Taliban, the 2003 Iraq War applied the Bush Doctrine of preventive war over unsubstantiated WMD claims, straining U.S. alliances and eroding domestic consensus.",
+      "testTip": "Remember the exact distinction: **Afghanistan (2001)** targeted al-Qaeda and the Taliban directly tied to the 9/11 attacks; **Iraq (2003)** targeted Saddam Hussein under the Bush Doctrine of preventive war over alleged WMDs that post-invasion inspectors never found."
+    },
+    {
+      "id": "q_u9_20",
+      "unit": 9,
+      "topic": "9.6",
+      "topicTitle": "Challenges of the 21st Century (9/11, War on Terror & Domestic Debates)",
+      "skill": "Causation",
+      "difficulty": "Hard",
+      "stimulusId": null,
+      "stem": "Which of the following federal legislative measures were enacted between 2008 and 2010 in direct response to the Great Recession financial crisis or the domestic reform agenda of the early Obama presidency?\n\nI. Enacting the Troubled Asset Relief Program (TARP) and the Dodd-Frank Wall Street Reform and Consumer Protection Act to stabilize failing financial institutions and tighten federal oversight of systemic banking risks and derivatives.\nII. Passing the Gramm-Leach-Bliley Financial Services Modernization Act to repeal New Deal-era restrictions separating commercial deposit banking, investment banking, and insurance underwriting.\nIII. Passing the American Recovery and Reinvestment Act for countercyclical fiscal stimulus alongside the Patient Protection and Affordable Care Act expanding Medicaid and creating regulated health insurance exchanges.\nIV. Enacting the Economic Growth and Tax Relief Reconciliation Act to phase in ten-year reductions in marginal income, child-credit, and estate tax rates amid projected federal budget surpluses.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I and II only",
+          "isCorrect": false,
+          "distractorType": "Statutory Inversion (Includes 1999 Deregulation Precursor)",
+          "explanation": "Incorrect. While Statement I accurately pairs Bush's October 2008 TARP rescue with Obama's July 2010 Dodd-Frank regulatory overhaul, Statement II refers to the 1999 Gramm-Leach-Bliley Act—a *pre-recession deregulation* law passed under Bill Clinton that critics blamed for contributing to Wall Street consolidation."
+        },
+        {
+          "id": "B",
+          "text": "II, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Conflation (1999 Deregulation & 2001 Bush Tax Cuts)",
+          "explanation": "Incorrect. Statement II was enacted in 1999 (Gramm-Leach-Bliley) and Statement IV was George W. Bush's June 2001 tax cut (EGTRRA) passed when the federal budget was still running late-1990s surpluses, seven years before the 2008 crash."
+        },
+        {
+          "id": "C",
+          "text": "I and III only",
+          "isCorrect": true,
+          "explanation": "Correct. Following the September 2008 collapse of Lehman Brothers and the subprime mortgage crash—the deepest economic downturn since the Great Depression—Congress passed the bipartisan $700 billion TARP financial rescue under George W. Bush (October 2008) and the Dodd-Frank Wall Street Reform Act creating the Consumer Financial Protection Bureau under Barack Obama (2010, Statement I), alongside Obama's ~$800 billion American Recovery and Reinvestment Act stimulus (February 2009) and the Affordable Care Act healthcare overhaul (March 2010, Statement III)—measures that in turn catalyzed conservative Tea Party opposition. Statements II (1999) and IV (2001) were earlier statutes."
+        },
+        {
+          "id": "D",
+          "text": "I, III, and IV only",
+          "isCorrect": false,
+          "distractorType": "Chronological Intrusion (Includes 2001 Bush Surplus Tax Cut)",
+          "explanation": "Incorrect. Although Statements I and III accurately capture the 2008–2010 legislative responses to the Great Recession and healthcare debate, Statement IV describes George W. Bush's 2001 tax cut (EGTRRA), enacted amid projected post-1990s surpluses long before the 2008 financial meltdown."
+        }
+      ],
+      "keyTakeaway": "The Great Recession of 2007–2009 prompted massive federal intervention—TARP (2008), the ARRA stimulus (2009), and Dodd-Frank financial regulation (2010)—which, alongside the Affordable Care Act (2010), intensified partisan polarization and sparked the conservative Tea Party movement.",
+      "testTip": "Trace the financial regulatory pendulum across APUSH: **Glass-Steagall (1933, New Deal)** regulated banks -> **Gramm-Leach-Bliley (1999, Clinton)** deregulated banks -> **2008 Subprime Crash** -> **Dodd-Frank Act (2010, Obama)** re-regulated systemic Wall Street risk and consumer lending."
     }
   ]
 };

@@ -1,4 +1,4 @@
-// AP US History (APUSH) Comprehensive SAQ Bank — Units 1–4 (28 SAQs)
+// AP US History (APUSH) Complete Full-Year SAQ Bank — Units 1–9 (54 3-Part SAQs)
 // Authentic 3-part College Board Short Answer Questions with scoring guidelines & ACE model responses.
 
 window.APUSH_SAQS = [
@@ -879,6 +879,828 @@ window.APUSH_SAQS = [
         "prompt": "Briefly explain ONE specific way transatlantic print culture, Enlightenment ideas, OR the John Peter Zenger trial (1735) contributed to colonial political culture or 'Anglicization' in the 18th century.",
         "rubric": "1 pt: Explains a specific contribution: (1) Print culture & Anglicization: colonial newspapers, pamphlets, and imported British goods integrated the colonies into a shared British Atlantic world, circulating shared consumer tastes and political/Enlightenment ideas (Locke, natural rights, Radical Whig warnings against tyranny); OR (2) Zenger Trial (1735): New York printer John Peter Zenger was acquitted of seditious libel for criticizing the royal governor because the jury accepted truth as a defense, establishing a vital colonial precedent for freedom of the press and public scrutiny of royal officials. Do NOT accept vague claims that 'newspapers were popular' without linking print, Enlightenment thought, or the Zenger verdict to colonial political culture or Anglicization.",
         "modelResponse": "In the 1735 John Peter Zenger trial, a New York jury acquitted printer Zenger of seditious libel after his lawyer argued that publishing truthful criticisms of the royal governor was not a crime. The verdict, amplified by growing colonial newspapers and transatlantic print networks, established a powerful precedent for freedom of the press and encouraged colonists to claim traditional English liberties against arbitrary royal authority."
+      }
+    ]
+  },
+  {
+    "id": "saq_u5_1",
+    "module": "U5",
+    "moduleTitle": "Unit 5 (5.2–5.3): Manifest Destiny, Mexican–American War & Wilmot Proviso",
+    "title": "Expansionism, War with Mexico, and the Territorial Crisis (1845–1850)",
+    "type": "Primary Source",
+    "stimulus": {
+      "title": "Competing Views on Southwestern Expansion, 1845–1847",
+      "content": "Excerpt 1 (1845):\n\"Away, away with all these cobweb tissues of diplomacy and of commercial or territorial technicalities! It is our manifest destiny to overspread the continent allotted by Providence for the free development of our yearly multiplying millions. California will, probably, next fall away from the loose adhesion which, in such a country as Mexico, holds a distant province in a slight equivocal kind of dependence on the metropolis.\"\n\nExcerpt 2 (1847):\n\"This war with Mexico was not waged to defend any legitimate boundary of the United States, for the Nueces—not the Rio Grande—had ever bounded Texas. It is a war of aggression and territorial plunder, begun by executive usurpation without the prior consent of Congress, for the unmistakable object of carving new slaveholding states out of provinces that Mexico has already declared free.\"",
+      "attribution": "— Editorial in a Democratic magazine (1845) and speech by a Northern antislavery representative in Congress (1847)"
+    },
+    "promptIntro": "Using the excerpts, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE major difference between Excerpt 1 and Excerpt 2 regarding the legitimacy and purpose of U.S. expansion into Mexican territory.",
+        "rubric": "1 pt: Accurately contrasts Excerpt 1’s portrayal of westward expansion (including California) as a peaceful, divinely ordained mission (‘manifest destiny’) spreading American population and self-government across a weakly governed continent with Excerpt 2’s denunciation of the Mexican–American War as an unconstitutional, aggressive war of conquest launched by executive overreach to expand Southern slaveholding power. Do NOT accept vague answers like ‘one liked expansion and one didn’t’ without citing Providence/peaceful demographic destiny vs. executive aggression/slavery expansion.",
+        "modelResponse": "Excerpt 1 frames U.S. expansion to the Pacific as a benevolent, divinely sanctioned ‘manifest destiny’ needed to accommodate a rapidly growing free population in sparsely governed Mexican borderlands. In sharp contrast, Excerpt 2 condemns the war with Mexico as an unconstitutional act of executive aggression across the disputed Nueces–Rio Grande strip waged specifically to seize free Mexican territory for the expansion of slavery."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific territorial, legal, or demographic consequence of the Treaty of Guadalupe Hidalgo (1848) for the United States OR for the Mexican and Indigenous inhabitants of the ceded region.",
+        "rubric": "1 pt: Explains a specific historical consequence of the 1848 treaty, such as: (1) Mexico ceded ~525,000 square miles (California, Nevada, Utah, most of Arizona/New Mexico, parts of Colorado/Wyoming) and recognized the Rio Grande border for $15 million; (2) Mexican residents who remained were promised U.S. citizenship and property protection (Articles VIII–IX), yet U.S. courts/California Land Act of 1851, squatters, and Foreign Miners’ Taxes dispossessed many Californios and Hispanos; or (3) Native Americans in California and the Southwest lost Mexican legal status, faced exclusion from U.S. citizenship, and suffered catastrophic population loss under Anglo mining settlement and state labor laws. Do NOT accept generic statements like ‘America got bigger’ without naming the Mexican Cession/California/Rio Grande or specific impacts on Californios/Native peoples.",
+        "modelResponse": "Under the 1848 Treaty of Guadalupe Hidalgo, Mexico recognized the Rio Grande as the Texas border and ceded over 500,000 square miles—including California and New Mexico—to the United States for $15 million. Although the treaty formally promised U.S. citizenship and land-title protection to Mexican residents who stayed, federal land commissions like the one created by the California Land Act of 1851 forced Californio rancheros into ruinous legal battles that transferred most Hispanic-owned land to Anglo settlers."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific way congressional debates over the Wilmot Proviso (1846) reshaped national party politics between 1846 and 1850.",
+        "rubric": "1 pt: Explains how David Wilmot’s 1846 proposal to ban slavery in all territory acquired from Mexico replaced partisan (Whig vs. Democrat) voting in Congress with purely sectional (North vs. South) voting, splitting Northern ‘Barnburner’ Democrats and ‘Conscience’ Whigs away from their Southern party wings and catalyzing the formation of the Free-Soil Party in the Election of 1848. Do NOT accept anachronistic claims that ‘the Republican Party was founded in 1846’ (that occurred in 1854 after Kansas–Nebraska).",
+        "modelResponse": "Debates over the 1846 Wilmot Proviso—which sought to ban slavery in any territory acquired from Mexico—ominously realigned congressional roll calls along sectional rather than party lines, passing the Northern-majority House while stalling in the Senate. Disillusioned when both major parties dodged territorial slavery in 1848, antislavery ‘Conscience Whigs’ and ‘Barnburner’ Democrats bolted to form the Free-Soil Party behind Martin Van Buren on a platform of ‘Free Soil, Free Speech, Free Labor, and Free Men.’"
+      }
+    ]
+  },
+  {
+    "id": "saq_u5_2",
+    "module": "U5",
+    "moduleTitle": "Unit 5 (5.4–5.7): The 1850s Sectional Crisis & Secession",
+    "title": "Failure of Compromise and the Road to Secession (1850–1861)",
+    "type": "No Stimulus",
+    "stimulus": null,
+    "promptIntro": "Answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly explain ONE specific reason why the Compromise of 1850 failed to produce a lasting settlement of the sectional conflict over slavery.",
+        "rubric": "1 pt: Explains a specific mechanism by which the Compromise of 1850 inflamed rather than resolved conflict, most notably: (1) the Fugitive Slave Act of 1850 denied jury trials/testimony, paid biased commissioner fees ($10 vs. $5), and forced Northern citizens to join slave-catching posses—provoking Northern personal liberty laws, Underground Railroad resistance, and Uncle Tom’s Cabin (1852), which in turn enraged Southerners; OR (2) admitting free California tipped the Senate balance permanently toward free states while leaving Utah and New Mexico under ambiguous ‘popular sovereignty.’ Do NOT accept vague claims that ‘neither side was happy’ without citing a concrete provision such as the Fugitive Slave Act or personal liberty laws.",
+        "modelResponse": "Rather than calming sectional tensions, the Fugitive Slave Act of 1850 brought the violence of slavery directly into Northern communities by denying accused runaways jury trials, paying federal commissioners double fees to remand captives, and compelling Northern citizens to join slave-catching posses. Outraged Northerners enacted state personal liberty laws and obstructed renditions like that of Anthony Burns in Boston, convincing white Southerners that the North refused to honor its constitutional obligations."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific way EITHER the Kansas–Nebraska Act (1854) OR the Dred Scott v. Sandford decision (1857) contributed to the collapse of the Second Party System or the fracturing of national political institutions.",
+        "rubric": "1 pt: Explains either: (1) Kansas–Nebraska Act (1854): Stephen Douglas’s repeal of the 1820 Missouri Compromise (36°30′ ban) in favor of popular sovereignty destroyed the intersectional Whig Party, sparked guerrilla violence in ‘Bleeding Kansas,’ and catalyzed the creation of the purely sectional Northern Republican Party (and subsequent 1857–1858 Lecompton split among Democrats); OR (2) Dred Scott v. Sandford (1857): Chief Justice Taney’s ruling that Black Americans could not be citizens and that Congress lacked constitutional power to ban slavery in any territory invalidated the Missouri Compromise, outlawed the core Republican platform, and forced Stephen Douglas into the 1858 Freeport Doctrine—splitting Northern and Southern Democrats in 1860. Do NOT accept vague summaries without linking the law/ruling to party realignment or institutional breakdown.",
+        "modelResponse": "By repealing the sacred 1820 Missouri Compromise ban on slavery north of 36°30′ in favor of popular sovereignty, Stephen Douglas’s Kansas–Nebraska Act of 1854 shattered the Second Party System. Northern and Southern Whigs severed ties permanently, anti-Nebraska Democrats bolted, and opponents across the North coalesced into the purely sectional Republican Party while armed settlers plunged ‘Bleeding Kansas’ into guerrilla warfare."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific reason why Abraham Lincoln’s victory in the Election of 1860 prompted seven Deep South states to secede even though the Republican platform pledged not to interfere with slavery in states where it already existed.",
+        "rubric": "1 pt: Explains a specific Southern strategic/ideological calculation, such as: (1) Lincoln’s victory without a single Southern electoral vote proved that Northern population growth allowed a free-state party to control the presidency, federal appointments (judges, postmasters, customs collectors), and foreign policy permanently; (2) Southerners believed slavery had to expand into new territories to survive economically and maintain Senate parity, fearing a Republican ‘cordon of freedom’ would strangle slavery from within; or (3) following John Brown’s 1859 Harpers Ferry raid, secessionists feared a Republican executive would encourage abolitionist agitation and enslaved resistance in the South. Do NOT accept false claims that ‘Lincoln campaigned in 1860 to abolish slavery immediately in the South.’",
+        "modelResponse": "Although Lincoln pledged not to disturb slavery in existing states, his Electoral College triumph without a single Southern electoral vote proved to Deep South planters that Northern population growth had permanently ended Southern control over the presidency and federal patronage. Convinced after John Brown’s Harpers Ferry raid that Republicans were hostile to their social order—and fearing that blocking slavery’s territorial expansion would encircle and eventually extinguish bondage—seven Lower South states seceded before Lincoln’s inauguration."
+      }
+    ]
+  },
+  {
+    "id": "saq_u5_3",
+    "module": "U5",
+    "moduleTitle": "Unit 5 (5.8–5.9): Civil War Mobilization & Emancipation",
+    "title": "Self-Emancipation, Shifting War Aims, and Wartime Legislation (1861–1865)",
+    "type": "Primary Source",
+    "stimulus": {
+      "title": "Recruitment Broadside Addressed to Free Black Northerners, March 1863",
+      "content": "\"A war undertaken and brazenly carried on for the perpetual enslavement of colored men calls logically and loudly for colored men to help suppress it. There is no time to delay. Liberty won only by white men would lose half its luster. Who would be free themselves must strike the blow. Better even to die free, than to live slaves. Once let the black man get upon his person the brass letters, U.S.; let him get an eagle on his button, and a musket on his shoulder and bullets in his pocket, and there is no power on earth or under the earth which can deny that he has earned the right to citizenship in the United States.\"",
+      "attribution": "— Broadside published by a prominent Black abolitionist in Rochester, New York, March 1863"
+    },
+    "promptIntro": "Using the excerpt, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE specific political or social goal beyond Union military victory that the author of the excerpt sought to achieve through African American military service.",
+        "rubric": "1 pt: Accurately identifies from the excerpt that the author (Frederick Douglass) argued Black military service in Union uniform (‘brass letters, U.S.’) would establish an undeniable moral and political claim to full equal U.S. citizenship—overturning Dred Scott and proving Black manhood, agency, and civic equality rather than passive dependence on white benevolence. Do NOT accept ‘he wanted the North to win’ without connecting military service to equal citizenship/rights.",
+        "modelResponse": "Beyond helping defeat the Confederacy militarily, the author argued that bearing arms in U.S. uniform would enable African American men to claim full, equal American citizenship in their own right. By actively ‘striking the blow’ for liberation rather than receiving freedom passively, Black soldiers would build an irrefutable political case for civil and voting rights after the war—directly repudiating the 1857 Dred Scott denial of Black citizenship."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific constitutional limitation of the Emancipation Proclamation (January 1863) AND ONE specific way it nonetheless transformed the military or diplomatic course of the Civil War.",
+        "rubric": "1 pt: Must include BOTH a specific constitutional limitation (issued under Lincoln’s Commander-in-Chief war powers, it applied ONLY to areas in active rebellion—exempting the four loyal slaveholding Border States [DE, MD, KY, MO] and Union-occupied zones, and leaving permanent nationwide abolition to the 13th Amendment) AND a specific military/diplomatic transformation (officially authorized the recruitment of ~180,000–200,000 Black soldiers and sailors into the Union military as urged in the March 1863 excerpt; turned advancing Union armies into armies of liberation while accelerating enslaved self-emancipation; OR deterred British and French diplomatic intervention by making the war explicitly a fight against slavery). Both elements required for the point.",
+        "modelResponse": "Because Lincoln issued the Emancipation Proclamation under his constitutional war powers as Commander-in-Chief, it applied only to areas in active rebellion, exempting the loyal slaveholding Border States and Union-occupied Confederate territory. Nevertheless, the proclamation transformed the conflict by authorizing the enlistment of nearly 200,000 Black soldiers and sailors—providing crucial manpower in regiments like the 54th Massachusetts—while deterring antislavery Great Britain from intervening on behalf of the Confederacy."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific domestic economic law enacted by the Republican-controlled Congress during the Civil War (1861–1865) that promoted industrial capitalism or western settlement.",
+        "rubric": "1 pt: Identifies and explains a specific wartime Republican economic statute—such as the Homestead Act of 1862 (160 acres of western public land for five years’ residence/improvement), the Pacific Railway Act of 1862 (federal land grants and bond subsidies for the transcontinental railroad), the National Banking Acts of 1863–1864 (uniform national bank notes backed by U.S. bonds, taxing state bank notes out of existence), the Legal Tender Act of 1862 (fiat ‘greenback’ paper currency), the Morrill Tariff of 1861 (raising protective duties for Northern industry), or the Morrill Land-Grant College Act of 1862 (public land sales funding agricultural/engineering universities). Do NOT accept post-1865 laws or vague references to ‘helping factories and railroads’ without naming a specific wartime act.",
+        "modelResponse": "Taking advantage of the departure of Southern Democrats from Congress, Republicans passed the Pacific Railway Act of 1862, granting vast checkerboards of western public land and federal bond loans to the Union Pacific and Central Pacific railroads. Alongside the Homestead Act of 1862 and the National Banking Acts, this wartime legislation bound California to the industrial North and laid the infrastructure foundation for postbellum national markets."
+      }
+    ]
+  },
+  {
+    "id": "saq_u5_4",
+    "module": "U5",
+    "moduleTitle": "Unit 5 (5.10): Presidential vs. Radical Reconstruction",
+    "title": "Presidential Restoration versus Congressional Reconstruction (1865–1870)",
+    "type": "Primary Source",
+    "stimulus": {
+      "title": "Executive Veto and Legislative Response, 1866–1867",
+      "content": "Excerpt 1 (1866):\n\"In all our history, in all our experience as a people living under Federal and State law, no such system as that contemplated by the details of this bill has ever before been proposed or adopted. The distinction of race and color is by the bill made to operate in favor of the colored and against the white race... These eleven States are already valid constitutional States of the Union; to legislate for their internal police regulations while excluding their duly chosen representatives from Congress subverts the sacred rights of the States.\"\n\nExcerpt 2 (1867):\n\"Have not loyal blacks quite as good a right to choose rulers and make laws as rebel whites? Every man, no matter what his race or color, has an equal right to justice, honesty, and fair play with every other man; and the law should secure him those rights. Having waged treasonable war against the Republic, the conquered insurgent provinces have forfeited their state governments and stand subject to the paramount authority of Congress to guarantee to every territory a republican form of government.\"",
+      "attribution": "— Presidential veto message to Congress (March 1866) and floor speech by a leading Congressional Republican (January 1867)"
+    },
+    "promptIntro": "Using the excerpts, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE major constitutional difference between Excerpt 1 and Excerpt 2 regarding the status of the former Confederate states and federal authority.",
+        "rubric": "1 pt: Accurately contrasts Excerpt 1’s states’-rights view (Andrew Johnson arguing that the eleven Southern states never legally left the Union, retained full police power over internal racial/civil matters, and were entitled to immediate congressional seating) with Excerpt 2’s Radical Republican ‘conquered provinces’ / Guarantee Clause view (Thaddeus Stevens arguing that secessionist rebellion forfeited Southern state governments, empowering Congress to govern them and mandate equal Black civil and voting rights before readmission). Do NOT accept simple claims that ‘one liked Black rights and one didn’t’ without addressing the constitutional dispute over state status and congressional power.",
+        "modelResponse": "Excerpt 1 asserts that the former Confederate states remained intact constitutional states entitled to immediate congressional representation and exclusive state control over internal civil laws without federal interference. Conversely, Excerpt 2 argues that by waging rebellion, those states forfeited their governments and became ‘conquered provinces’ under Congress’s paramount constitutional authority to reconstruct them around equal civil and voting rights."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific development in the South during 1865–1866 that undermined Northern support for the policy in Excerpt 1 and strengthened the faction represented by Excerpt 2.",
+        "rubric": "1 pt: Explains a specific 1865–1866 Southern provocation: (1) Southern legislatures enacting restrictive Black Codes (criminalizing vagrancy, forcing annual labor contracts, barring Black land leasing/jury service) to recreate quasi-slavery; (2) Southern voters electing unrepentant high-ranking Confederates (such as Confederate Vice President Alexander Stephens) to Congress; (3) deadly anti-Black white mob massacres in Memphis and New Orleans in spring/summer 1866; or (4) ten Southern states flatly rejecting the Fourteenth Amendment in 1866. Do NOT accept events after March 1867 (such as the Compromise of 1877 or 1870s KKK trials).",
+        "modelResponse": "Moderate Northerners turned decisively against President Andrew Johnson’s lenient restoration policy when Johnson-approved Southern legislatures enacted harsh Black Codes in late 1865 and 1866—using vagrancy fines, forced apprenticeships, and bans on rural land leasing to lock freedpeople into involuntary plantation labor. Combined with Southern voters electing former Confederate leaders like Alexander Stephens to Congress and deadly anti-Black riots in Memphis and New Orleans in 1866, these actions united moderate and Radical Republicans behind Military Reconstruction."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific constitutional achievement AND ONE specific limitation of EITHER the Fourteenth Amendment (1868) OR the Fifteenth Amendment (1870).",
+        "rubric": "1 pt: Must accurately explain BOTH an achievement and a limitation for the chosen amendment: (1) Fourteenth Amendment: Achievement = established birthright national citizenship (overturning Dred Scott) and barred states from denying due process or equal protection of the laws; Limitation = inserted ‘male’ into Section 2 (excluding women), was never enforced via congressional representation cuts when Southern states disenfranchised Black voters, OR was gutted by 1870s–1890s Supreme Court rulings (Slaughterhouse Cases, Cruikshank, Plessy); OR (2) Fifteenth Amendment: Achievement = prohibited federal/state denial of the vote on account of race, color, or previous condition of servitude (enfranchising Northern Black men and anchoring Southern Black voting); Limitation = omitted ‘sex’ (splitting the women’s suffrage movement into NWSA and AWSA) AND left open ‘race-neutral’ loopholes such as poll taxes, literacy tests, property requirements, and violence later used to disenfranchise Black men. Both elements required for 1 pt.",
+        "modelResponse": "Ratified in 1870, the Fifteenth Amendment achieved a historic constitutional breakthrough by prohibiting the federal and state governments from denying any citizen the right to vote on account of race, color, or previous condition of servitude—extending Black male suffrage nationwide. However, because lawmakers omitted sex and declined to mandate universal suffrage outright, the amendment excluded all women (fracturing the suffrage movement in 1869) and left loopholes that Southern states later exploited through poll taxes, literacy tests, and grandfather clauses."
+      }
+    ]
+  },
+  {
+    "id": "saq_u5_5",
+    "module": "U5",
+    "moduleTitle": "Unit 5 (5.10–5.11): Historiography of Reconstruction",
+    "title": "Evaluating the Achievements and Limits of Reconstruction",
+    "type": "Secondary Source",
+    "stimulus": {
+      "title": "Two Historical Assessments of Post-Civil War Reconstruction",
+      "content": "Historian A:\n\"Measured against the world history of post-emancipation societies in the nineteenth century, Reconstruction in the United States stood alone in moving within five years from chattel bondage to birthright citizenship and equal male suffrage. Across the South, formerly enslaved men and women transformed freedom from an abstract legal status into vibrant grassroots institutions and biracial republican governance whose constitutional legacy survived long enough to empower the Second Reconstruction of the mid-twentieth century.\"\n\nHistorian B:\n\"Focusing primarily on temporary ballot access and paper constitutional amendments obscures how thoroughly economic power remained concentrated in the hands of the antebellum planter class. Because federal policymakers rejected the confiscation and redistribution of plantation land, emancipated families entered a coercive credit and tenancy regime with neither capital nor federal protection against organized white paramilitary terror, ensuring that political disfranchisement soon followed economic dependency.\"",
+      "attribution": "— Adapted from two contemporary historians’ syntheses of the Reconstruction era"
+    },
+    "promptIntro": "Using the excerpts, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE major difference between Historian A’s interpretation and Historian B’s interpretation of the Reconstruction era.",
+        "rubric": "1 pt: Accurately contrasts Historian A’s emphasis on Reconstruction’s unprecedented political, institutional, and constitutional achievements (rapid transition to citizenship/suffrage, Black grassroots institution-building, biracial democracy, and enduring constitutional foundation for the Civil Rights Movement) with Historian B’s emphasis on Reconstruction’s structural economic failure (refusal to redistribute land, persistence of planter economic dominance via tenancy/debt, and vulnerability to paramilitary terror that doomed Black political rights). Do NOT merely quote the excerpts or state ‘A says it succeeded and B says it failed’ without explaining the political/constitutional vs. land/economic-power distinction.",
+        "modelResponse": "Historian A emphasizes Reconstruction’s revolutionary political and constitutional breakthroughs, arguing that rapid Black enfranchisement, grassroots institution-building, and biracial governance created an enduring constitutional framework for equal citizenship. By contrast, Historian B stresses Reconstruction’s fundamental economic failure, contending that the federal refusal to redistribute plantation land left freedpeople trapped in economic dependency under old elites and exposed to violent disenfranchisement."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain how ONE specific historical event, institution, or development between 1865 and 1877 not explicitly mentioned in the excerpts supports Historian A’s interpretation.",
+        "rubric": "1 pt: Cites and explains a specific piece of historical evidence from 1865–1877 supporting Historian A (not already named in the text), such as: (1) the election of ~2,000 Black officeholders, including U.S. Senators Hiram Revels and Blanche K. Bruce of Mississippi (or 14 Black U.S. Representatives / Governor P. B. S. Pinchback); (2) the founding of independent Black churches (AME/AMEZ/Baptist), Union Leagues, Freedmen’s Bureau schools, and HBCUs (Howard, Fisk, Hampton); (3) Southern Republican state constitutions establishing the South’s first tax-supported public school systems; or (4) specific ratification/provisions of the 13th, 14th, and 15th Amendments or Civil Rights Acts of 1866/1875 or Enforcement Acts of 1870–1871. Do NOT accept 1950s–1960s events outside 1865–1877.",
+        "modelResponse": "Historian A’s argument is strongly supported by the election of roughly two thousand African American officeholders across the South during Radical Reconstruction, including Mississippi U.S. Senators Hiram Revels and Blanche K. Bruce. Working alongside Freedmen’s Bureau schools, Union Leagues, and independent Black churches, biracial state legislatures rewrote Southern constitutions to create the region’s first state-funded public school systems and abolish property qualifications for office."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain how ONE specific historical event, policy, or practice between 1865 and 1877 not explicitly mentioned in the excerpts supports Historian B’s interpretation.",
+        "rubric": "1 pt: Cites and explains a specific piece of historical evidence from 1865–1877 supporting Historian B (not already named in the text), such as: (1) President Andrew Johnson revoking General Sherman’s Special Field Order No. 15 (‘40 acres’) in late 1865 and returning Sea Island estates to pardoned Confederates; (2) the operation of sharecropping and the crop-lien system, in which furnishing merchants charged exorbitant interest rates that trapped landless farmers in perpetual cotton debt; (3) violent white supremacist campaigns by the Ku Klux Klan, White League (1873 Colfax Massacre), and Red Shirts (1875 Mississippi Plan); or (4) Supreme Court rulings like United States v. Cruikshank (1876) and the Compromise of 1877 abandoning federal protection. Do NOT repeat generic phrases like ‘no land redistribution’ without naming Special Field Order No. 15, sharecropping/crop-lien, KKK/White League/Colfax, etc.",
+        "modelResponse": "Historian B’s interpretation is directly corroborated by President Andrew Johnson’s late-1865 revocation of General Sherman’s Special Field Order No. 15, which forced coastal freedpeople to return 40-acre homesteads to pardoned white planters. Denied land ownership and capital, most Southern Black families were pushed into sharecropping and the crop-lien system—pledging unharvested cotton at crippling interest rates to furnishing merchants—while groups like the White League perpetrated atrocities such as the 1873 Colfax Massacre to overthrow Republican rule."
+      }
+    ]
+  },
+  {
+    "id": "saq_u5_6",
+    "module": "U5",
+    "moduleTitle": "Unit 5 (5.11): Sharecropping, Redemption & the Compromise of 1877",
+    "title": "Sharecropping, Southern Redemption, and the Retreat of 1877",
+    "type": "No Stimulus",
+    "stimulus": null,
+    "promptIntro": "Answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly explain ONE specific reason sharecropping emerged across the postbellum South AND ONE specific way the accompanying crop-lien system restricted farmers’ economic mobility.",
+        "rubric": "1 pt: Must explain BOTH: (1) Why sharecropping emerged as an unequal compromise: freedpeople fiercely resisted returning to white-supervised gang labor and lacked cash/credit to buy land, while cash-poor planters lacked money to pay wages after emancipation wiped out slave capital—so families farmed individual plots in exchange for a share (often half) of the cotton harvest; AND (2) How the crop-lien system trapped them: furnishing merchants/landlords advanced seed, tools, and food against the future cotton crop at high interest rates (30–60%), forcing farmers to grow cash-crop cotton exclusively and leaving them in recurring year-end debt when cotton prices fell. Both elements required for 1 pt.",
+        "modelResponse": "Sharecropping emerged after the Civil War because emancipated families refused to work in overseer-driven plantation gangs yet lacked capital to buy land, while cash-strapped planters lacked money to pay regular wages—leading families to work individual plots for half the harvest. Under the accompanying crop-lien system, however, local furnishing merchants lent food, seed, and tools against unharvested cotton at exorbitant interest rates, locking Black and poor white sharecroppers into cotton monoculture and perpetual debt as global cotton prices declined."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific violent or legal development in the 1870s—such as paramilitary ‘Redemption’ tactics OR a U.S. Supreme Court decision—that weakened Reconstruction governments in the South.",
+        "rubric": "1 pt: Explains either: (1) Violent/political Redemption tactics: organized white supremacist groups—first the Ku Klux Klan (late 1860s–1871) and later openly operating Democratic paramilitaries like the Louisiana White League (1873 Colfax Massacre) and Mississippi/South Carolina Red Shirts (1875 ‘Mississippi Plan’)—assassinated Black and white Republican leaders and intimidated voters at gunpoint to seize state legislatures; OR (2) 1870s Supreme Court retrenchment: the Slaughterhouse Cases (1873) gutted the Fourteenth Amendment’s Privileges or Immunities Clause, while United States v. Cruikshank (1876) and United States v. Reese (1876) crippled federal Enforcement Act prosecutions by ruling that the 14th Amendment barred only state action, not private mob terror. Do NOT cite 1890s developments like Plessy v. Ferguson (1896).",
+        "modelResponse": "In the mid-1870s, openly organized Democratic paramilitary groups such as the White League in Louisiana and the Red Shirts under the 1875 ‘Mississippi Plan’ used targeted assassinations, economic coercion, and armed intimidation at polling places to suppress Black Republican turnout. Simultaneously, in United States v. Cruikshank (1876)—arising out of the 1873 Colfax Massacre—the Supreme Court crippled federal enforcement by ruling that the Fourteenth Amendment restrained only state governments, leaving private white supremacist mobs largely immune from federal prosecution."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific economic or political development in the North during the 1870s that eroded Northern commitment to Reconstruction prior to or during the Compromise of 1877.",
+        "rubric": "1 pt: Explains a specific Northern factor in the 1870s, such as: (1) the Panic of 1873 triggering a severe six-year industrial depression, bank failures, and Northern labor unrest, shifting Northern voters’ priorities from Southern Black rights to ‘hard money’ and economic recovery (contributing to the 1874 Democratic House landslide); (2) Grant administration corruption scandals (Crédit Mobilier, Whiskey Ring) fueling the 1872 Liberal Republican revolt against ‘Grantism’ and Southern ‘bayonet rule’; or (3) the deadlocked 1876 Tilden–Hayes presidential election, in which Republicans accepted the Compromise of 1877—withdrawing federal troop protection from the last Republican statehouses in South Carolina and Louisiana—to secure Hayes’s inauguration. Do NOT accept vague claims that ‘the North got tired’ without citing a specific panic, scandal/faction, midterm shift, or the 1876–1877 election bargain.",
+        "modelResponse": "When the Panic of 1873 plunged the nation into a severe six-year depression marked by railroad bankruptcies and mass Northern unemployment, Northern voters shifted their focus from protecting Southern freedpeople to currency policy and economic recovery—handing Democrats a landslide majority in the House of Representatives in 1874. Weakened further by Grant-era corruption scandals like the Whiskey Ring, Republicans ultimately resolved the disputed 1876 election via the Compromise of 1877, withdrawing federal troops from the last Republican statehouses in South Carolina and Louisiana in exchange for Rutherford B. Hayes’s presidency."
+      }
+    ]
+  },
+  {
+    "id": "saq_u6_1",
+    "module": "U6",
+    "moduleTitle": "Unit 6 (6.2–6.3): Westward Conquest & the Dawes Act",
+    "title": "Conquest, Assimilation, and Indigenous Resistance in the West (1865–1900)",
+    "type": "Primary Source",
+    "stimulus": {
+      "title": "Annual Federal Report on Indigenous Policy, October 1889",
+      "content": "“The reservation system belongs to a vanished past; tribal relations must be broken up, socialism destroyed, and the family and the autonomy of the individual implanted. The Indian must be imbued with the exalting egotism of American civilization, so that he will say ‘I’ instead of ‘We,’ and ‘This is mine’ instead of ‘This is ours.’ ... By placing each head of a household upon his own surveyed farmstead and educating Indian children in industrial boarding schools removed from the retarding influences of camp life, the Nation fulfills its solemn duty to absorb this small remnant of peoples into the common body of self-supporting American citizens.”",
+      "attribution": "— Official report from the Office of Indian Affairs, Department of the Interior, October 1889"
+    },
+    "promptIntro": "Using the excerpt, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE specific federal law or institution enacted between 1879 and 1900 that implemented the perspective expressed in the excerpt.",
+        "rubric": "1 pt: Accurately identifies and describes a specific federal assimilationist law or institution from 1879–1900, such as the Dawes Severalty (General Allotment) Act of 1887 (breaking up communal reservations into 160-acre individual family allotments held in a 25-year trust while selling 'surplus' land to white settlers), the Curtis Act of 1898 (extending allotment to Indian Territory), OR federal off-reservation boarding schools such as Richard Henry Pratt's Carlisle Indian Industrial School (founded 1879 in Pennsylvania to strip Native languages/dress and teach English/vocational trades). Do NOT accept vague answers like 'the government forced them to assimilate' without naming a specific law or institution.",
+        "modelResponse": "Congress directly implemented the excerpt's philosophy through the Dawes Severalty Act of 1887, which authorized the president to dissolve communal tribal reservations into individual 160-acre homestead allotments for Native family heads while selling tens of millions of unallotted 'surplus' acres to white settlers and railroads. Simultaneously, off-reservation federal boarding schools like Richard Henry Pratt's Carlisle Indian Industrial School removed Native children from their families, banned Indigenous languages and spiritual practices, and enforced English-only vocational training."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific economic or technological development between 1862 and 1890—not directly mentioned in the excerpt—that undermined the autonomy of Plains Indigenous nations.",
+        "rubric": "1 pt: Explains a specific economic/technological development between 1862 and 1890 and how it eroded Plains Native sovereignty, such as: transcontinental and trunk railroads subsidized by the Pacific Railway Acts bisecting hunting grounds and rushing U.S. troops/settlers west; the commercial near-extermination of the Plains bison (buffalo) herds driven by hide hunters, repeater rifles, and railroad access; western gold/silver rushes (such as the 1874–1876 Black Hills gold rush violating the 1868 Fort Laramie Treaty); OR Homestead settlement and barbed-wire fencing closing open ranges. Do NOT accept generic claims that 'settlers moved west' without a specific economic/technological driver.",
+        "modelResponse": "The expansion of federally subsidized transcontinental railroads and commercial hide hunting destroyed the material foundation of Plains Indigenous sovereignty by nearly exterminating the North American bison herds between 1870 and 1883. Because nomadic nations like the Lakota, Cheyenne, and Comanche relied on the buffalo for food, tipi hides, tools, and spiritual life, the slaughter of over ten million bison—encouraged by U.S. Army commanders—starved Plains bands into accepting reservation confinement."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific way Native American peoples resisted or adapted to federal conquest and assimilation policies between 1876 and 1890.",
+        "rubric": "1 pt: Explains a specific example of Indigenous military resistance, spiritual revitalization, or cultural persistence between 1876 and 1890, such as: Lakota and Northern Cheyenne armed victory under Sitting Bull and Crazy Horse at the Battle of the Little Bighorn (1876); Chief Joseph and the Nez Perce's 1877 strategic retreat toward Canada; Geronimo's Chiricahua Apache guerrilla resistance until 1886; OR the pan-Indian Ghost Dance spiritual revitalization movement preached by Paiute prophet Wovoka in 1889–1890 (promising ancestral renewal and restoration of bison herds prior to the Wounded Knee Massacre). Do NOT accept vague answers like 'they fought back' without a specific conflict, leader, or movement.",
+        "modelResponse": "Amid reservation starvation, treaty land reductions, and forced cultural suppression in 1889–1890, Indigenous communities across the West embraced the Ghost Dance spiritual revitalization movement taught by the Paiute prophet Wovoka. Blending traditional Indigenous ceremony with millenarian elements, Lakota Ghost Dancers sought communal spiritual renewal, the return of departed ancestors, and the restoration of vanished buffalo herds until panicked U.S. Seventh Cavalry troops suppressed the movement in the Wounded Knee Massacre of December 1890."
+      }
+    ]
+  },
+  {
+    "id": "saq_u6_2",
+    "module": "U6",
+    "moduleTitle": "Unit 6 (6.5 & 6.8): Industrial Capitalism & Historiography",
+    "title": "Competing Interpretations of Gilded Age Corporate Consolidation (1865–1898)",
+    "type": "Secondary Source",
+    "stimulus": {
+      "title": "Two Historical Interpretations of Late-Nineteenth-Century Big Business",
+      "content": "Historian 1:\n\"The titans of post-Civil War industry constructed their empires not by perfecting competition, but by systematically strangling it. Relying on collusive railroad rebates, predatory local price-slashing, tariff favors extracted from captive legislatures, and the ruthless suppression of organized labor, corporate trusts transferred vast wealth upward to a plutocratic elite while subverting republican self-government.\"\n\nHistorian 2:\n\"Late-nineteenth-century industrial consolidation propelled the United States past Britain and Germany to become the world's premier manufacturing power. By marshaling unprecedented capital for continuous-process technologies, coordinating raw materials with continental distribution, and achieving massive economies of scale, integrated corporations slashed the real cost of steel, kerosene, and transported foodstuffs while endowing major civic and educational institutions.\"",
+      "attribution": "— Synthesized from twentieth-century historiographical debates over Gilded Age capitalism"
+    },
+    "promptIntro": "Using the excerpts, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE major difference between Historian 1's and Historian 2's interpretations of late-nineteenth-century American industrialists.",
+        "rubric": "1 pt: Accurately contrasts both historians without merely quoting verbatim: Historian 1 ('Robber Barons' perspective) portrays Gilded Age industrialists as predatory monopolists who accumulated extreme inequality through anti-competitive collusion, political corruption, and labor exploitation, whereas Historian 2 ('Captains of Industry' / managerial-efficiency perspective) portrays them as organizational and technological innovators whose economies of scale boosted national industrial output, lowered consumer prices, and funded civic philanthropy.",
+        "modelResponse": "Historian 1 advances the 'Robber Baron' interpretation, arguing that Gilded Age industrialists amassed fortunes through anti-competitive predation, political corruption, and labor exploitation that widened inequality and corroded democracy. By contrast, Historian 2 advances a 'Captains of Industry' and efficiency interpretation, arguing that large integrated corporations harnessed technological innovation and economies of scale to make America the world's leading industrial power, lower consumer prices, and fund public institutions."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain how ONE specific historical example between 1865 and 1898—not explicitly named in the excerpts—could be used to support Historian 1's interpretation.",
+        "rubric": "1 pt: Names and explains a specific 1865–1898 corporate structure, scandal, strike, or law supporting Historian 1, such as: John D. Rockefeller's horizontal integration in the Standard Oil Trust (controlling ~90% of U.S. refining via the South Improvement Company / secret rebates & drawbacks); Crédit Mobilier or Jay Gould's Erie Railroad stock-watering; the 1892 Homestead lockout (Carnegie/Frick/Pinkertons) or 1894 Pullman Strike; the McKinley Tariff of 1890; or U.S. v. E. C. Knight Co. (1895) shielding the American Sugar Refining trust. Simply repeating 'railroad rebates' or 'tariffs' without naming a specific trust, figure, strike, or statute earns 0 pts.",
+        "modelResponse": "John D. Rockefeller's horizontal consolidation of the oil industry through the Standard Oil Trust (1882) strongly supports Historian 1's argument. By secretly extracting railroad freight rebates and 'drawbacks' on rivals' shipments—and temporarily slashing kerosene prices below cost in targeted cities until independent refiners went bankrupt or sold out—Standard Oil seized roughly 90 percent of U.S. oil-refining capacity and eliminated market competition."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain how ONE specific historical example between 1865 and 1898—not explicitly named in the excerpts—could be used to support Historian 2's interpretation.",
+        "rubric": "1 pt: Names and explains a specific 1865–1898 business innovation, technology, or philanthropic program supporting Historian 2, such as: Andrew Carnegie's vertical integration of Mesabi iron mines, Great Lakes steamers, coke ovens, and Bessemer/open-hearth steel mills (slashing rail prices from ~$100 to under $20/ton); Gustavus Swift's refrigerated railcars transforming urban meat supplies; railroad standardization of track gauges and 1883 time zones; Edison's Menlo Park R&D lab and electric grid; Sears/Montgomery Ward mail-order catalogs; OR Carnegie's 'Gospel of Wealth' (1889) funding thousands of free public libraries and universities. Generic references to 'steel' or 'philanthropy' without naming Carnegie, Bessemer/vertical integration, Swift, Edison, etc. earn 0 pts.",
+        "modelResponse": "Andrew Carnegie's vertical integration of steel manufacturing alongside his 'Gospel of Wealth' philanthropy directly supports Historian 2's interpretation. By integrating Mesabi Range iron-ore mines, Great Lakes shipping, Connellsville coke ovens, and Bessemer and open-hearth Pittsburgh steel mills under strict cost accounting, Carnegie Steel slashed the price of steel rails by nearly 80 percent to fuel national railroad, bridge, and skyscraper construction, while Carnegie later donated hundreds of millions of dollars to build over 2,500 free public libraries and universities."
+      }
+    ]
+  },
+  {
+    "id": "saq_u6_3",
+    "module": "U6",
+    "moduleTitle": "Unit 6 (6.6): Labor in the Gilded Age",
+    "title": "Union Strategies, Industrial Strikes, and Federal Power (1877–1898)",
+    "type": "No Stimulus",
+    "stimulus": null,
+    "promptIntro": "Answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly explain ONE major difference in membership structure OR long-term economic goals between the Knights of Labor and the American Federation of Labor (AFL) during the late nineteenth century.",
+        "rubric": "1 pt: Accurately contrasts BOTH unions on either membership OR goals: (1) Membership: the Knights of Labor (Terence V. Powderly) organized all 'producers'—skilled and unskilled workers, women, and African Americans—into inclusive 'mixed assemblies,' whereas the AFL (Samuel Gompers, 1886) federated autonomous unions strictly of *skilled male craft workers* (largely excluding unskilled hands, women, and Black workers); OR (2) Goals: the Knights sought sweeping social reform and worker-owned producer/consumer cooperatives to replace the wage system, whereas the AFL accepted corporate capitalism and pursued pragmatic 'bread-and-butter' ('pure and simple') bargaining over wages, eight-hour days, and closed shops.",
+        "modelResponse": "Under Terence V. Powderly, the Knights of Labor organized an inclusive 'producer' coalition uniting skilled craftsmen and unskilled factory laborers—including women and African Americans—into mixed assemblies while aiming to replace competitive wage labor with worker-owned cooperatives. By contrast, Samuel Gompers's American Federation of Labor (founded 1886) restricted membership to autonomous craft unions of skilled male tradesmen and accepted capitalism, focusing strictly on 'bread-and-butter' collective bargaining for higher wages, shorter hours, and closed-shop rules."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain how ONE specific strike or labor conflict between 1877 and 1894 demonstrated the role of state or federal government authority in Gilded Age industrial disputes.",
+        "rubric": "1 pt: Names a specific 1877–1894 labor conflict and explains how state or federal government intervened on the side of capital/order, such as: the Great Railroad Strike of 1877 (President Rutherford B. Hayes deploying federal troops across multiple states to break rail blockades); the Haymarket Square Affair of 1886 (Chicago police/courts executing anarchist leaders on conspiracy charges); the Homestead Strike of 1892 (PA Governor Pattison dispatching 8,500 state militia troops to protect Frick's non-union reopened steel plant); OR the Pullman Strike of 1894 (President Grover Cleveland sending federal troops to protect U.S. mail cars and Attorney General Olney obtaining a Sherman Antitrust Act blanket injunction upheld in In re Debs, 1895). Vague claims that 'the government sent troops in strikes' without naming a specific strike earn 0 pts.",
+        "modelResponse": "During the 1894 Pullman Strike, when Eugene V. Debs's American Railway Union launched a nationwide boycott of trains carrying Pullman sleeping cars, the federal government intervened decisively on the side of railroad management. Over the objection of Illinois Governor John Peter Altgeld, President Grover Cleveland dispatched U.S. Army troops to Chicago on the pretext of delivering the federal mail, while Attorney General Richard Olney secured a sweeping federal court injunction under the Sherman Antitrust Act—later upheld in In re Debs (1895)—that jailed Debs and crushed the strike."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific economic, technological, or demographic factor—other than government intervention—that weakened organized labor's bargaining power between 1865 and 1898.",
+        "rubric": "1 pt: Explains a specific non-governmental structural obstacle facing Gilded Age unions, such as: mechanization and assembly/continuous-process deskilling making skilled artisans replaceable; a vast labor surplus fueled by rural migrants and millions of 'New Immigrants' speaking diverse languages (enabling employers to pit ethnic/racial groups against one another or hire strikebreakers/'scabs'); or aggressive corporate anti-union tactics including yellow-dog contracts, industry-wide blacklists, private Pinkerton detectives, lockout stockades, and coercive company towns (like Pullman, IL).",
+        "modelResponse": "Rapid mechanization—such as open-hearth furnaces in steelmaking and specialized machinery in shoe and textile factories—deskilled industrial tasks that had previously required years of craft apprenticeship, allowing corporations to replace striking union artisans rapidly with unskilled workers. Employers compounded this vulnerability by exploiting ethnic and racial divisions among newly arrived Southern and Eastern European immigrants and rural migrants to recruit strikebreakers, while enforcing 'yellow-dog' contracts and circulating industry-wide blacklists against union organizers."
+      }
+    ]
+  },
+  {
+    "id": "saq_u6_4",
+    "module": "U6",
+    "moduleTitle": "Unit 6 (6.4): The 'New South,' Jim Crow & Black Leadership",
+    "title": "Economic Continuity, Disfranchisement, and African American Strategies in the 'New South' (1877–1903)",
+    "type": "No Stimulus",
+    "stimulus": null,
+    "promptIntro": "Answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly explain ONE specific continuity in Southern agriculture or labor systems between 1865 and 1898 that limited the economic transformation promised by 'New South' boosters such as Henry W. Grady.",
+        "rubric": "1 pt: Explains how a specific post-emancipation Southern agricultural or coerced-labor structure persisted through 1898 and kept the region impoverished, such as: sharecropping and tenant farming paired with the high-interest merchant crop-lien system (locking Black and poor white farmers into perpetual cotton monoculture and debt peonage amid falling global cotton prices); the convict-lease system supplying cheap coerced Black labor to mines, lumber camps, and railroads; OR low-wage, racially segregated Piedmont mill towns controlled by Northern capital/railroad rate discrimination.",
+        "modelResponse": "Despite Henry W. Grady's calls for industrial diversification, the rural South remained locked in staple-cotton agriculture through the intertwined systems of sharecropping and crop-lien credit. Cash-poor Black and white families rented small plots in exchange for half their harvest while pledging future cotton crops at exorbitant interest rates to local furnishing merchants for seed and tools, trapping millions in inescapable debt peonage as global cotton prices plunged throughout the late nineteenth century."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific state constitutional device OR U.S. Supreme Court ruling between 1883 and 1898 that entrenched racial segregation or Black disfranchisement in the South.",
+        "rubric": "1 pt: Identifies and explains a specific 1883–1898 legal mechanism or Court ruling, such as: the Civil Rights Cases (1883) striking down the Civil Rights Act of 1875 by permitting 'private' discrimination in public accommodations; Plessy v. Ferguson (1896) upholding state segregation laws under the 'separate but equal' doctrine; OR 'Mississippi Plan' (1890+) state constitutional devices—poll taxes, subjective literacy/'understanding' clauses, and grandfather clauses (1898 in LA)—upheld by the Supreme Court in Williams v. Mississippi (1898) to evade the Fifteenth Amendment.",
+        "modelResponse": "Beginning with Mississippi's 1890 constitutional convention, Southern states circumvented the Fifteenth Amendment's ban on explicitly race-based voting denials by enacting cumulative poll taxes alongside subjective literacy and constitutional 'understanding' tests administered by white registrars—often paired with 'grandfather clauses' exempting poor illiterate whites. In Williams v. Mississippi (1898) and Plessy v. Ferguson (1896), the U.S. Supreme Court validated both Black voter disfranchisement and 'separate but equal' statutory segregation."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific strategic difference between Booker T. Washington and EITHER W. E. B. Du Bois OR Ida B. Wells in responding to the rise of Jim Crow.",
+        "rubric": "1 pt: Contrasts BOTH figures' concrete strategies: Booker T. Washington (1895 Atlanta Compromise / Tuskegee Institute) counseled Southern Black accommodation to temporary social segregation and political exclusion while prioritizing vocational/industrial education, property ownership, and white philanthropic goodwill; BY CONTRAST, W. E. B. Du Bois (The Souls of Black Folk 1903, 'Talented Tenth,' Niagara Movement/NAACP) demanded immediate voting rights, civil equality, court challenges, and higher liberal-arts education—OR Ida B. Wells (Southern Horrors 1892, Memphis Free Speech) waged uncompromising investigative journalism, economic boycotts, and international anti-lynching campaigns exposing white-supremacist mob terror.",
+        "modelResponse": "In his 1895 Atlanta Compromise address and at Alabama's Tuskegee Institute, Booker T. Washington urged Southern African Americans to temporarily defer agitation for social integration and immediate political power in order to build economic self-sufficiency through vocational, agricultural, and industrial training. By contrast, W. E. B. Du Bois argued in The Souls of Black Folk (1903) that Black property and labor could never be protected without the ballot, demanding unceasing protest for full voting rights, civil equality, and university education for a leadership 'Talented Tenth.'"
+      }
+    ]
+  },
+  {
+    "id": "saq_u6_5",
+    "module": "U6",
+    "moduleTitle": "Unit 6 (6.9): Agrarian Revolt, the Populist Party & 1896",
+    "title": "Agrarian Discontent, the Omaha Platform, and the Election of 1896",
+    "type": "Primary Source",
+    "stimulus": {
+      "title": "Address at a National Party Nominating Convention, July 1896",
+      "content": "“You come to us and tell us that the great cities are in favor of the gold standard; we reply that the great cities rest upon our broad and fertile prairies. Burn down your cities and leave our farms, and your cities will spring up again as if by magic; but destroy our farms and the grass will grow in the streets of every city in the country... Having behind us the producing masses of this nation and the world, supported by the commercial interests, the laboring interests, and the toilers everywhere, we will answer their demand for a gold standard by saying to them: You shall not press down upon the brow of labor this crown of thorns, you shall not crucify mankind upon a cross of gold.”",
+      "attribution": "— Speech delivered by a Nebraska delegate at a national party convention in Chicago, July 9, 1896"
+    },
+    "promptIntro": "Using the excerpt, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE specific economic grievance of late-nineteenth-century Western and Southern farmers that fueled the monetary demand expressed in the excerpt.",
+        "rubric": "1 pt: Explains how post-Civil War *deflation* under the gold standard (combined with falling global wheat/cotton prices from overproduction, tight Eastern bank credit, and Cleveland's 1893 repeal of the Sherman Silver Purchase Act) forced indebted farmers to repay fixed mortgages and equipment loans in scarcer, more expensive dollars—leading them to demand 'free and unlimited coinage of silver at 16 to 1' to expand the money supply, inflate crop prices, and ease real debt burdens. Simply saying 'farmers were poor' without linking deflation/falling crop prices/debt to silver vs. gold earns 0 pts.",
+        "modelResponse": "Throughout the late nineteenth century, global agricultural overproduction drove cotton and wheat prices sharply downward at the same time that federal adherence to a tight gold-backed money supply caused chronic deflation. Because indebted Western and Southern farmers had to harvest twice as many crops to repay fixed mortgages in increasingly scarce, high-value dollars, they rallied behind William Jennings Bryan's call for the unlimited coinage of silver at a 16-to-1 ratio to expand the currency, raise farm prices, and relieve rural debt."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific non-monetary reform demanded by the People's (Populist) Party in its 1892 Omaha Platform to curb corporate or political power.",
+        "rubric": "1 pt: Identifies and explains a concrete non-monetary plank from the 1892 Omaha Platform, such as: federal ownership and operation of the railroads, telegraphs, and telephones (to stop discriminatory short-haul freight rates and monopoly gouging); a graduated federal income tax (shifting tax burdens from regressive tariffs onto wealthy fortunes); Charles Macune's Subtreasury crop-warehouse and low-interest loan system; postal savings banks; OR direct democratic reforms such as the direct popular election of U.S. Senators, secret ballot, initiative, and referendum.",
+        "modelResponse": "Beyond free silver, the Populists' 1892 Omaha Platform demanded federal government ownership and operation of the nation's railroads, telegraph lines, and telephone networks. Because private rail monopolies routinely charged isolated farmers exorbitant short-haul freight and grain-elevator storage rates while granting secret rebates to giant trusts, Populists argued that essential transportation and communications arteries must be run as public utilities in the interest of the people."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific political or demographic reason why the candidate who delivered the 1896 speech in the excerpt was defeated in the general election.",
+        "rubric": "1 pt: Explains a specific electoral, economic, or organizational cause of William Jennings Bryan's defeat by Republican William McKinley in November 1896, such as: Northeastern and Midwestern *urban industrial wage workers* rejecting free silver because inflation would drive up food/grocery prices and erode the purchasing power of factory paychecks; Catholic/liturgical urban immigrants feeling alienated by Bryan's rural evangelical moralism; Mark Hanna's massive corporate fundraising and McKinley's 'Front Porch' / 'Full Dinner Pail' tariff-and-gold campaign; OR the Democratic-Populist 'fusion' split and Gold Bug Democratic defections.",
+        "modelResponse": "Although William Jennings Bryan swept the agrarian South and the silver-mining and Great Plains West in 1896, he lost every industrial state in the Northeast and Midwest because urban factory workers and immigrant wage earners rejected free silver. Unlike indebted farmers who sold crops, city workers bought groceries on fixed wages and feared that silver-induced inflation would raise food prices and trigger factory layoffs, leading them to embrace Republican William McKinley's gold standard and 'Full Dinner Pail' tariff platform."
+      }
+    ]
+  },
+  {
+    "id": "saq_u7_1",
+    "module": "U7",
+    "moduleTitle": "Unit 7 (7.2): 1898 Imperialism & Anti-Imperialist Debates",
+    "title": "Overseas Annexation and the Debate Over Empire (1898–1904)",
+    "type": "Primary Source",
+    "stimulus": {
+      "title": "Competing Visions of American Overseas Expansion, 1898–1899",
+      "content": "Excerpt 1 (September 1898):\n\"Distance and oceans are no arguments. The fact that all the territory our fathers bought and seized is contiguous, is no argument. . . . Today, we are raising more than we can consume. Today, we are making more than we can use. Today, our industrial society is congested; there are more workers than there is work; there is more capital than there is investment. . . . Therefore, we must find new markets for our produce, new occupation for our capital, new work for our labor. And so, while we did not need the territory taken during the past century at the time it was acquired, we do need what we have taken in 1898, and we need it now.\"\n\nExcerpt 2 (January 1899):\n\"According to the solemn proclamation of our government, the war had been undertaken solely for the liberation of Cuba, as a war of humanity and not of conquest. . . . If we take those new regions, we shall be well entangled in that contest for territorial aggrandizement, which distracts other nations and drives them far away from their original republican ideals into the maintenance of huge standing armies, crushing navies, and colonial despotism over millions of subjects denied the rights of citizens.\"",
+      "attribution": "— Campaign address by a Midwestern politician (1898) and public lecture by a former Cabinet secretary (1899)"
+    },
+    "promptIntro": "Using the excerpts, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE major difference between Excerpt 1 and Excerpt 2 regarding the consequences of acquiring overseas territories in 1898.",
+        "rubric": "1 pt: Accurately contrasts Excerpt 1's argument (Albert Beveridge) that overseas expansion is an economic necessity providing vital export markets, investment outlets, and jobs for a congested industrial economy with Excerpt 2's argument (Carl Schurz / Anti-Imperialists) that annexing non-contiguous colonies betrays America's humanitarian/republican principles and entangles the nation in European-style militarism, standing armies, and rule over disenfranchised subjects. Do NOT accept vague claims that 'Excerpt 1 liked imperialism and Excerpt 2 did not' without citing their specific rationales.",
+        "modelResponse": "Excerpt 1 argues that acquiring overseas territories in 1898 is essential to relieve domestic industrial overproduction by securing new foreign markets, investment opportunities, and employment for American labor. By contrast, Excerpt 2 warns that overseas annexation betrays the republic's founding ideals of consent of the governed, dragging the United States into European-style imperial rivalries, costly militarism, and colonial despotism over unrepresented subjects."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific strategic, ideological, or economic development between 1890 and 1898 that contributed to the viewpoint expressed in Excerpt 1.",
+        "rubric": "1 pt: Explains a specific historical catalyst such as: the Panic of 1893 heightening fears of industrial glut and labor unrest; the Census Bureau's 1890 announcement of the 'closing of the frontier' (Frederick Jackson Turner's Frontier Thesis, 1893) prompting searches for overseas frontiers; Alfred Thayer Mahan's The Influence of Sea Power upon History (1890) urging a steel navy, coaling stations, and an isthmian canal; or Social Darwinist / 'White Man's Burden' racial/missionary ideologies and yellow journalism leading into 1898. Do NOT accept generic statements like 'America became stronger' without a specific 1890–1898 factor.",
+        "modelResponse": "The severe Panic of 1893—accompanied by mass unemployment, farm foreclosures, and violent labor clashes like the Pullman Strike—convinced business and political leaders that domestic markets could no longer absorb soaring factory and farm output. At the same time, Captain Alfred Thayer Mahan's The Influence of Sea Power upon History (1890) persuaded expansionists that national prosperity required a modern steel battle fleet, Caribbean and Pacific coaling stations, and commercial access to East Asia."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific military, legal, or constitutional outcome of United States governance in the territories acquired in 1898 between 1899 and 1904.",
+        "rubric": "1 pt: Explains a specific historical outcome between 1899 and 1904, such as: (1) the outbreak of the brutal Philippine–American War (1899–1902), in which U.S. forces suppressed Emilio Aguinaldo's Filipino independence movement; (2) the Supreme Court's Insular Cases (1901–1904), ruling that full constitutional rights did not automatically extend to 'unincorporated' territories; (3) the Platt Amendment (1901), turning nominally independent Cuba into a U.S. protectorate (Guantánamo Bay + intervention rights); or (4) the Foraker Act (1900), establishing limited colonial civilian rule in Puerto Rico. Do NOT accept vague claims that 'America kept the islands' without naming a specific conflict, statute, amendment, or Court ruling.",
+        "modelResponse": "After the Senate ratified the Treaty of Paris annexing the Philippines, Filipino nationalists led by Emilio Aguinaldo—who had expected independence after fighting Spain—waged the bloody Philippine–American War (1899–1902) against American occupation troops. Meanwhile, in the Insular Cases (1901–1904), the U.S. Supreme Court resolved the legal status of inhabitants in newly acquired overseas possessions by ruling that full constitutional protections did not automatically apply in unincorporated territories."
+      }
+    ]
+  },
+  {
+    "id": "saq_u7_2",
+    "module": "U7",
+    "moduleTitle": "Unit 7 (7.3): Historiography of the Progressive Movement",
+    "title": "Historians Debate the Goals and Impact of Progressivism (1900–1920)",
+    "type": "Secondary Source",
+    "stimulus": {
+      "title": "Historical Interpretations of Progressive Era Reform",
+      "content": "Excerpt 1:\n\"At its core, Progressivism was a broad, democratic revolt of citizens, investigative journalists, settlement-house women, and urban laborers against the unchecked plutocracy of the Gilded Age. By pioneering municipal reforms, direct primaries, workplace safety laws, and federal oversight of predatory trusts, Progressives genuinely curbed corporate arrogance and made industrial democracy more responsive to the public welfare.\"\n\nExcerpt 2:\n\"Far from representing a triumph of grassroots democracy over big business, Progressive Era regulation largely served to rationalize and stabilize corporate capitalism—often at the invitation of major corporations seeking predictable federal rules to eliminate cutthroat local competition. Simultaneously, middle-class Progressives' obsession with bureaucratic 'efficiency,' scientific expertise, and social order led many reformers to restrict the electorate through Southern disenfranchisement, city-manager governance, and coercive Americanization.\"",
+      "attribution": "— Adapted from two twentieth-century historical studies of the Progressive Era"
+    },
+    "promptIntro": "Using the excerpts, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE major difference between Excerpt 1's and Excerpt 2's historical interpretation of the Progressive movement.",
+        "rubric": "1 pt: Accurately identifies that Excerpt 1 interprets Progressivism as a genuine grassroots/democratic reform movement that restrained corporate power and expanded popular responsiveness, whereas Excerpt 2 (Gabriel Kolko / organizational & social-control synthesis) interprets Progressivism as an elite/corporate-friendly drive for bureaucratic efficiency, market stabilization, and social control that often narrowed popular participation. Do NOT merely quote the passages or state 'one is positive and one is negative' without contrasting democratic anti-corporate reform with corporate stabilization / technocratic social control.",
+        "modelResponse": "Excerpt 1 portrays Progressivism as a bottom-up democratic movement that successfully checked Gilded Age corporate power and expanded government protection of ordinary citizens. Conversely, Excerpt 2 interprets Progressivism as a conservative, top-down quest for order and technocratic efficiency—arguing that federal regulation actually stabilized big business while Progressive governance reforms frequently curtailed mass political participation."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain how ONE specific reform, organization, or constitutional change between 1900 and 1920 could be used to support Excerpt 1's interpretation.",
+        "rubric": "1 pt: Explains a specific historical piece of evidence from 1900–1920 supporting Excerpt 1, such as: the 17th Amendment (direct election of Senators) or 19th Amendment (women's suffrage); state-level democratic reforms (initiative, referendum, recall, direct primary under Robert La Follette's 'Wisconsin Idea'); Jane Addams's Hull House and Florence Kelley's National Consumers League winning protective child/women's labor laws (Muller v. Oregon, 1908); or antitrust/consumer laws like the Clayton Antitrust Act (1914) and Pure Food and Drug Act (1906). Do NOT accept unnamed 'laws against monopolies' or pre-1900/post-1920 measures.",
+        "modelResponse": "Excerpt 1 is strongly supported by the ratification of the Seventeenth Amendment (1913) and Nineteenth Amendment (1920), alongside state-level adoption of the initiative, referendum, recall, and direct primary championed by Wisconsin Governor Robert La Follette. Together, these political reforms stripped corrupt party bosses and corporate lobbyists of their monopoly over Senate appointments and expanded the democratic electorate to millions of American women."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain how ONE specific policy, practice, or limitation of the Progressive Era between 1900 and 1920 could be used to support Excerpt 2's interpretation.",
+        "rubric": "1 pt: Explains a specific historical development from 1900–1920 supporting Excerpt 2, such as: Southern 'progressives' enacting poll taxes, literacy tests, and white primaries as 'good-government' reforms to disenfranchise Black and poor white voters—or Woodrow Wilson segregating federal agencies; municipal city-manager and at-large commission charters designed by business elites to dilute immigrant ward voting power; large meatpackers/railroads welcoming uniform federal rules (Meat Inspection Act 1906 / Federal Reserve Act 1913) to squeeze smaller competitors and stabilize banking; or coercive eugenics/Americanization programs. Do NOT accept vague statements like 'Progressives were racist' without tying it to a specific policy or governance mechanism.",
+        "modelResponse": "Excerpt 2 is supported by how white Southern Progressives framed poll taxes, literacy tests, and all-white primaries as 'clean-government' reforms to purge allegedly corrupt Black and poor white voters from the electorate, while Progressive President Woodrow Wilson segregated federal civil-service workplaces. Similarly, in Northern and Southwestern cities, business-backed municipal reformers replaced neighborhood ward councils with unelected city managers and at-large commissions that diluted the voting strength of working-class immigrants."
+      }
+    ]
+  },
+  {
+    "id": "saq_u7_3",
+    "module": "U7",
+    "moduleTitle": "Unit 7 (7.4): WWI Mobilization, Civil Liberties & Versailles",
+    "title": "World War I at Home and the Defeat of Versailles (1917–1920)",
+    "type": "No Stimulus",
+    "stimulus": null,
+    "promptIntro": "Answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly explain ONE specific way United States mobilization for World War I transformed domestic economic organization OR internal demographic patterns between 1917 and 1919.",
+        "rubric": "1 pt: Explains either: (1) Economic organization: creation of unprecedented federal-corporate wartime agencies such as Bernard Baruch's War Industries Board (allocating raw materials/standardizing output), the National War Labor Board (mediating disputes/8-hour day), or Herbert Hoover's Food Administration; OR (2) Demographic/social patterns: the First Great Migration of hundreds of thousands of Southern African Americans to Northern industrial cities (Chicago, Detroit, New York) to fill defense factory jobs after European immigration dropped and millions of men were drafted—or women's wartime entry into defense/railroad jobs accelerating passage of the 19th Amendment. Do NOT accept WWII agencies (WPB, OPA, Rosie the Riveter).",
+        "modelResponse": "World War I mobilization accelerated the First Great Migration, as wartime military conscription and the cutoff of European immigration created acute labor shortages in Northern steel mills, meatpacking plants, and railyards. Seeking industrial wages and escape from Southern Jim Crow sharecropping and racial violence, hundreds of thousands of African Americans relocated to cities like Chicago, Detroit, and New York between 1917 and 1919, permanently reshaping urban demographics."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific federal action or postwar development between 1917 and 1920 that curtailed civil liberties in the United States.",
+        "rubric": "1 pt: Explains a specific wartime or immediate postwar restriction, such as: Congress passing the Espionage Act (1917) and Sedition Act (1918) to prosecute antiwar/anti-draft critics like Eugene V. Debs and IWW leaders; the Supreme Court upholding speech limits under the 'clear and present danger' doctrine in Schenck v. United States (1919); coercive '100 percent Americanism' and anti-German vigilantism spurred by the Committee on Public Information (Creel Committee); or the First Red Scare's warrantless Palmer Raids (1919–1920) deporting suspected immigrant radicals. Do NOT accept WWII Japanese internment or 1950s McCarthyism.",
+        "modelResponse": "During the war, Congress enacted the Espionage Act of 1917 and Sedition Act of 1918, criminalizing anti-draft agitation and \"disloyal\" speech against the government or war effort, which the Supreme Court upheld under the 'clear and present danger' test in Schenck v. United States (1919). Immediately afterward, amid 1919 labor strikes and fear of Bolshevism during the First Red Scare, Attorney General A. Mitchell Palmer launched the warrantless Palmer Raids, arresting thousands of suspected radicals and deporting hundreds of immigrants."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific political or constitutional reason why the United States Senate rejected ratification of the Treaty of Versailles in 1919–1920.",
+        "rubric": "1 pt: Explains a specific factor in the Senate defeat: (1) Republican Reservationists led by Henry Cabot Lodge objected to Article X of the League of Nations Covenant, fearing its collective-security guarantee would obligate U.S. military intervention abroad without congressional declaration of war and erode the Monroe Doctrine; (2) Senate 'Irreconcilables' (William Borah, Hiram Johnson) opposed joining the League on any terms to preserve traditional non-entanglement; OR (3) President Woodrow Wilson's partisan missteps (excluding prominent Senate Republicans from the Paris peace delegation) and uncompromising refusal—even after his stroke—to allow loyal Democrats to vote for the treaty with the Lodge Reservations attached. Do NOT accept vague claims that 'Americans hated peace' without referencing Article X, congressional war powers, Reservationists/Irreconcilables, or Wilson's refusal to compromise.",
+        "modelResponse": "Led by Senate Foreign Relations Committee Chairman Henry Cabot Lodge, Republican Reservationists opposed Article X of the League of Nations Covenant, arguing that its mutual pledge to defend member nations' borders could drag the United States into foreign wars and usurp Congress's constitutional power to declare war. When an uncompromising President Woodrow Wilson ordered loyal Senate Democrats to vote against ratification rather than accept Lodge's constitutional reservations, the treaty fell short of the required two-thirds majority."
+      }
+    ]
+  },
+  {
+    "id": "saq_u7_4",
+    "module": "U7",
+    "moduleTitle": "Unit 7 (7.5–7.6): 1920s Modernism, Fundamentalism & Nativism",
+    "title": "Modernism, Mass Culture, and Traditionalist Backlash in the 1920s",
+    "type": "Primary Source",
+    "stimulus": {
+      "title": "Competing Perspectives on Cultural Change in the 1920s",
+      "content": "Excerpt 1 (1924):\n\"There are more than eleven millions of unnaturalized aliens in America today, drawn largely from lands untouched by Anglo-Saxon self-government or evangelical Protestant conscience. Clustered in congested metropolitan wards, they scoff at our Sabbath, nullify our constitutional Prohibition law in lawless saloons, and dilute the pioneer stock that built this Republic. Only strict numerical barriers and unyielding fidelity to the Bible of our fathers can preserve an undivided Americanism.\"\n\nExcerpt 2 (1927):\n\"The automobile, the motion picture, and the nightly radio broadcast have shattered the provincial walls of the nineteenth-century village. Young men and women in the modern metropolis—and increasingly in the country town as well—no longer defer automatically to clerical taboos; they read popular psychology, dance to Harlem syncopation, purchase on installment credit, and claim the individual's right to self-expression.\"",
+      "attribution": "— Address to a Midwestern civic fraternity (1924) and essay by a New York cultural journalist (1927)"
+    },
+    "promptIntro": "Using the excerpts, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE major contrast between Excerpt 1 and Excerpt 2 regarding social and cultural change in the United States during the 1920s.",
+        "rubric": "1 pt: Accurately contrasts Excerpt 1's nativist/fundamentalist alarm—viewing non-Protestant urban immigrants and defiance of Prohibition/traditional religion as existential threats to 'Anglo-Saxon' Protestant America—with Excerpt 2's celebration (or analytical embrace) of cosmopolitan modernism, mass media/technology, jazz, consumer credit, and individual self-expression breaking down Victorian small-town conformity. Do NOT accept generic statements like 'they disagreed about cities' without capturing nativist/evangelical traditionalism vs. technological/consumer modernism.",
+        "modelResponse": "Excerpt 1 expresses a defensive nativist and Protestant fundamentalist worldview, warning that urban Catholic and Jewish immigrants and widespread defiance of Prohibition threaten traditional 'Anglo-Saxon' morality and national unity. By contrast, Excerpt 2 welcomes the rise of secular, cosmopolitan modernism, emphasizing how new technologies, jazz, consumer credit, and personal autonomy liberated young Americans from nineteenth-century provincial taboos."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific technological innovation, consumer practice, OR artistic movement during the 1920s that contributed to the cultural shifts described in Excerpt 2.",
+        "rubric": "1 pt: Explains a specific 1920s modernizing force, such as: Henry Ford's assembly-line Model T making automobiles affordable (increasing youth autonomy/suburbanization); commercial radio networks (KDKA, NBC, CBS) and Hollywood 'talkies' creating a shared national mass culture; installment buying and modern advertising fueling consumerism; the Harlem Renaissance / Jazz Age (Louis Armstrong, Duke Ellington, Langston Hughes, Zora Neale Hurston); or the 'New Woman'/flapper challenging Victorian gender norms. Do NOT merely list a word ('cars' or 'radio') without explaining how it reshaped 1920s culture.",
+        "modelResponse": "Henry Ford's moving assembly line dramatically lowered the price of automobiles—putting more than twenty million cars on American roads by the late 1920s—which transformed courtship and youth independence by moving leisure beyond parental and small-town supervision. Simultaneously, national commercial radio networks like NBC and the spread of Jazz Age recordings out of the Harlem Renaissance connected listeners nationwide to shared urban entertainment, sports, and consumer advertising."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific legislative, legal, or organizational development during the 1920s that enacted or advanced the viewpoint expressed in Excerpt 1.",
+        "rubric": "1 pt: Explains a specific 1920s nativist or fundamentalist backlash measure, such as: Congress passing the Emergency Quota Act (1921) and National Origins (Johnson–Reed) Act of 1924 (using 2% of the 1890 Census to slash Southern/Eastern European immigration and ban Asians); the mass revival of the Second Ku Klux Klan across the Midwest and South targeting Catholics, Jews, immigrants, Black Americans, and bootleggers; state anti-evolution laws culminating in the 1925 Scopes 'Monkey' Trial in Tennessee; enforcement of Prohibition via the Volstead Act; or the nativist-tinged trial and 1927 execution of Sacco and Vanzetti. Do NOT accept 1882 Chinese Exclusion or post-1930 events.",
+        "modelResponse": "In 1924, nativists in Congress enacted the National Origins (Johnson–Reed) Act, setting annual immigration quotas at 2 percent of each nationality's population in the 1890 Census specifically to choke off Catholic and Jewish immigration from Southern and Eastern Europe while completely barring Asian immigrants. Outside Congress, the revived Second Ku Klux Klan attracted millions of members across both the Midwest and the South by campaigning for '100 percent Americanism,' Prohibition enforcement, and white Protestant supremacy."
+      }
+    ]
+  },
+  {
+    "id": "saq_u7_5",
+    "module": "U7",
+    "moduleTitle": "Unit 7 (7.7): FDR's New Deal & Its Critics",
+    "title": "The New Deal Between Populist Critics and Conservative Opponents (1933–1939)",
+    "type": "Primary Source",
+    "stimulus": {
+      "title": "Opposing Critiques of the New Deal, 1934–1935",
+      "content": "Excerpt 1 (1935):\n\"The Administration talks endlessly of recovery while a handful of dynastic millionaires still control eighty-five percent of the nation's wealth and millions of families lack a roof or a decent homestead. Merely propping up Wall Street banks and paying landlords to plow under cotton will never cure this depression. The federal government must cap excessive fortunes and inheritances so every deserving American family is guaranteed a homestead allowance, a living annual income, and an old-age pension.\"\n\nExcerpt 2 (1934):\n\"Under the guise of temporary emergency, Washington bureaucrats have erected an alphabetical regimentation that strangles private enterprise, piles up ruinous public debt, usurps powers reserved to the sovereign states, and encourages citizens to look to the federal Treasury as a permanent paternal master rather than relying upon constitutional liberty and private initiative.\"",
+      "attribution": "— Radio address by a populist Southern senator (1935) and policy manifesto of a bipartisan business-backed organization (1934)"
+    },
+    "promptIntro": "Using the excerpts, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE fundamental difference between Excerpt 1's criticism and Excerpt 2's criticism of Franklin D. Roosevelt's New Deal.",
+        "rubric": "1 pt: Accurately contrasts Excerpt 1 (Huey Long's 'Share Our Wealth' populist/left critique), which argues the New Deal has not gone far enough because it preserves concentrated corporate wealth rather than directly redistributing fortunes to guarantee family incomes, with Excerpt 2 (American Liberty League / conservative critique), which argues the New Deal has gone much too far by expanding unconstitutional federal bureaucracy, deficit spending, and state dependency at the expense of free enterprise and states' rights. Do NOT accept vague claims that 'both disliked FDR' without explaining how their critiques pointed in opposite ideological directions.",
+        "modelResponse": "Excerpt 1 attacks the New Deal from the populist left, arguing that FDR's policies merely stabilized banks and large landowners without going far enough to cap colossal fortunes and redistribute wealth directly to struggling families. In sharp contrast, Excerpt 2 attacks the New Deal from the conservative right, contending that federal 'alphabet' agencies, deficit spending, and economic regulation unconstitutionally usurped states' rights and undermined private free enterprise."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific Second New Deal statute enacted between 1935 and 1938 that responded to pressures similar to Excerpt 1 and permanently reshaped the role of the federal government.",
+        "rubric": "1 pt: Explains a specific Second New Deal reform (1935–1938) that created a lasting social safety net or labor/tax framework, such as: the Social Security Act of 1935 (establishing federal old-age pensions, unemployment insurance, and aid to dependent children/disabled citizens); the National Labor Relations / Wagner Act of 1935 (guaranteeing collective bargaining through the NLRB and fueling industrial unionism); the Fair Labor Standards Act of 1938 (establishing a federal minimum wage, 40-hour maximum workweek, and ban on interstate child labor); or the Revenue ('Wealth Tax') Act of 1935 alongside the WPA. Note: First New Deal temporary measures (1933 CCC/NIRA/AAA) do NOT earn credit unless tied to a 1935–1938 statute as prompted.",
+        "modelResponse": "Responding directly to grassroots agitation from populist movements like Huey Long's 'Share Our Wealth' clubs and Dr. Francis Townsend's pension crusade, FDR and Congress enacted the Social Security Act of 1935. By creating a permanent federal system of payroll-funded old-age pensions, unemployment insurance, and aid to dependent children, the statute established the enduring foundation of the modern American welfare state."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific judicial, congressional, or racial limitation that constrained the reach of New Deal reforms between 1933 and 1939.",
+        "rubric": "1 pt: Explains a specific constraint on the New Deal, such as: (1) Judicial opposition in 1935–1936, when the conservative Supreme Court invalidated the NIRA (Schechter Poultry) and AAA (U.S. v. Butler); (2) Congressional backlash to FDR's 1937 'court-packing' plan and the 1937–1938 recession, forging a bipartisan Conservative Coalition of Southern Democrats and Republicans that halted major new reforms after 1938; (3) Racial/occupational exclusions engineered by Southern Democrats—omitting agricultural and domestic workers from the Social Security Act and FLSA, FHA redlining, AAA sharecropper evictions, or Senate filibusters of federal anti-lynching bills; or (4) the New Deal's inability to end mass unemployment completely prior to World War II mobilization.",
+        "modelResponse": "After the conservative Supreme Court struck down the NIRA and AAA in 1935–1936, FDR overreached with his 1937 'court-packing' proposal, provoking fierce bipartisan resistance that united conservative Southern Democrats and Midwestern Republicans into a Conservative Coalition that blocked major new domestic reforms after 1938. Furthermore, to keep Southern committee chairmen aboard earlier bills, New Deal lawmakers excluded agricultural and domestic workers from the Social Security Act and Fair Labor Standards Act, denying coverage to a majority of African American and Mexican American workers."
+      }
+    ]
+  },
+  {
+    "id": "saq_u7_6",
+    "module": "U7",
+    "moduleTitle": "Unit 7 (7.9): The World War II Home Front",
+    "title": "Mobilization, Gender, and Race on the World War II Home Front (1941–1945)",
+    "type": "No Stimulus",
+    "stimulus": null,
+    "promptIntro": "Answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly explain ONE specific way World War II mobilization changed economic opportunities or social roles for American women between 1941 and 1945.",
+        "rubric": "1 pt: Explains how wartime military conscription of over 15 million men and booming War Production Board defense output drew roughly six million new female workers into the labor force—including, for the first time, a large proportion of older and married women—into previously male-dominated heavy industrial shipyards, aircraft plants ('Rosie the Riveter'), clerical defense agencies, and auxiliary military corps (WACs, WAVES), boosting female earnings and autonomy even though they generally received lower wages than men and faced pressure to yield factory jobs to returning veterans in 1945. Do NOT accept vague statements like 'women got the right to vote' (1920, WWI era).",
+        "modelResponse": "With over fifteen million men serving in the armed forces, World War II defense mobilization drew more than six million additional women into the paid workforce, breaking prewar taboos against employing married women. Symbolized by 'Rosie the Riveter,' hundreds of thousands of women moved from low-paid domestic or retail work into high-wage unionized shipyards and aircraft factories—and nearly 350,000 served in military auxiliaries such as the WACs and WAVES—even though employers frequently laid them off when male veterans returned in 1945."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific cause OR ONE constitutional significance of the federal internment of Japanese Americans during World War II.",
+        "rubric": "1 pt: Explains either: (1) Cause: following Pearl Harbor, decades of West Coast anti-Asian racial prejudice, white agricultural competition for Japanese American farmland, wartime invasion hysteria, and Issei disenfranchisement led FDR to sign Executive Order 9066 (Feb 1942), forcibly relocating over 110,000 Japanese Americans (two-thirds U.S.-born citizens) to War Relocation Authority camps despite zero proven sabotage; OR (2) Constitutional significance: in Korematsu v. United States (1944), the Supreme Court deferred to unchecked executive/military authority during wartime, upholding racialized exclusion as a permissible 'military necessity' despite Fifth Amendment due-process challenges.",
+        "modelResponse": "In February 1942, fueled by post–Pearl Harbor invasion panic, longstanding West Coast anti-Asian racism, and economic pressure from white farming competitors, President Franklin D. Roosevelt issued Executive Order 9066, resulting in the forced internment of over 110,000 Japanese Americans—two-thirds of whom were native-born U.S. citizens—without individualized hearings. In Korematsu v. United States (1944), the Supreme Court upheld this mass exclusion as a valid wartime 'military necessity,' illustrating the fragility of constitutional civil liberties during total war."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific way African American OR Mexican American workers and activists reshaped the home front or challenged racial discrimination during World War II.",
+        "rubric": "1 pt: Explains a specific African American OR Mexican American wartime development: (1) African American: A. Philip Randolph's threatened 1941 March on Washington compelling FDR to issue Executive Order 8802 banning discrimination in defense industries and creating the Fair Employment Practices Committee (FEPC); the 'Double V' Campaign (victory over fascism abroad and Jim Crow at home); the Second Great Migration to Northern and West Coast defense hubs; or rapid growth of the NAACP and founding of CORE (1942); OR (2) Mexican American: the 1942 Bracero Program bringing hundreds of thousands of Mexican agricultural/railroad contract laborers into the Southwest and West, urban defense employment, military heroism, and racial clashes such as the 1943 Los Angeles Zoot Suit Riots.",
+        "modelResponse": "In 1941, Brotherhood of Sleeping Car Porters leader A. Philip Randolph threatened to lead 100,000 African Americans in a March on Washington to protest systematic exclusion from booming federal defense plants, pressuring President Roosevelt to issue Executive Order 8802 banning racial discrimination in defense industries and creating the Fair Employment Practices Committee (FEPC). Reinforced by the Black press's 'Double V' Campaign—demanding victory over fascism abroad and Jim Crow racism at home—and a nearly ninefold surge in NAACP membership, wartime mobilization laid the institutional foundation for the modern Civil Rights Movement."
+      }
+    ]
+  },
+  {
+    "id": "saq_u8_1",
+    "module": "U8",
+    "moduleTitle": "Unit 8 (8.2–8.3): Cold War Containment, Korea & Red Scare",
+    "title": "Debating Containment and Global Commitments (1947–1953)",
+    "type": "Primary Source",
+    "stimulus": {
+      "title": "Debate Over Postwar Foreign Policy, March–September 1947",
+      "content": "Excerpt 1 (March 1947):\n\"At the present moment in world history nearly every nation must choose between alternative ways of life. The choice is too often not a free one. One way of life is based upon the will of the majority, and is distinguished by free institutions, representative government, free elections, guarantees of individual liberty, freedom of speech and religion, and freedom from political oppression. The second way of life is based upon the will of a minority forcibly imposed upon the majority... I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.\"\n\nExcerpt 2 (September 1947):\n\"A diplomatic policy which proposes to frustrate Moscow at every point along the vast perimeter of the Eurasian continent surrenders the strategic initiative to our adversary. It commits the United States to pour endless treasure and soldiers into unstable satellite regimes and civil wars in remote regions where we lack vital industrial interests or reliable allies, blurring any distinction between essential centers of power and peripheral quarrels.\"",
+      "attribution": "— Excerpt 1: Presidential address to a joint session of Congress (March 1947); Excerpt 2: Columnist's published critique of administration foreign policy (September 1947)"
+    },
+    "promptIntro": "Using the excerpts, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE major difference between Excerpt 1 and Excerpt 2 regarding the proper scope of United States Cold War foreign policy.",
+        "rubric": "1 pt: Accurately contrasts Excerpt 1's sweeping, ideological commitment to defend 'free peoples' globally against internal communist subversion or external aggression (the Truman Doctrine) with Excerpt 2's realist warning (Walter Lippmann's critique) that open-ended perimeter containment overextends U.S. resources into peripheral regions, surrenders strategic initiative, and forces reliance on unstable client regimes. Do NOT accept vague answers such as 'Excerpt 1 liked containment and Excerpt 2 hated foreign policy' without addressing universal/ideological commitments vs. strategic overextension/prioritizing vital centers.",
+        "modelResponse": "Excerpt 1 frames the Cold War as a universal ideological struggle between freedom and totalitarianism, pledging United States assistance to 'free peoples' anywhere resisting armed communist minorities or outside pressure. By contrast, Excerpt 2 warns that such an open-ended global commitment fails to distinguish vital strategic centers from peripheral conflicts, risking American overextension in unstable regimes and civil wars."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific diplomatic, economic, or military initiative enacted between 1947 and 1950 (not explicitly detailed in the excerpts) that implemented the policy advocated in Excerpt 1.",
+        "rubric": "1 pt: Explains a specific 1947–1950 containment measure such as: (1) the $400 million Greek-Turkish aid package under the Truman Doctrine (1947); (2) the Marshall Plan / European Recovery Program (1948) providing ~$13 billion to rebuild Western Europe and curb communist appeal; (3) the Berlin Airlift (1948–1949) defeating Stalin's blockade of West Berlin; (4) the founding of NATO (1949) as a collective security alliance; or (5) NSC-68 (1950) calling for a massive peacetime military buildup. Do NOT accept events after 1950 (e.g., Eisenhower Doctrine, Vietnam escalation) or vague references to 'helping Europe' without naming a specific program or action.",
+        "modelResponse": "In 1948, the Truman administration implemented containment economically through the Marshall Plan (European Recovery Program), channeling roughly $13 billion in reconstruction grants to Western European democracies. By reviving industrial production and living standards in nations like France and Italy, the United States successfully undercut domestic electoral support for Western European Communist parties."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific way the Korean War (1950–1953) either tested the strategic limits of containment OR reshaped domestic politics inside the United States.",
+        "rubric": "1 pt: Explains either: (1) Strategic limits: after UN/U.S. forces crossed the 38th parallel toward the Yalu River and triggered massive Chinese intervention, President Truman insisted on waging a limited containment war—firing General Douglas MacArthur in 1951 rather than bombing China to pursue 'rollback'—ending in a costly 1953 armistice stalemate; OR (2) Domestic impact: Korea prompted implementation of NSC-68's permanent defense budget tripling, eroded Truman's approval ratings ('Korea, Communism, and Corruption'), intensified Second Red Scare / McCarthyist attacks, and helped elect Republican Dwight D. Eisenhower in 1952. Do NOT accept vague claims that 'America lost the Korean War' without citing limited war/MacArthur, NSC-68, or domestic political fallout.",
+        "modelResponse": "The Korean War starkly exposed the tension between limited containment and total victory after Chinese troops intervened when UN forces approached the Yalu River in late 1950. Determined to avoid a wider Asian land war or nuclear confrontation with the Soviet Union, President Truman fired General Douglas MacArthur in April 1951 for publicly demanding 'rollback' strikes against China, settling for a costly limited war that restored the 38th parallel but fueled domestic frustration and Republican victory in 1952."
+      }
+    ]
+  },
+  {
+    "id": "saq_u8_2",
+    "module": "U8",
+    "moduleTitle": "Unit 8 (8.4): Postwar Economy, Sunbelt & Suburban Culture",
+    "title": "Postwar Suburban Affluence, Exclusion, and Cultural Critique (1945–1960)",
+    "type": "Secondary Source",
+    "stimulus": {
+      "title": "Historians on Post-World War II American Society",
+      "content": "Historian A:\n\"Between 1945 and 1960, the United States achieved the broadest democratization of material comfort in modern history. Sustained by pent-up wartime savings, high-productivity unionized manufacturing, and visionary federal investments in veterans' opportunity and transportation, millions of working-class ethnic families crossed into a secure homeowning middle class, transforming formerly exclusive suburbs into engines of upward mobility.\"\n\nHistorian B:\n\"Celebrating the postwar era as an inclusive 'affluent society' obscures how federal policies and corporate culture hardened racial, spatial, and gender hierarchies. Government-subsidized suburbanization systematically locked minorities into disinvested urban cores, while the celebration of consumer domesticity pressured middle-class women and white-collar workers into an anxious conformity that provoked sharp intellectual and artistic dissent.\"",
+      "attribution": "— Adapted from two modern historical interpretations of the United States between 1945 and 1960"
+    },
+    "promptIntro": "Using the excerpts, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE major difference between Historian A's and Historian B's interpretations of postwar American society (1945–1960).",
+        "rubric": "1 pt: Accurately identifies that Historian A emphasizes broad upward mobility and the democratization of middle-class prosperity driven by federal investment, union wages, and suburban homeownership, whereas Historian B emphasizes structural exclusion and conformity—arguing that suburban policies entrenched racial segregation while domestic consumer culture confined women and sparked cultural dissent. Do NOT accept mere paraphrasing ('one is positive and one is negative') without specifying upward mobility/shared affluence vs. racial/gender exclusion and conformity.",
+        "modelResponse": "Historian A portrays the postwar era (1945–1960) as an unprecedented expansion of shared middle-class prosperity in which federal investments and industrial wages lifted millions of working-class families into suburban homeownership. Conversely, Historian B argues that postwar affluence was structurally unequal and culturally stifling, resting on government-backed racial segregation in housing alongside rigid gender and corporate conformity."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific historical development or policy from 1945 to 1960 not explicitly named in the excerpts that could be used to support Historian A's interpretation.",
+        "rubric": "1 pt: Cites and explains a specific 1945–1960 example supporting broad middle-class expansion, such as: (1) the Servicemen's Readjustment Act of 1944 (GI Bill) funding college tuition and low-interest VA mortgages for millions of veterans; (2) mass-produced affordable suburban developments like William Levitt's Levittown; (3) the Federal-Aid (Interstate) Highway Act of 1956 fueling suburban growth and automobile/construction jobs; (4) the Baby Boom and rising real median family incomes (e.g., 1950 UAW 'Treaty of Detroit' COLA/pension contracts); or (5) Sunbelt defense/aerospace job growth. Do NOT accept vague references to 'the economy boomed after WWII' without naming a specific law, housing model, or economic development.",
+        "modelResponse": "Historian A's argument is strongly supported by the Servicemen's Readjustment Act of 1944 (the GI Bill), which paid college or vocational tuition for over two million World War II veterans and guaranteed low-interest, zero-down-payment home mortgages. Coupled with mass-produced subdivisions like Levittown in New York and Pennsylvania, GI Bill financing enabled millions of blue-collar veterans to purchase single-family homes and enter the middle class."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific historical development, practice, or cultural work from 1945 to 1960 not explicitly named in the excerpts that could be used to support Historian B's interpretation.",
+        "rubric": "1 pt: Cites and explains a specific 1945–1960 example supporting racial exclusion, persistent poverty, or cultural/gender dissent, such as: (1) FHA underwriting manuals 'redlining' Black/integrated neighborhoods and developers like Levitt enforcing racially restrictive covenants; (2) 'white flight' and urban renewal highway projects displacing minority neighborhoods; (3) Beat Generation writers (Jack Kerouac's On the Road, Allen Ginsberg's Howl) or rock 'n' roll challenging bourgeois conformity; (4) social critics like John Kenneth Galbraith (The Affluent Society) or William H. Whyte (The Organization Man); or (5) the 'cult of domesticity' / suburban confinement of educated women later analyzed in Betty Friedan's The Feminine Mystique. Do NOT accept post-1960 movements (e.g., hippies at Woodstock 1969) without anchoring in 1945–1960.",
+        "modelResponse": "Historian B's critique of racial exclusion is substantiated by Federal Housing Administration (FHA) mortgage underwriting practices, which 'redlined' Black and racially integrated urban neighborhoods as uninsurable credit risks while subsidizing all-white suburbs like Levittown that barred African American buyers through restrictive covenants. Culturally, Beat Generation writers such as Allen Ginsberg (Howl, 1956) and Jack Kerouac (On the Road, 1957) openly rebelled against the materialistic conformity and spiritual emptiness of 1950s suburban life."
+      }
+    ]
+  },
+  {
+    "id": "saq_u8_3",
+    "module": "U8",
+    "moduleTitle": "Unit 8 (8.5 & 8.9): Civil Rights Evolution (1954–1975)",
+    "title": "From Nonviolent Integration to Black Power (1960–1968)",
+    "type": "Primary Source",
+    "stimulus": {
+      "title": "Two Statements from Student Civil Rights Organizers, 1960 and 1966",
+      "content": "Excerpt 1 (April 1960):\n\"We affirm the philosophical or religious ideal of nonviolence as the foundation of our purpose, the presupposition of our faith, and the manner of our action. Nonviolence as it grows from Judaic-Christian traditions seeks a social order of justice permeated by love. Integration of human endeavor represents the crucial first step toward such a society. Through nonviolence, courage displaces fear; love transforms hate; acceptance dissipates prejudice; hope ends despair.\"\n\nExcerpt 2 (October 1966):\n\"For once, Black people are going to use the words they want to use—not just the words whites want to hear... The need for psychological equality is the reason why our organization today believes that Blacks must organize in the Black community. Only Black people can convey the revolutionary idea that Black people are able to do things themselves. Before a group can enter the open society, it must first close ranks to build its own political, economic, and cultural base of power.\"",
+      "attribution": "— Excerpt 1: Founding statement adopted at a student conference in Raleigh, North Carolina (April 1960); Excerpt 2: Essay by the chairman of the same student organization (October 1966)"
+    },
+    "promptIntro": "Using the excerpts, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE major shift in goals OR organizing strategy within the African American freedom struggle between Excerpt 1 (1960) and Excerpt 2 (1966).",
+        "rubric": "1 pt: Accurately identifies that Excerpt 1 (SNCC's 1960 founding statement) embraced Judeo-Christian nonviolence, moral persuasion ('love transforms hate'), and interracial integration as its immediate goal, whereas Excerpt 2 (Stokely Carmichael's 1966 'Black Power' turn) prioritized Black self-determination, autonomous all-Black organizing ('close ranks'), psychological pride, and independent political/economic power over immediate integration or appealing to white conscience. Do NOT accept vague claims that 'they got angrier' without contrasting interracial nonviolent integration with Black autonomy/self-determination/power.",
+        "modelResponse": "In Excerpt 1 (1960), student organizers grounded their movement in Judeo-Christian nonviolence and sought interracial integration by appealing to moral conscience so that 'love transforms hate.' By Excerpt 2 (1966), the same organization (SNCC) shifted toward Black Power, arguing that African Americans needed to 'close ranks' in autonomous Black-led institutions to build independent political, economic, and psychological strength rather than seeking white approval."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific federal legislative or judicial victory achieved between 1954 and 1965 through the legal and nonviolent direct-action strategies associated with Excerpt 1.",
+        "rubric": "1 pt: Explains a specific 1954–1965 victory and what it accomplished, such as: (1) Brown v. Board of Education (1954) invalidating de jure public school segregation; (2) Browder v. Gayle (1956) ending bus segregation after the Montgomery Bus Boycott; (3) the Civil Rights Act of 1964 outlawing segregation in public accommodations and employment discrimination (Title VII) after the Birmingham campaign and March on Washington; (4) the 24th Amendment (1964) banning poll taxes in federal elections; or (5) the Voting Rights Act of 1965 suspending literacy tests and deploying federal registrars after the Selma marches. Do NOT accept naming a law without explaining what it actually did.",
+        "modelResponse": "Nonviolent direct-action campaigns such as the 1963 Birmingham protests and March on Washington pressured Congress to pass the Civil Rights Act of 1964, which outlawed racial segregation in public accommodations and prohibited employment discrimination through Title VII. A year later, peaceful voting-rights marches in Selma, Alabama catalyzed the Voting Rights Act of 1965, suspending discriminatory literacy tests and empowering federal examiners to register hundreds of thousands of Southern Black voters."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific historical condition or event between 1964 and 1968 that contributed to the emergence of the perspective expressed in Excerpt 2.",
+        "rubric": "1 pt: Explains a specific 1964–1968 factor driving radicalization toward Black Power, such as: (1) persistent Northern/Western de facto residential segregation, urban poverty, and police brutality—untouched by the 1964/1965 acts—sparking urban uprisings in Watts (1965), Newark, and Detroit (1967); (2) disillusionment with white liberals after the Democratic Party refused to seat the Mississippi Freedom Democratic Party (MFDP) at the 1964 Atlantic City convention; (3) relentless Southern white violence against unarmed Freedom Summer (1964) and Mississippi March Against Fear (1966) activists; or (4) the ideological influence of Malcolm X (assassinated 1965) and founding of the Black Panther Party (1966). Do NOT accept generic statements like 'racism still existed' without a specific 1964–1968 event or structural condition.",
+        "modelResponse": "Despite the triumph of the 1964 Civil Rights Act and 1965 Voting Rights Act against Southern Jim Crow laws, African Americans in Northern and Western cities continued to face entrenched de facto housing segregation, joblessness, and police brutality, igniting devastating urban uprisings such as the 1965 Watts riot in Los Angeles. Combined with SNCC activists' disillusionment when national Democrats refused to seat the Mississippi Freedom Democratic Party in 1964 and the powerful influence of Malcolm X, these frustrations propelled younger organizers toward Black Power."
+      }
+    ]
+  },
+  {
+    "id": "saq_u8_4",
+    "module": "U8",
+    "moduleTitle": "Unit 8 (8.8): LBJ's Great Society & the New Deal Compared",
+    "title": "Comparing the New Deal (1933–1939) and the Great Society (1964–1968)",
+    "type": "No Stimulus",
+    "stimulus": null,
+    "promptIntro": "Answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly explain ONE major similarity in the underlying political philosophy or domestic goals of Franklin D. Roosevelt's New Deal (1933–1939) and Lyndon B. Johnson's Great Society (1964–1968).",
+        "rubric": "1 pt: Explains that both the New Deal and Great Society embraced modern American liberalism—rejecting strict laissez-faire capitalism and asserting an affirmative federal government responsibility to provide an economic safety net, regulate capitalism, expand opportunity, and protect vulnerable citizens (such as the elderly, poor, and unemployed) through deficit spending and permanent entitlement programs. Do NOT accept vague claims like 'both were Democrats who passed lots of laws' without identifying the shared philosophy of active federal social-welfare responsibility.",
+        "modelResponse": "Both Franklin D. Roosevelt's New Deal and Lyndon B. Johnson's Great Society embodied modern welfare-state liberalism, rejecting laissez-faire orthodoxy in favor of using federal fiscal power and legislation to guarantee basic economic security for vulnerable citizens. Just as the New Deal established Social Security in 1935 to shield seniors and the unemployed from destitution, the Great Society expanded that federal safety net through permanent entitlements and antipoverty initiatives."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE major policy difference between the New Deal and the Great Society, citing a specific Great Society statute or program enacted between 1964 and 1968.",
+        "rubric": "1 pt: Explains a concrete policy distinction backed by a specific 1964–1968 Great Society measure, such as: (1) Civil Rights & Immigration: whereas FDR's New Deal accommodated Southern segregationist Democrats (omitting anti-lynching bills and excluding farm/domestic workers from Social Security), LBJ's Great Society directly dismantled Jim Crow and nativist quotas via the Civil Rights Act of 1964, Voting Rights Act of 1965, or Hart-Celler Immigration Act of 1965; (2) Health Insurance: the 1935 Social Security Act omitted health coverage, whereas the Great Society enacted Medicare and Medicaid in 1965; or (3) Economic Context: the New Deal combated mass Great Depression unemployment through emergency work relief (CCC, WPA), whereas the Great Society launched the 'War on Poverty' (Economic Opportunity Act of 1964: Head Start, Job Corps, ESEA) amidst 1960s macroeconomic affluence. Do NOT accept naming a Great Society program without contrasting it against the New Deal.",
+        "modelResponse": "Unlike FDR's New Deal—which largely accommodated Southern segregationists in Congress and omitted health coverage from the 1935 Social Security Act—LBJ's Great Society directly attacked racial segregation and created federal health insurance. Specifically, Johnson signed the Social Security Amendments of 1965 establishing Medicare for seniors aged sixty-five and older and Medicaid for low-income Americans, while also pushing through the Civil Rights Act of 1964 and Voting Rights Act of 1965."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific political, economic, or military development between 1965 and 1972 that undermined public and congressional support for expanding Great Society liberalism.",
+        "rubric": "1 pt: Explains a specific 1965–1972 factor that stalled or reversed Great Society momentum, such as: (1) escalating costs of the Vietnam War ('guns and butter'), which diverted billions from antipoverty programs, fueled inflation, and fractured the Democratic Party; (2) white working-class and Southern conservative backlash against urban riots (Watts, Detroit), welfare programs, affirmative action, and Warren Court criminal-procedure/busing rulings, exploited by George Wallace and Richard Nixon's 1968 'Silent Majority' / 'law and order' / 'Southern Strategy' campaigns; or (3) conservative critiques that War on Poverty programs fostered dependency without eradicating urban poverty. Do NOT accept later 1980s events (Reaganomics) outside the 1965–1972 timeframe.",
+        "modelResponse": "President Johnson's simultaneous escalation of the Vietnam War after 1965 severely undermined the Great Society by draining federal revenues away from the War on Poverty and igniting 'guns and butter' inflation. At the same time, urban riots between 1965 and 1968 fueled a white working-class and Southern conservative backlash against federal welfare spending and liberal social disorder, enabling Richard Nixon to win the 1968 presidency on a 'law and order' platform."
+      }
+    ]
+  },
+  {
+    "id": "saq_u8_5",
+    "module": "U8",
+    "moduleTitle": "Unit 8 (8.7): Vietnam War Escalation & Domestic Fracture",
+    "title": "Vietnam Escalation, the Credibility Gap, and Constitutional Limits (1954–1975)",
+    "type": "No Stimulus",
+    "stimulus": null,
+    "promptIntro": "Answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly explain ONE specific Cold War strategic assumption OR congressional action between 1954 and 1965 that led the United States into large-scale military involvement in Vietnam.",
+        "rubric": "1 pt: Explains a specific 1954–1965 cause of U.S. intervention/escalation, such as: (1) President Eisenhower's 'Domino Theory' (1954) following the French defeat at Dien Bien Phu and Geneva Accords, holding that if South Vietnam fell to Ho Chi Minh's communists, neighboring Southeast Asian states would topple sequentially; (2) JFK's 'Flexible Response' counterinsurgency doctrine sending ~16,000 military advisers to prop up Ngo Dinh Diem; or (3) the August 1964 Gulf of Tonkin Resolution granting President Johnson sweeping authority ('all necessary measures') to escalate troop levels without a formal declaration of war. Do NOT accept generic statements like 'to stop communism' without naming the Domino Theory, Geneva Accords/Diem, or Gulf of Tonkin Resolution.",
+        "modelResponse": "Following France's 1954 defeat in Indochina and the temporary division of Vietnam under the Geneva Accords, U.S. policymakers embraced President Eisenhower's 'Domino Theory,' fearing that a communist victory in South Vietnam would trigger the sequential collapse of neighboring Southeast Asian nations. Acting on this containment premise, Congress passed the August 1964 Gulf of Tonkin Resolution, granting President Lyndon B. Johnson open-ended authority to deploy over half a million combat troops."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific military or political event between 1968 and 1971 that deepened domestic antiwar opposition and widened the 'credibility gap.'",
+        "rubric": "1 pt: Explains a specific 1968–1971 turning point and *how* it eroded public trust, such as: (1) the January 1968 Tet Offensive, in which coordinated Viet Cong/NVA attacks across South Vietnam contradicted official military assurances that victory was imminent; (2) public exposure in 1969 of the March 1968 My Lai Massacre of unarmed South Vietnamese civilians; (3) President Nixon's April 1970 invasion of neutral Cambodia, which sparked nationwide campus strikes and the fatal shootings at Kent State and Jackson State Universities; or (4) Daniel Ellsberg's 1971 leak of the Pentagon Papers (New York Times Co. v. United States), proving decades of executive deception. Do NOT accept generic references to 'TV coverage' or 'hippie protests' without naming a specific 1968–1971 event.",
+        "modelResponse": "In January 1968, Viet Cong and North Vietnamese forces launched the surprise Tet Offensive against more than one hundred South Vietnamese cities and even breached the U.S. Embassy compound in Saigon. Although U.S. forces beat back the assault militarily, televised images of fierce urban fighting shattered administration assurances that the enemy was nearly defeated, widening the 'credibility gap' and convincing President Johnson to withdraw from the 1968 presidential race."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific constitutional or statutory change enacted between 1971 and 1975 in direct response to domestic debates over the Vietnam War.",
+        "rubric": "1 pt: Explains a specific 1971–1975 legal/constitutional reform prompted by Vietnam, such as: (1) ratification of the Twenty-Sixth Amendment (1971), lowering the national voting age from 21 to 18 in response to protests that 18-year-old draftees could fight and die without voting; (2) termination of peacetime military conscription in 1973 in favor of an All-Volunteer Force; or (3) passage of the War Powers Resolution of 1973 over Nixon's veto (alongside repeal of the Gulf of Tonkin Resolution), requiring presidential notification within 48 hours of troop deployments and withdrawal within 60 days absent congressional authorization. Do NOT accept diplomatic agreements like the Paris Peace Accords when the prompt specifies a constitutional or statutory change.",
+        "modelResponse": "Determined to curb the 'imperial presidency' and prevent another undeclared conflict like Vietnam, Congress enacted the War Powers Resolution in November 1973 over President Richard Nixon's veto. Reversing the blank check of the 1964 Gulf of Tonkin Resolution, the statute required the president to notify Congress within forty-eight hours of committing U.S. armed forces abroad and withdraw them within sixty days unless Congress formally authorized the deployment."
+      }
+    ]
+  },
+  {
+    "id": "saq_u8_6",
+    "module": "U8",
+    "moduleTitle": "Unit 8 (8.10): 1970s Stagflation, Watergate & the New Right",
+    "title": "Explaining the 1970s Crisis and the Rise of the New Right (1968–1980)",
+    "type": "Secondary Source",
+    "stimulus": {
+      "title": "Historians on the Origins of the Conservative Ascendancy by 1980",
+      "content": "Historian A:\n\"The triumph of the conservative movement in 1980 was fundamentally a verdict on the macroeconomic breakdown of postwar New Deal liberalism. Soaring energy costs, industrial decline across manufacturing cities, and the simultaneous surge of inflation and unemployment discredited Keynesian government intervention, persuading tax-weary middle-class voters to embrace deregulation and supply-side economics.\"\n\nHistorian B:\n\"Economic grievances alone cannot explain why millions of Americans abandoned liberal politics during the 1970s. The true engine of the New Right was a grassroots moral and cultural mobilization: evangelical Christians, suburban homeowners, and traditionalist women organized fiercely against federal court rulings and social movements that they believed were dismantling the nuclear family, neighborhood schools, and religious values.\"",
+      "attribution": "— Adapted from two modern historical studies of American politics in the 1970s"
+    },
+    "promptIntro": "Using the excerpts, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE major difference between Historian A's and Historian B's explanations for the conservative political ascendancy by 1980.",
+        "rubric": "1 pt: Accurately identifies that Historian A attributes the rise of conservatism primarily to 1970s economic failure—stagflation, energy shocks, deindustrialization, and tax resentment undermining faith in Keynesian New Deal liberalism—whereas Historian B attributes the rise of the New Right primarily to grassroots cultural, religious, and moral backlash against 1960s–1970s court rulings and social changes involving family, gender, race/schools, and religion. Do NOT accept vague answers like 'one focuses on money and one focuses on people' without specifying macroeconomic/stagflation breakdown vs. religious/cultural/social backlash.",
+        "modelResponse": "Historian A argues that the conservative triumph by 1980 was driven primarily by 1970s economic turmoil—specifically stagflation, energy crises, and manufacturing decline—which discredited Keynesian liberalism and drew voters toward tax cuts and deregulation. In contrast, Historian B contends that the New Right's core catalyst was a grassroots cultural and religious backlash led by evangelicals and social traditionalists defending family, school, and moral norms against liberal courts and social movements."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific economic event or policy development between 1970 and 1980 not explicitly named in the excerpts that could be used to support Historian A's argument.",
+        "rubric": "1 pt: Cites and explains a specific 1970–1980 economic development supporting Historian A, such as: (1) the 1973–1974 OPEC oil embargo (following U.S. support for Israel in the Yom Kippur War) or the 1979 Iranian Revolution oil shock, which quadrupled oil prices, created gas lines, and fueled stagflation; (2) Rust Belt steel/auto plant closures facing Japanese and German competition; (3) Nixon's 1971 ending of Bretton Woods gold convertibility and failed wage-price controls; (4) California's 1978 Proposition 13 grassroots property-tax revolt; or (5) double-digit inflation and 20% 'Volcker shock' interest rates under Jimmy Carter in 1979–1980. Do NOT accept vague references to 'bad inflation' without a specific event, embargo, or tax revolt.",
+        "modelResponse": "Historian A's economic interpretation is strongly supported by the 1973–1974 OPEC oil embargo, when Arab oil-exporting nations halted shipments to the United States in retaliation for American aid to Israel during the Yom Kippur War. The resulting quadrupling of crude oil prices—compounded by a second oil shock during the 1979 Iranian Revolution—triggered severe gasoline shortages and double-digit stagflation that shattered public confidence in Jimmy Carter's economic stewardship and fueled tax revolts like California's 1978 Proposition 13."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific legal decision, political campaign, or religious organization between 1968 and 1980 not explicitly named in the excerpts that could be used to support Historian B's argument.",
+        "rubric": "1 pt: Cites and explains a specific 1968–1980 cultural/social/legal flashpoint supporting Historian B, such as: (1) Rev. Jerry Falwell's founding of the Moral Majority (1979) mobilizing evangelical voters around abortion, school prayer, and traditional morality; (2) conservative mobilization against the Supreme Court's legalization of abortion in Roe v. Wade (1973) or earlier school-prayer bans (Engel v. Vitale); (3) Phyllis Schlafly's grassroots STOP ERA campaign blocking ratification of the Equal Rights Amendment; or (4) white suburban homeowners' backlash against court-ordered school busing (Swann v. Charlotte-Mecklenburg, 1971) and affirmative action quotas (Regents v. Bakke, 1978). Do NOT accept generic statements like 'Christians voted for Reagan' without naming a specific organization, court case, or campaign.",
+        "modelResponse": "Historian B's cultural argument is exemplified by Phyllis Schlafly's STOP ERA campaign during the 1970s and Reverend Jerry Falwell's founding of the Moral Majority in 1979. Outraged by the Supreme Court's legalization of abortion in Roe v. Wade (1973) and feminist campaigns for the Equal Rights Amendment, Schlafly and Falwell mobilized millions of evangelical Protestants and conservative homemakers into an organized voting bloc defending traditional gender roles and religious values."
+      }
+    ]
+  },
+  {
+    "id": "saq_u9_1",
+    "module": "U9",
+    "moduleTitle": "Unit 9 (9.2): Rise of the New Right & Reaganomics",
+    "title": "Debating the Reagan Revolution: Achievements and Limits (1980–1992)",
+    "type": "Secondary Source",
+    "stimulus": {
+      "title": "Historians on the Domestic Impact of 1980s Conservatism",
+      "content": "Excerpt 1:\n\"The election of 1980 inaugurated a durable political realignment that displaced New Deal liberalism as the governing consensus of American politics. By uniting supply-side economists, Sunbelt anti-tax suburbanites, Cold War hawks, and evangelical Christian activists, the new conservative coalition reshaped the federal judiciary, slashed top marginal income tax rates, weakened organized labor, and forced even its Democratic successors to govern within a market-oriented fiscal and rhetorical framework.\"\n\nExcerpt 2:\n\"Claims of a sweeping 'conservative revolution' in the 1980s overstate the ideological transformation of the American state. While anti-government rhetoric dominated Washington, middle-class voters fiercely defended core New Deal and Great Society social insurance programs, Congress preserved the foundational civil rights and environmental statutes of the 1960s and 1970s, and unprecedented peacetime defense budgets combined with tax reductions to generate massive federal deficits rather than a smaller national government.\"",
+      "attribution": "— Adapted from two early twenty-first-century historical assessments of modern American conservatism"
+    },
+    "promptIntro": "Using the excerpts, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE major difference between Excerpt 1's and Excerpt 2's interpretations of the domestic impact of conservatism during the 1980s.",
+        "rubric": "1 pt: Accurately contrasts Excerpt 1's argument that the 1980 election produced a transformative, lasting conservative realignment that overturned the New Deal liberal consensus (reshaping taxes, labor, courts, and subsequent Democratic politics) with Excerpt 2's argument that the 'Reagan Revolution' was limited in practice because core New Deal/Great Society middle-class entitlements and regulatory laws survived while defense spending and tax cuts expanded federal deficits rather than shrinking the state. Do NOT accept vague paraphrases such as 'Excerpt 1 liked Reagan and Excerpt 2 disliked him' without explaining their differing assessments of policy durability and state size.",
+        "modelResponse": "Excerpt 1 argues that the 1980 conservative victory fundamentally realigned American governance, replacing the New Deal consensus through lasting tax cuts, judicial appointments, union decline, and a rightward shift that constrained future Democrats. By contrast, Excerpt 2 contends that 1980s conservatism failed to dismantle the modern federal state because popular New Deal and Great Society entitlements endured while defense buildups and tax cuts produced soaring deficits instead of smaller government."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain how ONE specific federal policy, statute, or executive action from 1980 to 1996 not explicitly named in the excerpts could be used to support Excerpt 1's argument.",
+        "rubric": "1 pt: Explains a specific historical example supporting Excerpt 1, such as: the Economic Recovery Tax Act of 1981 (ERTA / Kemp-Roth cutting marginal income tax rates by 25% and slashing the top rate from 70% to 50%, then 28% in the 1986 Tax Reform Act); Reagan's August 1981 firing of 11,345 striking PATCO air traffic controllers; conservative Supreme Court appointments (Sandra Day O'Connor, Antonin Scalia, elevating William Rehnquist, Anthony Kennedy, Clarence Thomas) curbing affirmative action/abortion access (*Webster*/*Casey*); deregulation of S&Ls/energy/broadcasting; OR Bill Clinton's 1990s 'New Democrat' embrace of NAFTA (1993) and the 1996 Welfare Reform Act (PRWORA). Do NOT accept generic references to 'cutting taxes' without naming a specific law or policy mechanism.",
+        "modelResponse": "Excerpt 1 is strongly supported by the Economic Recovery Tax Act of 1981, which enacted supply-side principles by slashing the top federal marginal income tax rate from 70 percent to 50 percent—later lowered to 28 percent in the Tax Reform Act of 1986—permanently reframing national tax debates. Furthermore, Reagan's 1981 firing of over 11,000 striking PATCO federal air traffic controllers crippled union bargaining leverage and accelerated the long-term decline of organized labor."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain how ONE specific fiscal, legislative, or social policy development from 1980 to 1992 could be used to support Excerpt 2's argument.",
+        "rubric": "1 pt: Explains a specific historical development supporting Excerpt 2, such as: Reagan signing the bipartisan 1983 Social Security Amendments (raising payroll taxes and gradually lifting the retirement age to *save* Social Security rather than privatizing it) while leaving Medicare intact; the tripling of the gross national debt from roughly $900 billion to nearly $2.9 trillion due to ERTA tax cuts plus Pentagon/SDI outlays (forcing Reagan in TEFRA 1982 and George H. W. Bush in the 1990 budget deal to accept tax increases); George H. W. Bush signing regulatory expansions like the Americans with Disabilities Act (1990) and Clean Air Act Amendments (1990); or the frustration of religious conservatives (Moral Majority) when the Senate rejected Robert Bork (1987) and the Supreme Court preserved the core holding of *Roe v. Wade* in *Planned Parenthood v. Casey* (1992). Do NOT accept vague statements that 'government stayed big' without a concrete program, statute, or fiscal mechanism.",
+        "modelResponse": "Excerpt 2 is supported by the fate of Social Security and the federal budget during the 1980s: facing fierce middle-class resistance to any benefit cuts, Reagan signed the bipartisan Social Security Amendments of 1983 to shore up the New Deal program's solvency through modest payroll tax increases rather than dismantling it. Meanwhile, pairing the 1981 tax cuts with massive Pentagon defense spending caused annual deficits to surge and nearly tripled the gross national debt by 1989, ultimately pressuring President George H. W. Bush to abandon his 'no new taxes' pledge in the 1990 budget compromise."
+      }
+    ]
+  },
+  {
+    "id": "saq_u9_2",
+    "module": "U9",
+    "moduleTitle": "Unit 9 (9.3): End of the Cold War & Post-Cold War Interventions",
+    "title": "Ending the Cold War and Defining a Post-Cold War Role (1981–2000)",
+    "type": "Primary Source",
+    "stimulus": {
+      "title": "Presidential Address to a Joint Session of Congress, September 1990",
+      "content": "\"We stand today at a unique and extraordinary moment. The crisis in the Persian Gulf, as grave as it is, also offers a rare opportunity to move toward a historic period of cooperation. Out of these troubled times, our fifth objective—a new world order—can emerge: a new era—freer from the threat of terror, stronger in the pursuit of justice, and more secure in the quest for peace. . . . Clearly, no longer can a dictator count on East-West confrontation to stymie concerted United Nations action against aggression. A new partnership of nations has begun.\"",
+      "attribution": "— Address by the President of the United States to a Joint Session of Congress, September 11, 1990"
+    },
+    "promptIntro": "Using the excerpt, answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly describe ONE specific historical change in superpower relations between 1985 and 1990 that made possible the United Nations action referenced in the excerpt.",
+        "rubric": "1 pt: Accurately identifies how Soviet leader Mikhail Gorbachev's reforms (*glasnost*, *perestroika*, and abandoning Cold War proxy confrontation / the Brezhnev Doctrine), late-1980s U.S.-Soviet summitry (1987 INF Treaty), and the 1989 peaceful collapse of communist regimes across Eastern Europe ended the automatic Soviet veto in the UN Security Council—enabling Washington and Moscow to jointly condemn Iraq's August 1990 invasion of Kuwait. Do NOT accept vague claims that 'Russia and America became friends' without citing Gorbachev's reforms, late-1980s diplomacy, or the end of Eastern European Cold War division.",
+        "modelResponse": "Between 1985 and 1990, Soviet leader Mikhail Gorbachev instituted *glasnost* and *perestroika*, signed the 1987 INF nuclear treaty with Ronald Reagan, and refused to use force to prop up collapsing Eastern European communist regimes in 1989. Because this superpower thaw ended decades of automatic East-West deadlock in the UN Security Council, Moscow joined President George H. W. Bush in 1990 to pass UN resolutions condemning Saddam Hussein's invasion of Kuwait rather than shielding a former Soviet client state."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific way United States military or diplomatic policies between 1981 and 1989 contributed to the end of the Cold War.",
+        "rubric": "1 pt: Explains a specific U.S. military or diplomatic policy and how it pressured or engaged the USSR, such as: Reagan's massive first-term defense buildup and the Strategic Defense Initiative (SDI, 1983), which strained an already stagnant Soviet command economy unable to match U.S. high-tech spending; the Reagan Doctrine supplying Stinger missiles and covert aid to anti-Soviet *mujahideen* fighters in Afghanistan, deepening Moscow's costly military quagmire; OR Reagan's second-term pivot to personal summit diplomacy with Gorbachev (Geneva, Reykjavik, Washington, Moscow) and the 1987 INF Treaty, which built mutual trust for arms reductions. Do NOT accept vague assertions that 'Reagan beat communism by being tough' without naming a specific military program, doctrine, or treaty.",
+        "modelResponse": "During his first term, President Ronald Reagan launched a massive peacetime defense buildup—including the proposed space-based Strategic Defense Initiative (SDI)—while arming anti-Soviet *mujahideen* insurgents in Afghanistan under the Reagan Doctrine, placing unsustainable fiscal and technological strain on an already stagnant Soviet economy. Equally important, when Gorbachev took office in 1985, Reagan pivoted to reciprocal summit diplomacy, signing the 1987 Intermediate-Range Nuclear Forces (INF) Treaty to eliminate an entire class of missiles and build trust for peaceful de-escalation."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific U.S. foreign policy action between 1991 and 2000 that illustrates either the fulfillment OR the limits of the post-Cold War vision described in the excerpt.",
+        "rubric": "1 pt: Explains a concrete 1991–2000 intervention showing either: (1) Fulfillment of multilateral peacekeeping/collective security: Operation Desert Storm (1991), in which a 35-nation UN-mandated coalition swiftly liberated Kuwait; or President Bill Clinton's NATO interventions in the former Yugoslavia—1995 Bosnian airstrikes and the Dayton Peace Accords, or the 1999 Kosovo air campaign—to halt ethnic cleansing; OR (2) Limits/complications: leaving Saddam Hussein in power in 1991 followed by a decade of sanctions and Iraqi containment friction; or the October 1993 Battle of Mogadishu ('Black Hawk Down') during a humanitarian mission in Somalia, which prompted U.S. troop withdrawal and contributed to Washington's reluctance to intervene in the 1994 Rwandan genocide. Do NOT accept post-2001 examples (9/11, Afghanistan 2001, Iraq 2003), which fall outside the 1991–2000 window.",
+        "modelResponse": "In January–February 1991, President George H. W. Bush fulfilled his vision of multilateral collective security through Operation Desert Storm, leading a UN-authorized coalition of thirty-five nations that swiftly expelled Iraqi forces from Kuwait while respecting the mandate's limits by halting short of occupying Baghdad. Yet the limits of humanitarian multilateralism soon surfaced in Somalia in 1993, when the deaths of eighteen U.S. Army Rangers in the Battle of Mogadishu prompted American withdrawal and made the Clinton administration reluctant to intervene against the 1994 Rwandan genocide."
+      }
+    ]
+  },
+  {
+    "id": "saq_u9_3",
+    "module": "U9",
+    "moduleTitle": "Unit 9 (9.4–9.6): Globalization, Demographics & Post-9/11 America",
+    "title": "Economic Restructuring, Demographic Change, and Post-9/11 Debates (1980–Present)",
+    "type": "No Stimulus",
+    "stimulus": null,
+    "promptIntro": "Answer (a), (b), and (c).",
+    "parts": [
+      {
+        "label": "a",
+        "prompt": "Briefly explain ONE specific way digital technology OR international free-trade agreements transformed labor, industry, or income distribution in the United States between 1980 and 2010.",
+        "rubric": "1 pt: Explains a specific economic mechanism and outcome, such as: personal computers, microprocessors, and the commercial Internet boosting productivity and creating high-paying knowledge-sector jobs in hubs like Silicon Valley while automating routine clerical/factory work; OR trade agreements like NAFTA (1994) and WTO accession accelerating manufacturing relocation out of the industrial Rust Belt, eroding private-sector union membership, and widening real wage inequality between college-educated professionals and non-college blue-collar workers. Do NOT accept vague claims that 'computers made life easier' without linking digital technology or trade agreements to labor markets, industrial shifts, or inequality.",
+        "modelResponse": "The ratification of the North American Free Trade Agreement (NAFTA) in 1993 and the broader expansion of global supply chains lowered consumer prices and boosted U.S. high-tech and agricultural exports, but accelerated manufacturing plant closures across the industrial Rust Belt. Combined with computer automation that rewarded college-educated workers in finance and software, deindustrialization eroded private-sector union membership and widened income inequality between high-skill professionals and non-college blue-collar laborers."
+      },
+      {
+        "label": "b",
+        "prompt": "Briefly explain ONE specific political or social effect of internal Sunbelt migration OR post-1980 international immigration on the United States.",
+        "rubric": "1 pt: Explains a specific political or demographic consequence, such as: internal migration from Frostbelt/Rust Belt states to Sunbelt states (Texas, Florida, Arizona, Georgia, North Carolina) shifting House seats and Electoral College votes toward the South and West and initially strengthening conservative Sunbelt coalitions (before diversifying suburban swing districts); OR sustained post-1965/post-1980 immigration from Latin America and Asia diversifying metropolitan workforces and suburbs while sparking recurring policy debates such as the Immigration Reform and Control Act of 1986 (IRCA), California's Proposition 187 (1994), or DACA (2012). Do NOT accept generic statements that 'America became more diverse' without naming a regional political shift, immigrant origin region, or policy debate.",
+        "modelResponse": "Sustained domestic migration from deindustrializing Northeast and Midwest cities to fast-growing Sunbelt states like Texas, Florida, Arizona, and Georgia steadily shifted congressional seats and Electoral College votes southward and westward in every census after 1980. At the same time, large-scale immigration from Latin America and Asia transformed suburban demographics and fueled ongoing political debates over border enforcement and legal status, exemplified by Reagan's 1986 Immigration Reform and Control Act and later clashes over the 2012 DACA program."
+      },
+      {
+        "label": "c",
+        "prompt": "Briefly explain ONE specific domestic OR foreign policy controversy sparked by the federal government's response to the terrorist attacks of September 11, 2001.",
+        "rubric": "1 pt: Explains either: (1) Domestic civil liberties vs. national security debate: passage of the USA PATRIOT Act (2001), creation of the Department of Homeland Security (2002), warrantless NSA electronic surveillance, or indefinite detention and interrogation of 'enemy combatants' at Guantánamo Bay—sparking Fourth Amendment privacy critiques and Supreme Court rulings like *Hamdi v. Rumsfeld* (2004) and *Boumediene v. Bush* (2008); OR (2) Foreign policy debate: while the 2001 invasion of Afghanistan against al-Qaeda and the Taliban had broad support, the March 2003 invasion of Iraq under the Bush Doctrine of preventive war over alleged weapons of mass destruction (WMDs) that were never found sparked intense domestic and allied opposition during a protracted sectarian insurgency. Do NOT accept vague statements like 'people argued about terrorism' without naming a specific law, institution, Supreme Court case, or military intervention.",
+        "modelResponse": "Domestically, Congress passed the USA PATRIOT Act in October 2001 and the executive branch authorized expanded National Security Agency electronic surveillance and Guantánamo Bay detentions, sparking fierce constitutional debates over Fourth Amendment privacy rights and habeas corpus due process (*Boumediene v. Bush*, 2008). Abroad, while Americans broadly backed the 2001 invasion of Afghanistan to dismantle al-Qaeda, the Bush administration's 2003 preventive invasion of Iraq—justified by alleged weapons of mass destruction that were never found—fractured U.S. alliances and generated deep domestic opposition amid a prolonged insurgency."
       }
     ]
   }
